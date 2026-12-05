@@ -1,0 +1,288 @@
+{
+  "periodo": [
+    "2025-01-01",
+    "2025-12-31"
+  ],
+  "estados_efectivos": [
+    "Entregado"
+  ],
+  "relaciones_origen": [
+    {
+      "hija": "ventas",
+      "col_hija": "id_producto",
+      "padre": "productos",
+      "col_padre": "id_producto",
+      "tipo": "N:1",
+      "nota": "Producto vendido en la línea"
+    },
+    {
+      "hija": "ventas",
+      "col_hija": "id_cliente",
+      "padre": "clientes",
+      "col_padre": "id_cliente",
+      "tipo": "N:1",
+      "nota": "Cliente de la compra"
+    },
+    {
+      "hija": "ventas",
+      "col_hija": "id_sede",
+      "padre": "tiendas",
+      "col_padre": "id_sede",
+      "tipo": "N:1",
+      "nota": "Sede que registra/despacha (CD01 = online)"
+    },
+    {
+      "hija": "ventas",
+      "col_hija": "id_transaccion",
+      "padre": "pedidos_online",
+      "col_padre": "id_pedido",
+      "tipo": "N:1",
+      "nota": "Solo ventas online; varias líneas por pedido"
+    },
+    {
+      "hija": "inventarios",
+      "col_hija": "id_producto",
+      "padre": "productos",
+      "col_padre": "id_producto",
+      "tipo": "N:1",
+      "nota": "Producto del corte mensual"
+    },
+    {
+      "hija": "inventarios",
+      "col_hija": "id_sede",
+      "padre": "tiendas",
+      "col_padre": "id_sede",
+      "tipo": "N:1",
+      "nota": "Sede o CD del corte mensual"
+    },
+    {
+      "hija": "pedidos_online",
+      "col_hija": "id_cliente",
+      "padre": "clientes",
+      "col_padre": "id_cliente",
+      "tipo": "N:1",
+      "nota": "Cliente que hizo el pedido"
+    }
+  ],
+  "relaciones_modelo": [
+    {
+      "tabla": "fact_ventas",
+      "llave": "id_producto",
+      "se une con": "dim_producto",
+      "llave destino": "id_producto",
+      "cardinalidad": "N:1"
+    },
+    {
+      "tabla": "fact_ventas",
+      "llave": "id_sede",
+      "se une con": "dim_sede",
+      "llave destino": "id_sede",
+      "cardinalidad": "N:1"
+    },
+    {
+      "tabla": "fact_ventas",
+      "llave": "id_cliente",
+      "se une con": "dim_cliente",
+      "llave destino": "id_cliente",
+      "cardinalidad": "N:1"
+    },
+    {
+      "tabla": "fact_ventas",
+      "llave": "id_transaccion",
+      "se une con": "fact_pedidos",
+      "llave destino": "id_pedido",
+      "cardinalidad": "N:1 (solo online)"
+    },
+    {
+      "tabla": "fact_inventario",
+      "llave": "id_producto",
+      "se une con": "dim_producto",
+      "llave destino": "id_producto",
+      "cardinalidad": "N:1"
+    },
+    {
+      "tabla": "fact_inventario",
+      "llave": "id_sede",
+      "se une con": "dim_sede",
+      "llave destino": "id_sede",
+      "cardinalidad": "N:1"
+    },
+    {
+      "tabla": "fact_inventario",
+      "llave": "(mes, id_sede, id_producto)",
+      "se une con": "fact_ventas",
+      "llave destino": "(mes, id_sede, id_producto)",
+      "cardinalidad": "1:N (agregado en la unión)"
+    },
+    {
+      "tabla": "fact_pedidos",
+      "llave": "id_cliente",
+      "se une con": "dim_cliente",
+      "llave destino": "id_cliente",
+      "cardinalidad": "N:1"
+    }
+  ],
+  "tablas": {
+    "dim_producto": {
+      "filas": 80,
+      "columnas": [
+        "id_producto",
+        "nombre_producto",
+        "categoria",
+        "marca",
+        "proveedor",
+        "costo_unitario_cop",
+        "precio_lista_cop",
+        "rotacion_esperada",
+        "activo",
+        "margen_unit_lista_cop",
+        "margen_pct_lista"
+      ]
+    },
+    "dim_sede": {
+      "filas": 13,
+      "columnas": [
+        "id_sede",
+        "ciudad_sede",
+        "departamento",
+        "zona",
+        "tipo_sede",
+        "indice_demanda",
+        "area_m2",
+        "fecha_apertura",
+        "meta_ventas_mensual_cop",
+        "es_tienda_fisica"
+      ]
+    },
+    "dim_cliente": {
+      "filas": 1200,
+      "columnas": [
+        "id_cliente",
+        "ciudad_residencia",
+        "fecha_registro",
+        "segmento_cliente",
+        "rango_edad",
+        "canal_preferido",
+        "genero_declarado",
+        "n_transacciones",
+        "unidades",
+        "venta_neta_cop",
+        "margen_bruto_cop",
+        "ultima_compra",
+        "primera_compra",
+        "n_categorias",
+        "tx_online",
+        "tx_tienda",
+        "ticket_promedio_cop",
+        "pct_tx_online",
+        "recencia_dias",
+        "es_omnicanal"
+      ]
+    },
+    "fact_ventas": {
+      "filas": 23470,
+      "columnas": [
+        "id_linea_venta",
+        "id_transaccion",
+        "fecha_venta",
+        "id_producto",
+        "id_cliente",
+        "id_sede",
+        "canal_venta",
+        "unidades",
+        "precio_unitario_cop",
+        "descuento_pct",
+        "venta_bruta_cop",
+        "valor_descuento_cop",
+        "venta_neta_cop",
+        "mes",
+        "nombre_producto",
+        "categoria",
+        "marca",
+        "proveedor",
+        "costo_unitario_cop",
+        "rotacion_esperada",
+        "ciudad_sede",
+        "zona_sede",
+        "tipo_sede",
+        "ciudad_residencia",
+        "segmento_cliente",
+        "rango_edad",
+        "canal_preferido",
+        "genero_declarado",
+        "estado_pedido",
+        "ciudad_entrega",
+        "dias_entrega",
+        "fue_devuelto",
+        "motivo_devolucion",
+        "es_online",
+        "venta_efectiva",
+        "ciudad_analisis",
+        "costo_total_cop",
+        "margen_bruto_cop",
+        "trimestre",
+        "dia_semana",
+        "hora"
+      ]
+    },
+    "fact_inventario": {
+      "filas": 12480,
+      "columnas": [
+        "mes",
+        "id_sede",
+        "id_producto",
+        "unidades_iniciales",
+        "unidades_vendidas_mes",
+        "unidades_finales",
+        "dias_sin_stock_estimados",
+        "unidades_reabastecidas",
+        "mes_fecha",
+        "nombre_producto",
+        "categoria",
+        "marca",
+        "proveedor",
+        "costo_unitario_cop",
+        "rotacion_esperada",
+        "activo",
+        "ciudad_sede",
+        "zona_sede",
+        "tipo_sede",
+        "venta_neta_registrada_cop",
+        "lineas_venta",
+        "valor_inventario_final_cop",
+        "hubo_quiebre",
+        "rotacion_mes",
+        "cobertura_meses"
+      ]
+    },
+    "fact_pedidos": {
+      "filas": 1377,
+      "columnas": [
+        "id_pedido",
+        "fecha_pedido",
+        "id_cliente",
+        "ciudad_entrega",
+        "canal",
+        "estado_pedido",
+        "fecha_entrega",
+        "dias_entrega",
+        "fue_devuelto",
+        "motivo_devolucion",
+        "valor_pedido_cop",
+        "mes",
+        "ciudad_residencia",
+        "segmento_cliente",
+        "rango_edad",
+        "canal_preferido",
+        "n_lineas",
+        "unidades",
+        "venta_neta_lineas_cop",
+        "costo_total_cop",
+        "margen_bruto_cop",
+        "n_categorias",
+        "venta_efectiva",
+        "entrega_a_tiempo_5d"
+      ]
+    }
+  }
+}

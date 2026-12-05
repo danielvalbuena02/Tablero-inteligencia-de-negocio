@@ -1,0 +1,1201 @@
+﻿id_cliente,ciudad_residencia,fecha_registro,segmento_cliente,rango_edad,canal_preferido,genero_declarado
+C0001,Bogotá,2024-12-01,Ocasional,26-35,Online,Femenino
+C0002,Bogotá,2024-07-07,Ocasional,36-45,Tienda física,Masculino
+C0003,Bogotá,2024-05-03,Ocasional,46-60,Sin preferencia,No especificado
+C0004,Barranquilla,2023-10-20,Frecuente,36-45,Sin preferencia,Femenino
+C0005,Medellín,2023-11-28,Frecuente,26-35,Tienda física,Masculino
+C0006,Bogotá,2022-07-24,Ocasional,26-35,Tienda física,Femenino
+C0007,Bogotá,2023-05-13,Ocasional,26-35,Online,Femenino
+C0008,Pereira,2023-02-01,Premium,36-45,Tienda física,Masculino
+C0009,Barranquilla,2022-09-17,Frecuente,36-45,Online,Femenino
+C0010,Cali,2023-08-08,Ocasional,36-45,Sin preferencia,Femenino
+C0011,Cali,2023-12-11,Frecuente,18-25,Sin preferencia,Femenino
+C0012,Pereira,2022-02-03,Frecuente,36-45,Sin preferencia,Masculino
+C0013,Pereira,2022-07-17,Frecuente,18-25,Online,Femenino
+C0014,Medellín,2022-01-25,Frecuente,26-35,Online,Masculino
+C0015,Barranquilla,2023-03-01,Frecuente,60+,Tienda física,Femenino
+C0016,Bogotá,2024-10-11,Frecuente,26-35,Sin preferencia,Masculino
+C0017,Bogotá,2024-03-10,Frecuente,26-35,Tienda física,Femenino
+C0018,Bogotá,2023-07-20,Ocasional,60+,Tienda física,Femenino
+C0019,Cali,2023-05-21,Premium,46-60,Tienda física,Femenino
+C0020,Pereira,2024-01-08,Frecuente,60+,Tienda física,Masculino
+C0021,Cali,2024-12-02,Frecuente,36-45,Tienda física,Femenino
+C0022,Barranquilla,2023-07-23,Ocasional,26-35,Tienda física,Femenino
+C0023,Bucaramanga,2023-04-15,Ocasional,60+,Sin preferencia,Femenino
+C0024,Barranquilla,2022-10-28,Ocasional,60+,Online,Masculino
+C0025,Bogotá,2024-04-30,Ocasional,26-35,Tienda física,Masculino
+C0026,Bogotá,2023-04-01,Premium,36-45,Tienda física,Femenino
+C0027,Bogotá,2023-03-18,Frecuente,26-35,Sin preferencia,Femenino
+C0028,Barranquilla,2022-09-22,Premium,46-60,Online,Masculino
+C0029,Bogotá,2023-09-25,Ocasional,36-45,Online,Masculino
+C0030,Bucaramanga,2024-03-31,Ocasional,46-60,Tienda física,Femenino
+C0031,Cali,2024-10-13,Frecuente,18-25,Online,Femenino
+C0032,Bucaramanga,2023-07-01,Frecuente,26-35,Tienda física,Femenino
+C0033,Pereira,2022-03-13,Frecuente,36-45,Online,Femenino
+C0034,Pereira,2022-02-05,Ocasional,36-45,Online,Masculino
+C0035,Pereira,2023-07-05,Ocasional,26-35,Tienda física,Femenino
+C0036,Bogotá,2024-01-03,Ocasional,26-35,Tienda física,Masculino
+C0037,Cali,2023-07-24,Ocasional,26-35,Online,Femenino
+C0038,Bogotá,2022-04-05,Ocasional,26-35,Tienda física,Masculino
+C0039,Medellín,2022-09-30,Frecuente,36-45,Tienda física,Masculino
+C0040,Medellín,2024-10-25,Ocasional,36-45,Tienda física,Masculino
+C0041,Cali,2023-07-17,Premium,36-45,Online,Masculino
+C0042,Bogotá,2022-02-06,Frecuente,36-45,Tienda física,Femenino
+C0043,Barranquilla,2024-08-12,Ocasional,26-35,Tienda física,Femenino
+C0044,Cali,2023-01-30,Ocasional,46-60,Sin preferencia,Femenino
+C0045,Bogotá,2023-07-05,Ocasional,26-35,Sin preferencia,No especificado
+C0046,Barranquilla,2024-05-19,Ocasional,36-45,Online,Femenino
+C0047,Cali,2023-11-10,Ocasional,36-45,Tienda física,Femenino
+C0048,Barranquilla,2023-08-30,Premium,36-45,Sin preferencia,No especificado
+C0049,Bogotá,2023-11-07,Ocasional,18-25,Online,Femenino
+C0050,Medellín,2024-11-15,Ocasional,26-35,Sin preferencia,Femenino
+C0051,Bogotá,2024-12-01,Ocasional,36-45,Online,Femenino
+C0052,Bogotá,2022-04-21,Frecuente,36-45,Online,Masculino
+C0053,Barranquilla,2022-08-21,Ocasional,36-45,Tienda física,Masculino
+C0054,Medellín,2024-07-26,Frecuente,46-60,Online,Masculino
+C0055,Medellín,2024-08-26,Ocasional,36-45,Online,Femenino
+C0056,Medellín,2022-03-30,Premium,36-45,Tienda física,Femenino
+C0057,Bogotá,2023-04-02,Premium,26-35,Tienda física,Masculino
+C0058,Bogotá,2022-08-14,Ocasional,36-45,Online,No especificado
+C0059,Cali,2022-11-22,Frecuente,46-60,Online,No especificado
+C0060,Barranquilla,2024-09-03,Frecuente,18-25,Online,Femenino
+C0061,Medellín,2023-02-03,Premium,60+,Tienda física,Masculino
+C0062,Cali,2024-10-28,Ocasional,18-25,Tienda física,Masculino
+C0063,Medellín,2023-10-20,Ocasional,60+,Tienda física,Masculino
+C0064,Bogotá,2022-10-14,Frecuente,46-60,Sin preferencia,Masculino
+C0065,Bogotá,2022-01-03,Ocasional,18-25,Online,Masculino
+C0066,Barranquilla,2024-07-26,Frecuente,46-60,Sin preferencia,Femenino
+C0067,Bogotá,2022-04-24,Frecuente,18-25,Online,Masculino
+C0068,Bogotá,2024-06-24,Ocasional,46-60,Online,Femenino
+C0069,Bucaramanga,2024-02-15,Frecuente,26-35,Online,Femenino
+C0070,Bogotá,2023-08-10,Frecuente,26-35,Tienda física,Femenino
+C0071,Cali,2022-10-27,Premium,26-35,Tienda física,Femenino
+C0072,Medellín,2023-07-16,Premium,36-45,Online,Femenino
+C0073,Bucaramanga,2022-07-22,Ocasional,26-35,Tienda física,Femenino
+C0074,Bogotá,2023-05-11,Ocasional,36-45,Tienda física,Femenino
+C0075,Pereira,2024-10-13,Ocasional,26-35,Sin preferencia,Femenino
+C0076,Bogotá,2022-10-08,Premium,36-45,Online,Masculino
+C0077,Cali,2022-07-27,Ocasional,26-35,Tienda física,Masculino
+C0078,Bogotá,2024-11-20,Frecuente,46-60,Sin preferencia,Femenino
+C0079,Medellín,2023-11-14,Frecuente,46-60,Sin preferencia,Masculino
+C0080,Bogotá,2023-01-07,Frecuente,18-25,Online,No especificado
+C0081,Medellín,2023-09-22,Ocasional,60+,Tienda física,Femenino
+C0082,Bogotá,2022-10-25,Ocasional,26-35,Online,Femenino
+C0083,Bogotá,2023-12-30,Ocasional,18-25,Online,Femenino
+C0084,Bogotá,2022-07-17,Ocasional,26-35,Tienda física,Femenino
+C0085,Bucaramanga,2022-06-28,Ocasional,36-45,Tienda física,Femenino
+C0086,Barranquilla,2024-01-24,Frecuente,26-35,Tienda física,Femenino
+C0087,Medellín,2023-08-20,Ocasional,26-35,Sin preferencia,Femenino
+C0088,Medellín,2024-03-08,Frecuente,18-25,Tienda física,Femenino
+C0089,Bucaramanga,2022-08-27,Ocasional,18-25,Tienda física,Masculino
+C0090,Bogotá,2024-04-18,Frecuente,36-45,Sin preferencia,Femenino
+C0091,Bucaramanga,2023-05-11,Ocasional,46-60,Sin preferencia,Femenino
+C0092,Bucaramanga,2022-10-14,Ocasional,36-45,Sin preferencia,Femenino
+C0093,Barranquilla,2022-02-08,Frecuente,36-45,Tienda física,Femenino
+C0094,Bogotá,2023-10-18,Ocasional,18-25,Tienda física,Femenino
+C0095,Bogotá,2024-07-03,Frecuente,46-60,Tienda física,Masculino
+C0096,Medellín,2022-04-15,Ocasional,18-25,Online,Femenino
+C0097,Medellín,2022-06-07,Ocasional,18-25,Sin preferencia,Masculino
+C0098,Bogotá,2024-05-22,Frecuente,46-60,Online,Masculino
+C0099,Bogotá,2024-11-30,Frecuente,26-35,Online,Masculino
+C0100,Bogotá,2024-08-02,Frecuente,26-35,Sin preferencia,Femenino
+C0101,Cali,2024-11-08,Ocasional,36-45,Online,Masculino
+C0102,Cali,2022-03-24,Premium,26-35,Online,Femenino
+C0103,Barranquilla,2023-11-09,Ocasional,18-25,Sin preferencia,Femenino
+C0104,Cali,2023-08-25,Ocasional,60+,Tienda física,Femenino
+C0105,Bucaramanga,2023-09-14,Ocasional,26-35,Online,Masculino
+C0106,Bogotá,2024-01-08,Ocasional,46-60,Online,Masculino
+C0107,Medellín,2023-11-15,Premium,46-60,Sin preferencia,Femenino
+C0108,Bogotá,2023-01-07,Frecuente,18-25,Sin preferencia,Femenino
+C0109,Cali,2022-01-12,Ocasional,26-35,Online,Masculino
+C0110,Medellín,2024-02-17,Frecuente,60+,Tienda física,Femenino
+C0111,Bogotá,2022-04-06,Ocasional,26-35,Online,Femenino
+C0112,Pereira,2024-04-28,Ocasional,18-25,Online,Masculino
+C0113,Bogotá,2024-02-04,Ocasional,36-45,Tienda física,Femenino
+C0114,Bogotá,2022-03-03,Ocasional,60+,Online,Masculino
+C0115,Bogotá,2024-06-03,Ocasional,46-60,Sin preferencia,Masculino
+C0116,Pereira,2024-03-15,Premium,60+,Tienda física,Femenino
+C0117,Bogotá,2024-06-13,Ocasional,46-60,Online,Masculino
+C0118,Bogotá,2024-02-24,Ocasional,26-35,Sin preferencia,Masculino
+C0119,Cali,2022-04-04,Ocasional,26-35,Sin preferencia,Masculino
+C0120,Bogotá,2024-08-01,Premium,18-25,Sin preferencia,Femenino
+C0121,Bogotá,2024-04-24,Ocasional,26-35,Tienda física,Femenino
+C0122,Cali,2024-05-28,Frecuente,46-60,Tienda física,Masculino
+C0123,Bogotá,2024-11-23,Ocasional,60+,Sin preferencia,Masculino
+C0124,Medellín,2022-08-09,Ocasional,36-45,Online,Femenino
+C0125,Bogotá,2022-09-16,Premium,36-45,Sin preferencia,Femenino
+C0126,Medellín,2022-03-29,Ocasional,26-35,Tienda física,Femenino
+C0127,Bucaramanga,2024-11-17,Frecuente,26-35,Tienda física,Masculino
+C0128,Bogotá,2024-06-25,Premium,46-60,Online,Femenino
+C0129,Bogotá,2022-11-17,Ocasional,18-25,Tienda física,Masculino
+C0130,Cali,2023-02-20,Frecuente,46-60,Tienda física,Masculino
+C0131,Medellín,2023-12-16,Ocasional,60+,Tienda física,Femenino
+C0132,Medellín,2022-05-28,Ocasional,18-25,Online,Femenino
+C0133,Bucaramanga,2023-09-15,Frecuente,26-35,Online,Masculino
+C0134,Medellín,2022-02-27,Premium,26-35,Tienda física,Masculino
+C0135,Barranquilla,2024-09-08,Ocasional,46-60,Online,No especificado
+C0136,Medellín,2023-08-21,Frecuente,26-35,Sin preferencia,Femenino
+C0137,Cali,2022-10-16,Frecuente,36-45,Online,Masculino
+C0138,Medellín,2023-11-21,Frecuente,26-35,Tienda física,Femenino
+C0139,Bogotá,2024-03-14,Frecuente,36-45,Online,Femenino
+C0140,Bogotá,2024-03-28,Ocasional,46-60,Sin preferencia,Femenino
+C0141,Cali,2024-03-11,Ocasional,18-25,Tienda física,Masculino
+C0142,Bucaramanga,2022-07-13,Ocasional,36-45,Online,No especificado
+C0143,Cali,2024-04-25,Frecuente,26-35,Sin preferencia,Femenino
+C0144,Cali,2022-06-12,Ocasional,26-35,Sin preferencia,Masculino
+C0145,Medellín,2022-10-08,Frecuente,26-35,Online,Masculino
+C0146,Cali,2022-04-04,Ocasional,26-35,Sin preferencia,Masculino
+C0147,Barranquilla,2022-05-15,Frecuente,46-60,Sin preferencia,Masculino
+C0148,Medellín,2023-11-05,Ocasional,36-45,Tienda física,Femenino
+C0149,Medellín,2023-12-18,Ocasional,46-60,Sin preferencia,Femenino
+C0150,Bogotá,2024-11-06,Ocasional,46-60,Sin preferencia,Femenino
+C0151,Barranquilla,2023-06-03,Ocasional,60+,Tienda física,Femenino
+C0152,Medellín,2022-05-23,Frecuente,60+,Sin preferencia,Femenino
+C0153,Bogotá,2022-02-11,Ocasional,46-60,Online,Femenino
+C0154,Barranquilla,2023-02-26,Ocasional,26-35,Online,Masculino
+C0155,Cali,2024-10-27,Premium,60+,Online,Femenino
+C0156,Cali,2023-01-26,Premium,26-35,Tienda física,Femenino
+C0157,Bogotá,2024-06-08,Ocasional,46-60,Sin preferencia,Masculino
+C0158,Medellín,2022-02-05,Ocasional,46-60,Sin preferencia,Masculino
+C0159,Bucaramanga,2024-08-12,Frecuente,18-25,Tienda física,Masculino
+C0160,Bogotá,2023-04-07,Ocasional,18-25,Tienda física,Masculino
+C0161,Bogotá,2023-05-25,Frecuente,26-35,Tienda física,Masculino
+C0162,Barranquilla,2023-10-10,Ocasional,46-60,Tienda física,Femenino
+C0163,Cali,2022-06-10,Frecuente,36-45,Online,Femenino
+C0164,Bogotá,2023-03-17,Ocasional,26-35,Online,Femenino
+C0165,Bogotá,2022-09-06,Ocasional,46-60,Tienda física,No especificado
+C0166,Bogotá,2024-12-08,Frecuente,26-35,Tienda física,Masculino
+C0167,Pereira,2024-03-05,Ocasional,26-35,Online,Femenino
+C0168,Cali,2022-06-29,Frecuente,36-45,Sin preferencia,Masculino
+C0169,Bogotá,2022-02-03,Frecuente,36-45,Tienda física,Femenino
+C0170,Cali,2023-03-21,Frecuente,36-45,Tienda física,Femenino
+C0171,Medellín,2022-09-03,Frecuente,36-45,Tienda física,Femenino
+C0172,Bogotá,2022-10-03,Frecuente,36-45,Tienda física,Masculino
+C0173,Medellín,2023-01-20,Premium,18-25,Tienda física,Masculino
+C0174,Bogotá,2022-04-18,Frecuente,26-35,Tienda física,Femenino
+C0175,Medellín,2022-04-28,Ocasional,46-60,Tienda física,Femenino
+C0176,Bogotá,2022-12-01,Ocasional,26-35,Online,Femenino
+C0177,Bucaramanga,2022-03-31,Ocasional,18-25,Tienda física,Masculino
+C0178,Bogotá,2024-03-17,Frecuente,46-60,Sin preferencia,Masculino
+C0179,Pereira,2024-07-05,Ocasional,26-35,Sin preferencia,Masculino
+C0180,Barranquilla,2022-12-10,Ocasional,60+,Online,Masculino
+C0181,Pereira,2022-03-04,Ocasional,36-45,Tienda física,Femenino
+C0182,Bogotá,2022-04-20,Ocasional,46-60,Online,Femenino
+C0183,Medellín,2022-03-24,Frecuente,60+,Sin preferencia,Femenino
+C0184,Bogotá,2023-01-17,Ocasional,36-45,Tienda física,Masculino
+C0185,Medellín,2024-06-18,Ocasional,26-35,Tienda física,Femenino
+C0186,Cali,2023-05-12,Ocasional,26-35,Online,Masculino
+C0187,Bogotá,2024-04-24,Premium,36-45,Online,Femenino
+C0188,Pereira,2023-04-25,Ocasional,60+,Online,Femenino
+C0189,Bogotá,2024-03-25,Frecuente,18-25,Online,Masculino
+C0190,Medellín,2024-09-17,Ocasional,18-25,Sin preferencia,Femenino
+C0191,Bucaramanga,2024-02-21,Frecuente,26-35,Tienda física,Masculino
+C0192,Medellín,2024-04-28,Ocasional,60+,Sin preferencia,Masculino
+C0193,Bogotá,2024-04-11,Frecuente,26-35,Tienda física,Masculino
+C0194,Medellín,2023-12-12,Frecuente,60+,Online,Femenino
+C0195,Bogotá,2023-02-23,Ocasional,46-60,Sin preferencia,Femenino
+C0196,Bogotá,2022-03-11,Frecuente,18-25,Online,Femenino
+C0197,Cali,2024-07-31,Frecuente,26-35,Online,Femenino
+C0198,Medellín,2022-06-12,Ocasional,26-35,Tienda física,Femenino
+C0199,Bogotá,2022-12-12,Premium,26-35,Sin preferencia,No especificado
+C0200,Bogotá,2024-12-11,Frecuente,46-60,Online,Femenino
+C0201,Medellín,2024-09-26,Ocasional,60+,Sin preferencia,Femenino
+C0202,Cali,2023-01-22,Ocasional,46-60,Tienda física,Masculino
+C0203,Barranquilla,2022-01-26,Ocasional,46-60,Tienda física,Masculino
+C0204,Bucaramanga,2024-09-18,Frecuente,26-35,Tienda física,Femenino
+C0205,Pereira,2022-07-24,Ocasional,26-35,Sin preferencia,Femenino
+C0206,Bucaramanga,2024-11-02,Frecuente,46-60,Sin preferencia,Masculino
+C0207,Pereira,2022-03-10,Frecuente,36-45,Online,Masculino
+C0208,Pereira,2022-08-09,Frecuente,36-45,Tienda física,Femenino
+C0209,Bogotá,2024-09-13,Ocasional,18-25,Sin preferencia,Femenino
+C0210,Pereira,2022-07-27,Frecuente,18-25,Tienda física,Femenino
+C0211,Pereira,2023-05-04,Ocasional,60+,Sin preferencia,Femenino
+C0212,Bogotá,2023-10-26,Ocasional,18-25,Tienda física,Masculino
+C0213,Bucaramanga,2024-05-21,Frecuente,26-35,Sin preferencia,Masculino
+C0214,Bucaramanga,2023-08-14,Premium,26-35,Tienda física,Femenino
+C0215,Medellín,2023-04-09,Ocasional,46-60,Online,Femenino
+C0216,Bogotá,2022-08-22,Frecuente,36-45,Tienda física,Femenino
+C0217,Cali,2022-09-29,Premium,26-35,Tienda física,Masculino
+C0218,Medellín,2022-03-12,Ocasional,26-35,Sin preferencia,Masculino
+C0219,Medellín,2024-08-12,Ocasional,36-45,Tienda física,Masculino
+C0220,Bogotá,2022-05-18,Premium,26-35,Sin preferencia,Femenino
+C0221,Bogotá,2024-04-07,Frecuente,46-60,Tienda física,Masculino
+C0222,Bucaramanga,2023-12-06,Frecuente,26-35,Online,Masculino
+C0223,Pereira,2024-08-15,Ocasional,46-60,Online,Masculino
+C0224,Medellín,2023-02-26,Ocasional,46-60,Tienda física,Femenino
+C0225,Cali,2022-04-15,Frecuente,26-35,Tienda física,No especificado
+C0226,Bogotá,2024-04-21,Ocasional,26-35,Online,Masculino
+C0227,Barranquilla,2023-12-23,Ocasional,26-35,Tienda física,Femenino
+C0228,Bogotá,2022-04-29,Ocasional,18-25,Online,Masculino
+C0229,Bogotá,2022-02-10,Frecuente,46-60,Sin preferencia,Femenino
+C0230,Barranquilla,2022-08-19,Ocasional,26-35,Tienda física,Femenino
+C0231,Medellín,2022-01-29,Frecuente,26-35,Tienda física,Femenino
+C0232,Medellín,2023-05-08,Ocasional,26-35,Tienda física,Masculino
+C0233,Pereira,2022-11-28,Frecuente,46-60,Sin preferencia,Masculino
+C0234,Bucaramanga,2023-05-18,Premium,46-60,Tienda física,Femenino
+C0235,Bogotá,2024-02-18,Ocasional,26-35,Online,Masculino
+C0236,Barranquilla,2024-02-10,Ocasional,26-35,Sin preferencia,Masculino
+C0237,Pereira,2024-02-03,Frecuente,26-35,Tienda física,Femenino
+C0238,Cali,2024-12-06,Premium,26-35,Online,Femenino
+C0239,Bogotá,2024-02-08,Ocasional,60+,Tienda física,Masculino
+C0240,Cali,2024-08-22,Ocasional,26-35,Sin preferencia,Femenino
+C0241,Bucaramanga,2024-03-06,Frecuente,46-60,Tienda física,Femenino
+C0242,Pereira,2023-03-09,Ocasional,26-35,Tienda física,Femenino
+C0243,Barranquilla,2024-07-06,Ocasional,46-60,Tienda física,Femenino
+C0244,Medellín,2024-11-21,Premium,18-25,Tienda física,Masculino
+C0245,Barranquilla,2023-04-29,Ocasional,46-60,Tienda física,Femenino
+C0246,Bogotá,2024-07-16,Ocasional,26-35,Sin preferencia,Masculino
+C0247,Cali,2022-01-18,Ocasional,26-35,Sin preferencia,Femenino
+C0248,Cali,2024-06-14,Frecuente,18-25,Tienda física,Femenino
+C0249,Bogotá,2024-05-25,Ocasional,46-60,Sin preferencia,Masculino
+C0250,Bogotá,2022-07-31,Ocasional,26-35,Tienda física,No especificado
+C0251,Medellín,2022-08-13,Frecuente,26-35,Tienda física,Femenino
+C0252,Cali,2022-03-15,Frecuente,26-35,Sin preferencia,Masculino
+C0253,Barranquilla,2024-10-09,Ocasional,46-60,Tienda física,Masculino
+C0254,Cali,2023-07-21,Ocasional,46-60,Sin preferencia,Masculino
+C0255,Medellín,2023-06-17,Ocasional,46-60,Sin preferencia,Masculino
+C0256,Bogotá,2024-06-09,Ocasional,26-35,Online,Masculino
+C0257,Medellín,2023-09-04,Frecuente,46-60,Tienda física,Masculino
+C0258,Cali,2024-01-29,Ocasional,26-35,Sin preferencia,No especificado
+C0259,Cali,2022-04-20,Premium,26-35,Online,Femenino
+C0260,Pereira,2022-10-18,Ocasional,26-35,Sin preferencia,Femenino
+C0261,Barranquilla,2024-06-17,Premium,46-60,Tienda física,Masculino
+C0262,Bogotá,2024-10-29,Frecuente,36-45,Sin preferencia,Femenino
+C0263,Bogotá,2023-09-17,Frecuente,36-45,Tienda física,Femenino
+C0264,Bucaramanga,2024-03-16,Ocasional,26-35,Sin preferencia,Femenino
+C0265,Cali,2024-08-07,Frecuente,46-60,Sin preferencia,Femenino
+C0266,Medellín,2022-06-26,Frecuente,26-35,Tienda física,Femenino
+C0267,Pereira,2023-11-20,Frecuente,46-60,Online,Femenino
+C0268,Medellín,2023-06-06,Frecuente,26-35,Sin preferencia,Masculino
+C0269,Bogotá,2022-06-19,Ocasional,60+,Sin preferencia,Masculino
+C0270,Bogotá,2024-01-13,Ocasional,26-35,Tienda física,Femenino
+C0271,Bogotá,2024-05-29,Ocasional,18-25,Sin preferencia,Masculino
+C0272,Barranquilla,2022-10-05,Frecuente,46-60,Online,Masculino
+C0273,Cali,2024-10-14,Ocasional,26-35,Tienda física,Masculino
+C0274,Bogotá,2022-07-23,Ocasional,26-35,Sin preferencia,Femenino
+C0275,Cali,2024-04-18,Ocasional,46-60,Tienda física,Femenino
+C0276,Cali,2024-03-13,Premium,26-35,Online,Femenino
+C0277,Medellín,2022-07-17,Frecuente,36-45,Tienda física,Masculino
+C0278,Cali,2023-11-29,Frecuente,18-25,Tienda física,Femenino
+C0279,Bogotá,2022-10-19,Ocasional,46-60,Tienda física,Masculino
+C0280,Medellín,2023-08-21,Frecuente,26-35,Online,Masculino
+C0281,Bucaramanga,2024-01-12,Ocasional,36-45,Online,Femenino
+C0282,Medellín,2024-03-03,Ocasional,60+,Online,Femenino
+C0283,Pereira,2023-02-24,Ocasional,26-35,Tienda física,Femenino
+C0284,Medellín,2023-02-13,Frecuente,46-60,Tienda física,Masculino
+C0285,Bogotá,2023-06-07,Ocasional,36-45,Tienda física,Masculino
+C0286,Medellín,2023-06-21,Frecuente,26-35,Sin preferencia,Masculino
+C0287,Cali,2022-02-09,Premium,26-35,Tienda física,Femenino
+C0288,Bogotá,2022-07-03,Frecuente,60+,Sin preferencia,Masculino
+C0289,Cali,2023-03-17,Premium,26-35,Online,Masculino
+C0290,Bogotá,2024-09-25,Ocasional,60+,Sin preferencia,Masculino
+C0291,Barranquilla,2022-06-23,Ocasional,36-45,Online,Masculino
+C0292,Cali,2023-03-19,Ocasional,46-60,Tienda física,Femenino
+C0293,Bogotá,2022-11-10,Frecuente,26-35,Tienda física,Masculino
+C0294,Medellín,2022-09-04,Ocasional,26-35,Tienda física,Masculino
+C0295,Bogotá,2022-12-16,Ocasional,36-45,Tienda física,Masculino
+C0296,Bogotá,2023-04-15,Frecuente,26-35,Tienda física,Femenino
+C0297,Barranquilla,2023-12-04,Ocasional,26-35,Sin preferencia,Masculino
+C0298,Bogotá,2023-07-08,Ocasional,36-45,Online,Masculino
+C0299,Pereira,2024-08-31,Ocasional,26-35,Tienda física,Femenino
+C0300,Bogotá,2022-04-20,Ocasional,36-45,Tienda física,Femenino
+C0301,Cali,2022-05-20,Frecuente,46-60,Online,Femenino
+C0302,Medellín,2022-07-26,Frecuente,26-35,Tienda física,Femenino
+C0303,Medellín,2022-09-25,Ocasional,46-60,Sin preferencia,Femenino
+C0304,Bucaramanga,2024-07-11,Ocasional,60+,Sin preferencia,Femenino
+C0305,Barranquilla,2023-02-08,Premium,60+,Online,Femenino
+C0306,Barranquilla,2024-04-06,Frecuente,36-45,Tienda física,Masculino
+C0307,Bogotá,2023-05-27,Ocasional,46-60,Sin preferencia,Femenino
+C0308,Medellín,2024-02-15,Ocasional,60+,Online,Femenino
+C0309,Bogotá,2024-11-21,Ocasional,60+,Online,Femenino
+C0310,Bucaramanga,2024-05-29,Ocasional,46-60,Tienda física,Masculino
+C0311,Bucaramanga,2023-09-23,Frecuente,60+,Tienda física,Femenino
+C0312,Cali,2023-08-14,Ocasional,18-25,Tienda física,Masculino
+C0313,Bogotá,2023-12-23,Frecuente,36-45,Sin preferencia,Femenino
+C0314,Pereira,2024-12-09,Frecuente,18-25,Sin preferencia,Masculino
+C0315,Bogotá,2023-01-17,Frecuente,18-25,Tienda física,Femenino
+C0316,Medellín,2023-03-19,Ocasional,36-45,Tienda física,Femenino
+C0317,Cali,2024-08-11,Frecuente,18-25,Tienda física,Femenino
+C0318,Medellín,2023-12-16,Ocasional,46-60,Tienda física,Masculino
+C0319,Medellín,2023-02-20,Ocasional,26-35,Tienda física,Femenino
+C0320,Barranquilla,2024-08-03,Premium,18-25,Online,Masculino
+C0321,Bogotá,2023-12-24,Frecuente,60+,Sin preferencia,Femenino
+C0322,Medellín,2024-06-12,Ocasional,18-25,Tienda física,No especificado
+C0323,Bogotá,2022-03-04,Frecuente,26-35,Tienda física,No especificado
+C0324,Medellín,2024-02-07,Ocasional,18-25,Sin preferencia,Femenino
+C0325,Medellín,2022-02-11,Ocasional,60+,Online,No especificado
+C0326,Bogotá,2024-10-02,Ocasional,46-60,Tienda física,Femenino
+C0327,Bucaramanga,2023-05-09,Ocasional,60+,Tienda física,Femenino
+C0328,Bogotá,2024-10-27,Ocasional,26-35,Online,Femenino
+C0329,Cali,2024-03-21,Ocasional,26-35,Online,Femenino
+C0330,Bogotá,2023-02-14,Frecuente,36-45,Tienda física,Masculino
+C0331,Bogotá,2023-08-11,Ocasional,18-25,Tienda física,Masculino
+C0332,Bogotá,2024-09-18,Frecuente,60+,Online,Masculino
+C0333,Cali,2022-11-21,Ocasional,26-35,Online,Masculino
+C0334,Bogotá,2024-10-06,Frecuente,18-25,Sin preferencia,Femenino
+C0335,Bogotá,2024-09-10,Ocasional,26-35,Tienda física,Femenino
+C0336,Bogotá,2022-11-07,Ocasional,26-35,Tienda física,Femenino
+C0337,Bogotá,2023-06-23,Ocasional,46-60,Sin preferencia,Masculino
+C0338,Medellín,2022-06-04,Ocasional,26-35,Sin preferencia,Masculino
+C0339,Barranquilla,2024-08-22,Ocasional,46-60,Sin preferencia,Femenino
+C0340,Bucaramanga,2022-04-22,Ocasional,60+,Sin preferencia,Femenino
+C0341,Cali,2024-02-23,Frecuente,46-60,Online,Masculino
+C0342,Bogotá,2024-12-27,Ocasional,26-35,Tienda física,Femenino
+C0343,Bogotá,2023-07-22,Ocasional,46-60,Tienda física,Masculino
+C0344,Medellín,2022-09-18,Ocasional,36-45,Tienda física,Femenino
+C0345,Medellín,2023-01-30,Ocasional,36-45,Tienda física,Masculino
+C0346,Bogotá,2022-03-28,Premium,46-60,Sin preferencia,Masculino
+C0347,Bogotá,2022-01-01,Ocasional,46-60,Online,Femenino
+C0348,Bucaramanga,2023-12-04,Ocasional,36-45,Online,Femenino
+C0349,Medellín,2024-07-11,Ocasional,36-45,Tienda física,Masculino
+C0350,Bogotá,2023-07-07,Premium,46-60,Tienda física,Femenino
+C0351,Medellín,2023-05-20,Ocasional,18-25,Tienda física,No especificado
+C0352,Medellín,2024-01-04,Frecuente,36-45,Sin preferencia,Femenino
+C0353,Bogotá,2022-02-27,Premium,26-35,Tienda física,Femenino
+C0354,Medellín,2022-07-10,Ocasional,46-60,Tienda física,Masculino
+C0355,Bogotá,2022-10-22,Frecuente,26-35,Online,Femenino
+C0356,Pereira,2022-11-06,Frecuente,46-60,Tienda física,Femenino
+C0357,Bogotá,2023-09-26,Ocasional,18-25,Tienda física,Femenino
+C0358,Medellín,2022-08-16,Ocasional,26-35,Online,Femenino
+C0359,Bogotá,2024-07-13,Frecuente,26-35,Online,No especificado
+C0360,Medellín,2022-06-02,Premium,46-60,Tienda física,Femenino
+C0361,Cali,2023-07-11,Ocasional,18-25,Online,Femenino
+C0362,Cali,2022-09-14,Ocasional,46-60,Sin preferencia,Masculino
+C0363,Cali,2023-08-30,Frecuente,46-60,Tienda física,Masculino
+C0364,Bogotá,2023-03-27,Frecuente,36-45,Tienda física,Femenino
+C0365,Bogotá,2024-03-17,Ocasional,18-25,Sin preferencia,Masculino
+C0366,Bogotá,2024-01-19,Ocasional,60+,Online,Masculino
+C0367,Bogotá,2023-09-27,Ocasional,46-60,Tienda física,Femenino
+C0368,Cali,2023-09-28,Premium,46-60,Tienda física,Masculino
+C0369,Medellín,2023-11-14,Ocasional,26-35,Online,Masculino
+C0370,Pereira,2022-05-27,Ocasional,26-35,Tienda física,Femenino
+C0371,Bogotá,2022-03-27,Frecuente,36-45,Sin preferencia,Femenino
+C0372,Bogotá,2023-02-03,Ocasional,18-25,Tienda física,No especificado
+C0373,Bogotá,2022-09-14,Frecuente,36-45,Online,Femenino
+C0374,Barranquilla,2024-12-31,Ocasional,26-35,Online,Masculino
+C0375,Bogotá,2024-09-23,Ocasional,26-35,Tienda física,Masculino
+C0376,Bogotá,2024-10-04,Frecuente,18-25,Sin preferencia,Masculino
+C0377,Bogotá,2022-01-02,Ocasional,46-60,Tienda física,Masculino
+C0378,Medellín,2024-12-08,Frecuente,36-45,Online,No especificado
+C0379,Bogotá,2024-01-16,Ocasional,26-35,Sin preferencia,Masculino
+C0380,Cali,2022-09-03,Ocasional,26-35,Tienda física,Masculino
+C0381,Medellín,2024-05-02,Ocasional,26-35,Tienda física,Femenino
+C0382,Bucaramanga,2022-09-29,Frecuente,18-25,Online,Masculino
+C0383,Bogotá,2023-12-25,Ocasional,18-25,Sin preferencia,No especificado
+C0384,Bogotá,2024-07-22,Frecuente,18-25,Online,Masculino
+C0385,Bogotá,2023-07-10,Frecuente,60+,Tienda física,Femenino
+C0386,Bogotá,2022-09-23,Frecuente,36-45,Sin preferencia,Masculino
+C0387,Bucaramanga,2024-01-09,Ocasional,36-45,Tienda física,Femenino
+C0388,Pereira,2024-10-28,Frecuente,60+,Tienda física,Masculino
+C0389,Medellín,2023-10-20,Ocasional,36-45,Tienda física,Masculino
+C0390,Bogotá,2022-07-11,Ocasional,46-60,Tienda física,Masculino
+C0391,Cali,2024-11-29,Frecuente,36-45,Online,Masculino
+C0392,Cali,2022-01-04,Frecuente,26-35,Online,No especificado
+C0393,Medellín,2024-08-29,Ocasional,46-60,Sin preferencia,Femenino
+C0394,Bogotá,2024-06-08,Ocasional,36-45,Online,Femenino
+C0395,Medellín,2022-04-10,Frecuente,36-45,Online,Masculino
+C0396,Barranquilla,2023-06-12,Frecuente,36-45,Online,Femenino
+C0397,Bogotá,2024-11-06,Frecuente,36-45,Tienda física,Masculino
+C0398,Bogotá,2024-04-21,Frecuente,46-60,Online,Masculino
+C0399,Bogotá,2024-09-28,Frecuente,46-60,Online,Femenino
+C0400,Bogotá,2023-11-23,Ocasional,26-35,Tienda física,No especificado
+C0401,Medellín,2024-02-22,Ocasional,26-35,Sin preferencia,Femenino
+C0402,Barranquilla,2023-11-16,Frecuente,18-25,Online,No especificado
+C0403,Medellín,2023-10-15,Premium,46-60,Online,Masculino
+C0404,Bogotá,2024-01-05,Frecuente,36-45,Tienda física,Masculino
+C0405,Pereira,2023-05-19,Ocasional,18-25,Sin preferencia,Masculino
+C0406,Medellín,2023-01-22,Frecuente,26-35,Tienda física,Femenino
+C0407,Bogotá,2023-04-16,Frecuente,18-25,Tienda física,Masculino
+C0408,Bogotá,2024-08-12,Ocasional,36-45,Tienda física,Masculino
+C0409,Bucaramanga,2024-08-23,Premium,46-60,Sin preferencia,Masculino
+C0410,Cali,2022-03-30,Frecuente,36-45,Tienda física,No especificado
+C0411,Medellín,2024-12-15,Ocasional,18-25,Online,Masculino
+C0412,Medellín,2024-12-30,Ocasional,26-35,Online,Femenino
+C0413,Pereira,2023-11-21,Ocasional,26-35,Online,Masculino
+C0414,Cali,2023-03-10,Premium,26-35,Online,Femenino
+C0415,Bogotá,2023-06-24,Ocasional,36-45,Online,Masculino
+C0416,Medellín,2022-09-22,Frecuente,26-35,Tienda física,Femenino
+C0417,Cali,2023-01-06,Ocasional,36-45,Online,Masculino
+C0418,Medellín,2024-05-02,Frecuente,36-45,Sin preferencia,Femenino
+C0419,Bucaramanga,2024-04-21,Frecuente,18-25,Tienda física,Femenino
+C0420,Medellín,2022-01-22,Ocasional,26-35,Tienda física,Femenino
+C0421,Barranquilla,2023-04-22,Frecuente,18-25,Tienda física,Masculino
+C0422,Bogotá,2023-04-27,Ocasional,60+,Sin preferencia,Femenino
+C0423,Cali,2024-06-25,Frecuente,18-25,Tienda física,Masculino
+C0424,Bogotá,2024-03-11,Frecuente,26-35,Sin preferencia,Masculino
+C0425,Medellín,2022-11-18,Ocasional,36-45,Tienda física,Masculino
+C0426,Barranquilla,2024-12-16,Premium,46-60,Sin preferencia,Femenino
+C0427,Pereira,2022-01-19,Ocasional,36-45,Tienda física,Femenino
+C0428,Bogotá,2022-10-23,Ocasional,36-45,Sin preferencia,Masculino
+C0429,Medellín,2024-06-26,Ocasional,26-35,Sin preferencia,Femenino
+C0430,Cali,2022-01-14,Frecuente,36-45,Sin preferencia,Femenino
+C0431,Bucaramanga,2023-10-30,Frecuente,36-45,Sin preferencia,No especificado
+C0432,Medellín,2024-05-30,Frecuente,46-60,Tienda física,Masculino
+C0433,Medellín,2022-09-21,Ocasional,26-35,Sin preferencia,Femenino
+C0434,Medellín,2023-12-29,Ocasional,36-45,Sin preferencia,Masculino
+C0435,Bogotá,2022-06-28,Ocasional,36-45,Tienda física,Femenino
+C0436,Medellín,2024-08-17,Frecuente,36-45,Tienda física,Masculino
+C0437,Cali,2022-10-26,Frecuente,46-60,Tienda física,Masculino
+C0438,Bogotá,2024-04-02,Frecuente,26-35,Online,Femenino
+C0439,Medellín,2022-12-03,Ocasional,46-60,Sin preferencia,Masculino
+C0440,Bogotá,2023-12-24,Frecuente,18-25,Tienda física,Masculino
+C0441,Cali,2022-07-03,Ocasional,46-60,Online,Femenino
+C0442,Bucaramanga,2022-03-22,Ocasional,26-35,Online,No especificado
+C0443,Bogotá,2023-09-26,Ocasional,46-60,Tienda física,Masculino
+C0444,Pereira,2024-07-26,Ocasional,36-45,Online,Masculino
+C0445,Bogotá,2023-06-12,Ocasional,46-60,Sin preferencia,Femenino
+C0446,Medellín,2024-09-21,Frecuente,18-25,Tienda física,Masculino
+C0447,Bogotá,2023-07-19,Ocasional,26-35,Online,Masculino
+C0448,Medellín,2024-01-01,Ocasional,46-60,Tienda física,Masculino
+C0449,Bogotá,2022-04-10,Ocasional,26-35,Online,Femenino
+C0450,Bogotá,2024-02-14,Frecuente,46-60,Tienda física,Masculino
+C0451,Barranquilla,2022-09-08,Frecuente,36-45,Online,Masculino
+C0452,Bucaramanga,2022-02-27,Ocasional,26-35,Tienda física,No especificado
+C0453,Medellín,2022-06-30,Frecuente,60+,Tienda física,Masculino
+C0454,Bucaramanga,2024-09-24,Ocasional,46-60,Tienda física,Masculino
+C0455,Medellín,2022-09-12,Ocasional,18-25,Tienda física,Masculino
+C0456,Bogotá,2022-06-19,Ocasional,36-45,Online,Masculino
+C0457,Pereira,2023-05-09,Frecuente,18-25,Online,No especificado
+C0458,Barranquilla,2024-09-08,Frecuente,36-45,Tienda física,Masculino
+C0459,Barranquilla,2023-05-26,Ocasional,18-25,Online,Femenino
+C0460,Bogotá,2023-06-02,Ocasional,46-60,Tienda física,Femenino
+C0461,Bogotá,2024-06-03,Frecuente,18-25,Tienda física,Masculino
+C0462,Bogotá,2023-11-01,Frecuente,26-35,Sin preferencia,Femenino
+C0463,Cali,2023-05-02,Premium,60+,Online,Femenino
+C0464,Bogotá,2022-03-16,Frecuente,46-60,Tienda física,Femenino
+C0465,Medellín,2022-10-03,Frecuente,36-45,Online,Femenino
+C0466,Bogotá,2023-04-27,Ocasional,46-60,Tienda física,Femenino
+C0467,Bogotá,2024-11-10,Frecuente,26-35,Tienda física,Masculino
+C0468,Bogotá,2024-03-16,Ocasional,26-35,Sin preferencia,Femenino
+C0469,Cali,2023-04-14,Frecuente,26-35,Online,Femenino
+C0470,Medellín,2023-11-18,Ocasional,26-35,Tienda física,Femenino
+C0471,Bogotá,2022-08-10,Frecuente,60+,Tienda física,Masculino
+C0472,Medellín,2023-07-08,Ocasional,26-35,Tienda física,Femenino
+C0473,Bogotá,2022-09-18,Ocasional,18-25,Tienda física,Femenino
+C0474,Medellín,2024-12-24,Ocasional,36-45,Tienda física,Femenino
+C0475,Pereira,2024-10-15,Ocasional,18-25,Sin preferencia,Masculino
+C0476,Cali,2022-11-21,Premium,18-25,Sin preferencia,Femenino
+C0477,Cali,2022-05-29,Ocasional,60+,Tienda física,No especificado
+C0478,Bogotá,2024-03-18,Frecuente,60+,Tienda física,Masculino
+C0479,Medellín,2022-09-29,Ocasional,36-45,Online,Femenino
+C0480,Bogotá,2022-05-30,Ocasional,46-60,Tienda física,Masculino
+C0481,Pereira,2022-12-09,Ocasional,36-45,Tienda física,Masculino
+C0482,Cali,2022-09-16,Frecuente,26-35,Online,Masculino
+C0483,Bogotá,2022-05-28,Frecuente,36-45,Tienda física,Femenino
+C0484,Bogotá,2024-07-18,Ocasional,18-25,Sin preferencia,Femenino
+C0485,Barranquilla,2022-07-29,Ocasional,26-35,Tienda física,Masculino
+C0486,Pereira,2022-06-16,Frecuente,18-25,Sin preferencia,Femenino
+C0487,Bucaramanga,2023-01-10,Ocasional,18-25,Tienda física,Femenino
+C0488,Bucaramanga,2024-12-13,Frecuente,60+,Tienda física,Masculino
+C0489,Bogotá,2022-07-17,Ocasional,26-35,Online,Femenino
+C0490,Medellín,2022-06-07,Frecuente,18-25,Sin preferencia,Masculino
+C0491,Barranquilla,2022-12-13,Frecuente,36-45,Sin preferencia,Masculino
+C0492,Bogotá,2022-04-30,Ocasional,36-45,Tienda física,Femenino
+C0493,Bogotá,2022-06-10,Ocasional,36-45,Sin preferencia,Masculino
+C0494,Bogotá,2022-04-12,Ocasional,36-45,Tienda física,Masculino
+C0495,Bogotá,2023-05-02,Ocasional,46-60,Online,Femenino
+C0496,Cali,2023-04-11,Ocasional,46-60,Online,Femenino
+C0497,Bogotá,2023-09-15,Ocasional,46-60,Sin preferencia,Masculino
+C0498,Bogotá,2024-04-12,Frecuente,60+,Tienda física,Femenino
+C0499,Bogotá,2022-01-25,Frecuente,26-35,Online,Femenino
+C0500,Bogotá,2022-07-08,Ocasional,46-60,Online,Femenino
+C0501,Barranquilla,2022-08-20,Ocasional,26-35,Sin preferencia,Masculino
+C0502,Cali,2024-10-02,Ocasional,26-35,Online,Femenino
+C0503,Bucaramanga,2022-02-17,Ocasional,46-60,Sin preferencia,Femenino
+C0504,Cali,2023-11-11,Premium,26-35,Sin preferencia,Femenino
+C0505,Cali,2023-10-23,Frecuente,36-45,Online,Femenino
+C0506,Bogotá,2023-12-22,Ocasional,36-45,Tienda física,Femenino
+C0507,Bucaramanga,2022-04-16,Ocasional,26-35,Tienda física,Masculino
+C0508,Medellín,2024-02-23,Ocasional,60+,Sin preferencia,Masculino
+C0509,Bucaramanga,2023-12-10,Ocasional,36-45,Online,Femenino
+C0510,Bogotá,2024-06-28,Ocasional,36-45,Sin preferencia,Masculino
+C0511,Bogotá,2022-04-10,Ocasional,36-45,Sin preferencia,Masculino
+C0512,Bucaramanga,2023-05-29,Frecuente,60+,Tienda física,Femenino
+C0513,Bogotá,2022-07-22,Ocasional,26-35,Sin preferencia,Femenino
+C0514,Pereira,2023-11-08,Frecuente,36-45,Online,Femenino
+C0515,Cali,2023-04-07,Premium,26-35,Tienda física,Masculino
+C0516,Cali,2024-11-09,Ocasional,36-45,Tienda física,Masculino
+C0517,Bogotá,2022-08-12,Ocasional,26-35,Tienda física,Femenino
+C0518,Bogotá,2022-10-12,Ocasional,36-45,Tienda física,Masculino
+C0519,Pereira,2023-04-06,Premium,18-25,Tienda física,Masculino
+C0520,Barranquilla,2022-05-26,Frecuente,18-25,Sin preferencia,Femenino
+C0521,Bogotá,2022-06-06,Premium,18-25,Sin preferencia,Masculino
+C0522,Cali,2023-04-14,Frecuente,46-60,Tienda física,Femenino
+C0523,Medellín,2023-02-25,Ocasional,26-35,Tienda física,Femenino
+C0524,Bogotá,2022-01-20,Premium,26-35,Sin preferencia,No especificado
+C0525,Bogotá,2022-09-02,Frecuente,36-45,Tienda física,Femenino
+C0526,Bogotá,2023-10-12,Frecuente,60+,Online,Masculino
+C0527,Pereira,2022-11-04,Ocasional,46-60,Tienda física,Femenino
+C0528,Medellín,2024-05-07,Premium,26-35,Online,Femenino
+C0529,Bogotá,2024-03-29,Frecuente,46-60,Tienda física,Femenino
+C0530,Bogotá,2023-03-15,Ocasional,36-45,Online,Masculino
+C0531,Medellín,2022-05-27,Ocasional,18-25,Sin preferencia,Masculino
+C0532,Bucaramanga,2022-11-16,Premium,36-45,Sin preferencia,Femenino
+C0533,Bogotá,2023-11-06,Ocasional,18-25,Tienda física,Masculino
+C0534,Barranquilla,2023-02-12,Frecuente,18-25,Online,Femenino
+C0535,Bogotá,2022-01-11,Ocasional,26-35,Sin preferencia,Masculino
+C0536,Cali,2022-12-20,Ocasional,46-60,Online,Femenino
+C0537,Cali,2023-05-23,Ocasional,18-25,Online,Femenino
+C0538,Bogotá,2022-06-04,Ocasional,60+,Tienda física,Femenino
+C0539,Bogotá,2023-07-21,Frecuente,46-60,Tienda física,Femenino
+C0540,Medellín,2024-01-29,Ocasional,46-60,Sin preferencia,Femenino
+C0541,Pereira,2023-03-24,Ocasional,36-45,Tienda física,Masculino
+C0542,Bogotá,2024-03-06,Ocasional,36-45,Tienda física,Femenino
+C0543,Cali,2022-03-29,Ocasional,26-35,Tienda física,Femenino
+C0544,Barranquilla,2023-08-11,Premium,18-25,Sin preferencia,Masculino
+C0545,Cali,2022-04-18,Frecuente,46-60,Online,Masculino
+C0546,Bogotá,2022-08-29,Ocasional,36-45,Tienda física,Femenino
+C0547,Bogotá,2023-01-05,Frecuente,36-45,Tienda física,Femenino
+C0548,Medellín,2024-02-15,Ocasional,46-60,Online,Masculino
+C0549,Medellín,2022-12-16,Frecuente,36-45,Tienda física,Femenino
+C0550,Pereira,2022-02-13,Ocasional,26-35,Sin preferencia,Masculino
+C0551,Bogotá,2022-10-07,Ocasional,36-45,Tienda física,Masculino
+C0552,Pereira,2022-11-24,Ocasional,36-45,Tienda física,Femenino
+C0553,Cali,2022-02-21,Ocasional,26-35,Tienda física,Femenino
+C0554,Cali,2022-04-01,Frecuente,36-45,Sin preferencia,Femenino
+C0555,Barranquilla,2022-06-01,Ocasional,60+,Tienda física,Femenino
+C0556,Bogotá,2022-03-18,Ocasional,26-35,Online,Masculino
+C0557,Bogotá,2023-11-22,Ocasional,46-60,Tienda física,Femenino
+C0558,Medellín,2024-12-01,Frecuente,46-60,Online,Masculino
+C0559,Medellín,2023-11-16,Ocasional,18-25,Tienda física,Masculino
+C0560,Bogotá,2024-02-02,Frecuente,36-45,Online,Masculino
+C0561,Bogotá,2024-12-08,Frecuente,36-45,Tienda física,Femenino
+C0562,Cali,2024-10-19,Frecuente,18-25,Tienda física,Masculino
+C0563,Bogotá,2022-02-27,Ocasional,36-45,Tienda física,Femenino
+C0564,Bucaramanga,2023-06-14,Ocasional,60+,Tienda física,Masculino
+C0565,Bucaramanga,2024-11-14,Ocasional,36-45,Online,No especificado
+C0566,Medellín,2024-11-01,Ocasional,18-25,Online,No especificado
+C0567,Bogotá,2024-04-22,Premium,18-25,Tienda física,Masculino
+C0568,Cali,2023-07-23,Ocasional,46-60,Online,Masculino
+C0569,Bucaramanga,2022-12-26,Ocasional,26-35,Online,Femenino
+C0570,Cali,2022-10-13,Ocasional,36-45,Tienda física,Femenino
+C0571,Bogotá,2023-06-17,Frecuente,18-25,Sin preferencia,Masculino
+C0572,Bogotá,2022-03-18,Frecuente,26-35,Tienda física,Masculino
+C0573,Bogotá,2022-02-24,Premium,46-60,Online,Masculino
+C0574,Pereira,2022-04-16,Ocasional,18-25,Online,Femenino
+C0575,Bogotá,2024-02-23,Frecuente,26-35,Tienda física,Femenino
+C0576,Bogotá,2024-07-22,Frecuente,26-35,Online,Masculino
+C0577,Bogotá,2023-05-04,Frecuente,36-45,Tienda física,Femenino
+C0578,Pereira,2022-04-09,Frecuente,60+,Sin preferencia,Femenino
+C0579,Barranquilla,2023-02-12,Frecuente,18-25,Tienda física,Masculino
+C0580,Barranquilla,2023-02-08,Frecuente,26-35,Tienda física,No especificado
+C0581,Medellín,2023-10-16,Frecuente,26-35,Online,Femenino
+C0582,Barranquilla,2024-05-27,Premium,60+,Online,Femenino
+C0583,Cali,2022-11-20,Frecuente,36-45,Online,Masculino
+C0584,Cali,2024-07-19,Ocasional,36-45,Online,Femenino
+C0585,Bucaramanga,2024-04-23,Ocasional,46-60,Online,Masculino
+C0586,Medellín,2024-09-09,Frecuente,26-35,Online,Femenino
+C0587,Cali,2022-01-01,Frecuente,36-45,Sin preferencia,Masculino
+C0588,Bogotá,2023-11-22,Premium,36-45,Sin preferencia,No especificado
+C0589,Bucaramanga,2024-06-10,Frecuente,26-35,Online,Masculino
+C0590,Medellín,2024-12-31,Frecuente,18-25,Tienda física,Masculino
+C0591,Medellín,2023-06-06,Ocasional,46-60,Online,Femenino
+C0592,Bogotá,2023-02-24,Ocasional,26-35,Online,Masculino
+C0593,Bogotá,2022-04-30,Ocasional,26-35,Sin preferencia,Masculino
+C0594,Bucaramanga,2022-07-10,Ocasional,26-35,Tienda física,Masculino
+C0595,Pereira,2022-12-04,Frecuente,46-60,Online,Femenino
+C0596,Medellín,2022-06-16,Ocasional,46-60,Online,Masculino
+C0597,Cali,2023-05-09,Frecuente,36-45,Sin preferencia,Femenino
+C0598,Pereira,2023-03-18,Frecuente,46-60,Online,Masculino
+C0599,Bogotá,2022-04-04,Ocasional,26-35,Tienda física,Femenino
+C0600,Medellín,2023-06-03,Frecuente,26-35,Online,Femenino
+C0601,Barranquilla,2024-08-04,Ocasional,46-60,Sin preferencia,Masculino
+C0602,Medellín,2022-05-19,Ocasional,46-60,Tienda física,Masculino
+C0603,Bogotá,2022-02-27,Ocasional,18-25,Sin preferencia,Masculino
+C0604,Bucaramanga,2022-04-29,Premium,26-35,Tienda física,Femenino
+C0605,Medellín,2024-01-01,Premium,18-25,Tienda física,Femenino
+C0606,Bogotá,2024-01-02,Ocasional,36-45,Tienda física,Masculino
+C0607,Bucaramanga,2024-07-30,Frecuente,26-35,Tienda física,Femenino
+C0608,Pereira,2023-06-29,Frecuente,26-35,Tienda física,Masculino
+C0609,Cali,2022-03-23,Frecuente,36-45,Online,Femenino
+C0610,Bogotá,2022-11-08,Premium,36-45,Tienda física,Masculino
+C0611,Bogotá,2024-08-13,Ocasional,46-60,Online,Femenino
+C0612,Bogotá,2023-03-17,Frecuente,26-35,Tienda física,Masculino
+C0613,Bogotá,2024-06-20,Ocasional,46-60,Tienda física,Femenino
+C0614,Bogotá,2024-11-18,Ocasional,26-35,Tienda física,Femenino
+C0615,Medellín,2022-06-22,Ocasional,26-35,Sin preferencia,Masculino
+C0616,Cali,2023-06-11,Ocasional,26-35,Tienda física,Femenino
+C0617,Bogotá,2024-04-27,Ocasional,36-45,Tienda física,Femenino
+C0618,Barranquilla,2024-02-13,Frecuente,26-35,Online,Femenino
+C0619,Bogotá,2022-02-02,Ocasional,26-35,Online,Femenino
+C0620,Bogotá,2023-04-02,Ocasional,60+,Online,Femenino
+C0621,Bogotá,2023-05-30,Ocasional,36-45,Online,Femenino
+C0622,Bogotá,2024-07-01,Ocasional,18-25,Tienda física,Masculino
+C0623,Bogotá,2024-07-23,Frecuente,18-25,Tienda física,Femenino
+C0624,Cali,2024-07-04,Ocasional,46-60,Sin preferencia,Masculino
+C0625,Pereira,2024-02-13,Frecuente,46-60,Online,Masculino
+C0626,Pereira,2023-11-10,Ocasional,36-45,Online,Masculino
+C0627,Medellín,2022-06-12,Frecuente,60+,Tienda física,Masculino
+C0628,Cali,2023-12-25,Premium,46-60,Online,Masculino
+C0629,Bogotá,2022-01-12,Ocasional,46-60,Sin preferencia,Femenino
+C0630,Bogotá,2022-09-14,Ocasional,46-60,Online,Femenino
+C0631,Cali,2023-02-08,Frecuente,26-35,Tienda física,Femenino
+C0632,Medellín,2022-03-28,Ocasional,46-60,Tienda física,Femenino
+C0633,Bogotá,2024-07-08,Premium,26-35,Sin preferencia,Femenino
+C0634,Bogotá,2022-04-19,Ocasional,18-25,Sin preferencia,Masculino
+C0635,Bogotá,2024-12-10,Frecuente,60+,Sin preferencia,Masculino
+C0636,Barranquilla,2022-11-10,Frecuente,36-45,Online,Femenino
+C0637,Cali,2024-02-18,Ocasional,46-60,Sin preferencia,Femenino
+C0638,Medellín,2024-05-09,Premium,60+,Tienda física,Femenino
+C0639,Cali,2023-11-14,Ocasional,18-25,Tienda física,Masculino
+C0640,Cali,2022-06-18,Frecuente,46-60,Tienda física,Femenino
+C0641,Bogotá,2022-02-10,Ocasional,26-35,Tienda física,Femenino
+C0642,Cali,2023-03-27,Frecuente,60+,Sin preferencia,Masculino
+C0643,Bogotá,2022-04-14,Ocasional,26-35,Tienda física,Femenino
+C0644,Bogotá,2024-11-27,Frecuente,46-60,Sin preferencia,Masculino
+C0645,Medellín,2023-02-20,Frecuente,36-45,Tienda física,Femenino
+C0646,Pereira,2022-04-26,Frecuente,26-35,Online,Femenino
+C0647,Medellín,2023-09-06,Ocasional,36-45,Tienda física,Masculino
+C0648,Bogotá,2022-08-19,Frecuente,36-45,Online,Masculino
+C0649,Pereira,2023-07-01,Frecuente,36-45,Tienda física,Femenino
+C0650,Medellín,2024-11-20,Ocasional,26-35,Tienda física,Masculino
+C0651,Bogotá,2024-12-25,Ocasional,36-45,Tienda física,Femenino
+C0652,Bogotá,2022-06-06,Frecuente,26-35,Sin preferencia,Femenino
+C0653,Medellín,2023-02-12,Frecuente,26-35,Tienda física,Femenino
+C0654,Bogotá,2022-08-14,Ocasional,60+,Tienda física,Femenino
+C0655,Pereira,2024-02-19,Ocasional,36-45,Sin preferencia,Masculino
+C0656,Medellín,2022-11-22,Premium,18-25,Sin preferencia,Masculino
+C0657,Bucaramanga,2022-02-21,Ocasional,36-45,Online,Masculino
+C0658,Bucaramanga,2023-01-05,Frecuente,26-35,Tienda física,Femenino
+C0659,Bogotá,2024-10-30,Frecuente,36-45,Online,Femenino
+C0660,Cali,2022-05-14,Frecuente,46-60,Online,Masculino
+C0661,Medellín,2022-05-30,Frecuente,26-35,Tienda física,Femenino
+C0662,Medellín,2022-08-31,Ocasional,36-45,Tienda física,Femenino
+C0663,Bucaramanga,2023-11-13,Premium,26-35,Online,Masculino
+C0664,Barranquilla,2023-02-28,Ocasional,46-60,Online,Masculino
+C0665,Medellín,2024-07-24,Ocasional,26-35,Tienda física,Masculino
+C0666,Medellín,2022-08-30,Ocasional,18-25,Tienda física,Femenino
+C0667,Cali,2023-03-21,Frecuente,26-35,Tienda física,Masculino
+C0668,Bogotá,2022-04-19,Ocasional,60+,Sin preferencia,Masculino
+C0669,Bogotá,2023-12-03,Premium,60+,Tienda física,Femenino
+C0670,Bogotá,2022-03-23,Ocasional,36-45,Tienda física,Femenino
+C0671,Bogotá,2022-04-15,Ocasional,26-35,Tienda física,No especificado
+C0672,Bogotá,2022-12-10,Ocasional,26-35,Tienda física,Femenino
+C0673,Bogotá,2023-03-23,Ocasional,36-45,Tienda física,Femenino
+C0674,Medellín,2024-04-16,Ocasional,26-35,Tienda física,Femenino
+C0675,Medellín,2024-01-17,Premium,60+,Tienda física,Femenino
+C0676,Bogotá,2023-03-31,Ocasional,18-25,Tienda física,Femenino
+C0677,Bogotá,2024-07-10,Frecuente,26-35,Sin preferencia,Femenino
+C0678,Medellín,2023-08-29,Ocasional,36-45,Tienda física,Femenino
+C0679,Cali,2024-10-08,Ocasional,60+,Tienda física,Masculino
+C0680,Medellín,2023-12-02,Ocasional,26-35,Tienda física,Masculino
+C0681,Bogotá,2024-10-24,Ocasional,46-60,Sin preferencia,No especificado
+C0682,Cali,2023-08-28,Frecuente,36-45,Sin preferencia,Masculino
+C0683,Bogotá,2022-09-12,Ocasional,18-25,Tienda física,Femenino
+C0684,Barranquilla,2023-06-15,Ocasional,46-60,Tienda física,Masculino
+C0685,Bogotá,2023-12-10,Ocasional,26-35,Tienda física,Femenino
+C0686,Bogotá,2024-02-21,Frecuente,60+,Online,Masculino
+C0687,Medellín,2022-02-15,Frecuente,26-35,Sin preferencia,Femenino
+C0688,Barranquilla,2023-06-09,Premium,36-45,Tienda física,Masculino
+C0689,Bogotá,2024-04-09,Ocasional,36-45,Sin preferencia,Femenino
+C0690,Medellín,2023-06-25,Frecuente,26-35,Tienda física,Femenino
+C0691,Medellín,2024-06-05,Frecuente,18-25,Tienda física,Femenino
+C0692,Bogotá,2022-07-29,Frecuente,26-35,Online,Masculino
+C0693,Medellín,2022-10-10,Ocasional,26-35,Tienda física,Masculino
+C0694,Barranquilla,2024-03-08,Ocasional,26-35,Tienda física,Masculino
+C0695,Cali,2023-02-05,Premium,26-35,Online,Masculino
+C0696,Bogotá,2022-08-31,Premium,18-25,Online,Masculino
+C0697,Bucaramanga,2022-04-01,Ocasional,46-60,Sin preferencia,Masculino
+C0698,Barranquilla,2024-07-07,Ocasional,36-45,Sin preferencia,Femenino
+C0699,Medellín,2024-05-08,Frecuente,46-60,Tienda física,No especificado
+C0700,Bogotá,2024-03-19,Ocasional,26-35,Sin preferencia,Masculino
+C0701,Cali,2024-04-17,Ocasional,36-45,Online,Femenino
+C0702,Medellín,2023-09-07,Frecuente,36-45,Sin preferencia,Femenino
+C0703,Medellín,2023-11-17,Ocasional,26-35,Tienda física,Femenino
+C0704,Cali,2023-11-21,Ocasional,26-35,Tienda física,Masculino
+C0705,Medellín,2023-10-10,Frecuente,18-25,Sin preferencia,Femenino
+C0706,Medellín,2024-05-04,Ocasional,36-45,Tienda física,Masculino
+C0707,Medellín,2023-03-17,Ocasional,18-25,Tienda física,Masculino
+C0708,Medellín,2023-11-10,Premium,36-45,Sin preferencia,Femenino
+C0709,Barranquilla,2023-04-06,Frecuente,60+,Online,Masculino
+C0710,Cali,2022-01-21,Ocasional,36-45,Online,Masculino
+C0711,Barranquilla,2022-12-23,Ocasional,18-25,Online,Femenino
+C0712,Cali,2023-04-21,Frecuente,46-60,Tienda física,Masculino
+C0713,Bogotá,2023-06-29,Ocasional,18-25,Tienda física,Masculino
+C0714,Bogotá,2024-12-30,Frecuente,46-60,Online,Femenino
+C0715,Bogotá,2022-10-20,Ocasional,36-45,Tienda física,Femenino
+C0716,Bogotá,2022-03-12,Frecuente,26-35,Online,Femenino
+C0717,Pereira,2024-10-17,Ocasional,18-25,Tienda física,Femenino
+C0718,Bogotá,2024-11-15,Frecuente,36-45,Tienda física,Masculino
+C0719,Bogotá,2022-08-19,Ocasional,46-60,Sin preferencia,Femenino
+C0720,Bogotá,2024-07-28,Ocasional,46-60,Online,Masculino
+C0721,Barranquilla,2024-01-07,Ocasional,36-45,Online,Femenino
+C0722,Bucaramanga,2022-12-21,Ocasional,26-35,Sin preferencia,Femenino
+C0723,Bogotá,2022-05-02,Ocasional,46-60,Tienda física,Femenino
+C0724,Medellín,2023-07-10,Premium,26-35,Sin preferencia,Masculino
+C0725,Bogotá,2023-03-31,Frecuente,36-45,Tienda física,Masculino
+C0726,Barranquilla,2023-05-29,Frecuente,60+,Tienda física,Masculino
+C0727,Bucaramanga,2024-05-26,Ocasional,26-35,Sin preferencia,Femenino
+C0728,Cali,2022-08-27,Ocasional,26-35,Online,Femenino
+C0729,Bucaramanga,2023-01-25,Premium,26-35,Sin preferencia,Masculino
+C0730,Bogotá,2024-04-16,Ocasional,18-25,Online,Masculino
+C0731,Medellín,2022-06-22,Frecuente,36-45,Online,Femenino
+C0732,Cali,2024-06-03,Premium,26-35,Tienda física,Femenino
+C0733,Medellín,2022-01-20,Premium,36-45,Online,Masculino
+C0734,Bogotá,2023-04-07,Frecuente,18-25,Online,Masculino
+C0735,Barranquilla,2023-10-16,Ocasional,46-60,Online,Masculino
+C0736,Bogotá,2022-04-26,Ocasional,36-45,Tienda física,Masculino
+C0737,Barranquilla,2023-03-23,Ocasional,60+,Tienda física,Femenino
+C0738,Barranquilla,2024-03-28,Ocasional,18-25,Tienda física,Masculino
+C0739,Barranquilla,2024-12-16,Ocasional,36-45,Tienda física,Masculino
+C0740,Pereira,2024-07-25,Frecuente,46-60,Online,Masculino
+C0741,Bogotá,2023-05-14,Frecuente,18-25,Sin preferencia,Masculino
+C0742,Pereira,2023-03-26,Ocasional,36-45,Online,Femenino
+C0743,Medellín,2022-03-23,Premium,46-60,Tienda física,Femenino
+C0744,Medellín,2023-06-20,Ocasional,26-35,Tienda física,Femenino
+C0745,Medellín,2024-07-19,Frecuente,26-35,Online,Femenino
+C0746,Bucaramanga,2024-06-04,Ocasional,36-45,Tienda física,Femenino
+C0747,Medellín,2024-12-01,Premium,26-35,Tienda física,Masculino
+C0748,Medellín,2024-02-15,Ocasional,46-60,Online,Masculino
+C0749,Bogotá,2024-05-13,Ocasional,46-60,Tienda física,Masculino
+C0750,Barranquilla,2024-07-23,Frecuente,18-25,Tienda física,Femenino
+C0751,Medellín,2024-10-18,Ocasional,46-60,Tienda física,Femenino
+C0752,Bogotá,2023-11-02,Frecuente,18-25,Tienda física,Masculino
+C0753,Medellín,2022-06-03,Ocasional,36-45,Tienda física,Femenino
+C0754,Cali,2023-12-31,Ocasional,36-45,Tienda física,Femenino
+C0755,Bogotá,2023-05-16,Ocasional,26-35,Sin preferencia,Masculino
+C0756,Bogotá,2023-07-06,Frecuente,36-45,Sin preferencia,Femenino
+C0757,Bogotá,2024-02-17,Ocasional,26-35,Sin preferencia,Masculino
+C0758,Bogotá,2024-04-24,Ocasional,26-35,Online,Masculino
+C0759,Bogotá,2024-05-20,Premium,36-45,Online,Masculino
+C0760,Bogotá,2022-03-27,Ocasional,36-45,Tienda física,Masculino
+C0761,Medellín,2022-09-28,Ocasional,60+,Tienda física,Femenino
+C0762,Bogotá,2022-06-06,Frecuente,60+,Tienda física,Masculino
+C0763,Bogotá,2023-06-27,Ocasional,36-45,Online,Masculino
+C0764,Bogotá,2022-08-30,Frecuente,60+,Tienda física,Masculino
+C0765,Barranquilla,2022-05-09,Frecuente,26-35,Sin preferencia,Femenino
+C0766,Bogotá,2024-06-26,Ocasional,36-45,Sin preferencia,No especificado
+C0767,Bogotá,2024-05-22,Ocasional,26-35,Online,Masculino
+C0768,Barranquilla,2023-06-21,Ocasional,26-35,Online,Femenino
+C0769,Bogotá,2023-05-28,Ocasional,26-35,Online,Femenino
+C0770,Medellín,2024-08-10,Ocasional,46-60,Tienda física,Femenino
+C0771,Bogotá,2023-06-25,Ocasional,46-60,Tienda física,Femenino
+C0772,Medellín,2023-02-21,Frecuente,46-60,Online,Masculino
+C0773,Cali,2023-04-12,Ocasional,36-45,Sin preferencia,Femenino
+C0774,Cali,2022-07-03,Ocasional,36-45,Tienda física,Masculino
+C0775,Bucaramanga,2022-12-17,Ocasional,18-25,Tienda física,No especificado
+C0776,Medellín,2024-07-31,Ocasional,26-35,Sin preferencia,Femenino
+C0777,Cali,2022-09-09,Ocasional,36-45,Tienda física,Masculino
+C0778,Bogotá,2022-02-05,Frecuente,46-60,Online,Femenino
+C0779,Cali,2023-01-27,Ocasional,26-35,Sin preferencia,Femenino
+C0780,Cali,2022-07-16,Frecuente,18-25,Online,Masculino
+C0781,Bogotá,2024-09-06,Ocasional,26-35,Sin preferencia,Femenino
+C0782,Barranquilla,2024-02-23,Ocasional,36-45,Tienda física,Masculino
+C0783,Barranquilla,2022-08-13,Premium,36-45,Sin preferencia,Masculino
+C0784,Bucaramanga,2024-01-21,Frecuente,46-60,Tienda física,Masculino
+C0785,Cali,2024-08-14,Ocasional,60+,Tienda física,Femenino
+C0786,Bogotá,2022-11-01,Ocasional,36-45,Sin preferencia,No especificado
+C0787,Cali,2022-06-23,Ocasional,46-60,Tienda física,Femenino
+C0788,Pereira,2023-05-24,Frecuente,26-35,Online,Femenino
+C0789,Bogotá,2022-11-27,Ocasional,36-45,Tienda física,Masculino
+C0790,Bogotá,2023-08-12,Premium,36-45,Sin preferencia,Femenino
+C0791,Cali,2023-12-13,Ocasional,26-35,Tienda física,Femenino
+C0792,Medellín,2022-06-28,Ocasional,26-35,Online,Femenino
+C0793,Bogotá,2023-08-17,Ocasional,26-35,Tienda física,Femenino
+C0794,Medellín,2022-09-24,Ocasional,26-35,Sin preferencia,Masculino
+C0795,Bogotá,2023-01-19,Ocasional,46-60,Sin preferencia,Femenino
+C0796,Bogotá,2022-12-18,Ocasional,46-60,Sin preferencia,Femenino
+C0797,Medellín,2023-10-08,Frecuente,46-60,Tienda física,Femenino
+C0798,Medellín,2023-12-15,Ocasional,46-60,Tienda física,Masculino
+C0799,Bogotá,2024-06-15,Ocasional,18-25,Tienda física,Masculino
+C0800,Bogotá,2022-12-09,Ocasional,18-25,Tienda física,Masculino
+C0801,Pereira,2022-01-09,Frecuente,46-60,Sin preferencia,Femenino
+C0802,Bogotá,2022-08-16,Ocasional,46-60,Online,Femenino
+C0803,Bogotá,2022-08-08,Frecuente,26-35,Online,Femenino
+C0804,Medellín,2024-08-26,Ocasional,46-60,Sin preferencia,Femenino
+C0805,Bogotá,2024-03-31,Ocasional,26-35,Tienda física,Femenino
+C0806,Bogotá,2022-10-18,Ocasional,46-60,Tienda física,Masculino
+C0807,Bucaramanga,2022-12-27,Ocasional,26-35,Online,Masculino
+C0808,Bogotá,2022-09-12,Ocasional,36-45,Tienda física,Masculino
+C0809,Bogotá,2023-12-07,Frecuente,26-35,Online,Femenino
+C0810,Bogotá,2022-03-13,Premium,26-35,Tienda física,Masculino
+C0811,Cali,2024-03-22,Ocasional,18-25,Online,Femenino
+C0812,Bogotá,2023-01-27,Frecuente,26-35,Tienda física,Femenino
+C0813,Medellín,2023-09-12,Frecuente,18-25,Tienda física,Masculino
+C0814,Bogotá,2024-05-22,Ocasional,60+,Online,Femenino
+C0815,Pereira,2022-11-30,Premium,36-45,Online,Masculino
+C0816,Medellín,2024-11-11,Ocasional,26-35,Online,Masculino
+C0817,Bogotá,2024-11-22,Frecuente,26-35,Tienda física,Femenino
+C0818,Bogotá,2022-02-06,Ocasional,26-35,Tienda física,Femenino
+C0819,Cali,2024-01-22,Premium,46-60,Online,No especificado
+C0820,Bucaramanga,2023-02-08,Ocasional,46-60,Tienda física,Masculino
+C0821,Medellín,2023-01-05,Ocasional,60+,Tienda física,Femenino
+C0822,Bogotá,2022-11-18,Ocasional,46-60,Online,Femenino
+C0823,Bogotá,2023-09-02,Ocasional,46-60,Online,Femenino
+C0824,Medellín,2024-07-12,Ocasional,36-45,Online,Masculino
+C0825,Medellín,2024-02-16,Ocasional,18-25,Tienda física,Masculino
+C0826,Medellín,2024-08-10,Frecuente,36-45,Tienda física,Masculino
+C0827,Cali,2024-04-21,Ocasional,26-35,Tienda física,Masculino
+C0828,Bucaramanga,2022-11-05,Frecuente,26-35,Online,Masculino
+C0829,Bogotá,2022-02-23,Ocasional,18-25,Tienda física,Femenino
+C0830,Bucaramanga,2024-09-26,Ocasional,26-35,Tienda física,Femenino
+C0831,Bogotá,2023-04-11,Frecuente,18-25,Sin preferencia,Femenino
+C0832,Cali,2022-02-16,Frecuente,18-25,Tienda física,No especificado
+C0833,Medellín,2024-09-08,Ocasional,26-35,Online,Masculino
+C0834,Bogotá,2024-12-19,Frecuente,36-45,Tienda física,Femenino
+C0835,Bogotá,2023-01-31,Frecuente,26-35,Tienda física,Masculino
+C0836,Medellín,2024-01-06,Ocasional,36-45,Tienda física,Masculino
+C0837,Medellín,2022-03-31,Ocasional,36-45,Online,Femenino
+C0838,Bucaramanga,2023-08-17,Frecuente,18-25,Online,Femenino
+C0839,Pereira,2023-04-13,Ocasional,26-35,Tienda física,Masculino
+C0840,Medellín,2023-05-07,Ocasional,36-45,Sin preferencia,Masculino
+C0841,Medellín,2023-08-05,Ocasional,46-60,Online,Masculino
+C0842,Bucaramanga,2024-04-02,Ocasional,36-45,Tienda física,Femenino
+C0843,Medellín,2024-09-23,Premium,26-35,Sin preferencia,Masculino
+C0844,Cali,2023-08-23,Premium,26-35,Tienda física,Femenino
+C0845,Bogotá,2022-05-26,Ocasional,26-35,Tienda física,Masculino
+C0846,Cali,2023-02-02,Ocasional,46-60,Online,Masculino
+C0847,Bogotá,2022-11-11,Ocasional,26-35,Online,Masculino
+C0848,Bogotá,2022-10-22,Frecuente,18-25,Online,No especificado
+C0849,Medellín,2024-03-21,Frecuente,46-60,Online,Masculino
+C0850,Bogotá,2022-12-26,Frecuente,26-35,Sin preferencia,Femenino
+C0851,Bogotá,2024-10-03,Ocasional,26-35,Online,Femenino
+C0852,Bogotá,2024-09-21,Ocasional,26-35,Tienda física,Femenino
+C0853,Bogotá,2022-12-11,Ocasional,36-45,Online,Femenino
+C0854,Bogotá,2023-11-05,Frecuente,36-45,Tienda física,Femenino
+C0855,Bogotá,2024-09-02,Premium,46-60,Tienda física,Femenino
+C0856,Bogotá,2023-02-27,Ocasional,26-35,Online,Femenino
+C0857,Bucaramanga,2024-03-21,Ocasional,46-60,Online,Femenino
+C0858,Medellín,2022-02-25,Ocasional,26-35,Tienda física,Femenino
+C0859,Cali,2024-06-26,Frecuente,46-60,Tienda física,Femenino
+C0860,Medellín,2022-02-06,Frecuente,36-45,Online,Femenino
+C0861,Bogotá,2022-01-27,Ocasional,46-60,Tienda física,Femenino
+C0862,Medellín,2022-05-06,Ocasional,36-45,Tienda física,Masculino
+C0863,Barranquilla,2024-05-19,Frecuente,36-45,Online,Femenino
+C0864,Bogotá,2024-10-11,Frecuente,18-25,Tienda física,Masculino
+C0865,Bogotá,2024-07-07,Frecuente,26-35,Sin preferencia,Femenino
+C0866,Bucaramanga,2022-03-07,Frecuente,26-35,Tienda física,Femenino
+C0867,Medellín,2023-01-15,Premium,26-35,Sin preferencia,Femenino
+C0868,Pereira,2023-05-26,Ocasional,26-35,Online,Femenino
+C0869,Barranquilla,2022-10-08,Ocasional,36-45,Online,Femenino
+C0870,Bogotá,2024-12-06,Ocasional,26-35,Tienda física,Masculino
+C0871,Medellín,2024-07-09,Ocasional,26-35,Online,Femenino
+C0872,Bogotá,2023-08-23,Ocasional,36-45,Sin preferencia,Femenino
+C0873,Medellín,2022-12-09,Ocasional,36-45,Tienda física,Masculino
+C0874,Medellín,2022-05-25,Ocasional,60+,Tienda física,Masculino
+C0875,Medellín,2024-09-13,Ocasional,26-35,Online,Femenino
+C0876,Bogotá,2023-04-10,Premium,36-45,Online,Masculino
+C0877,Barranquilla,2024-11-03,Frecuente,26-35,Tienda física,Masculino
+C0878,Barranquilla,2024-07-25,Ocasional,26-35,Tienda física,Masculino
+C0879,Barranquilla,2024-04-28,Frecuente,46-60,Sin preferencia,Femenino
+C0880,Bucaramanga,2024-11-09,Frecuente,46-60,Tienda física,Masculino
+C0881,Cali,2022-04-24,Ocasional,36-45,Online,Femenino
+C0882,Medellín,2023-04-07,Ocasional,46-60,Sin preferencia,Femenino
+C0883,Bogotá,2024-08-08,Ocasional,46-60,Online,Femenino
+C0884,Bogotá,2023-03-31,Ocasional,46-60,Online,Masculino
+C0885,Bogotá,2024-11-19,Ocasional,46-60,Sin preferencia,Masculino
+C0886,Bucaramanga,2024-04-15,Ocasional,36-45,Tienda física,Femenino
+C0887,Bogotá,2024-10-19,Ocasional,26-35,Online,Femenino
+C0888,Bogotá,2023-03-14,Premium,60+,Tienda física,Femenino
+C0889,Cali,2022-02-24,Ocasional,46-60,Tienda física,Femenino
+C0890,Cali,2022-10-31,Frecuente,46-60,Tienda física,Femenino
+C0891,Bogotá,2024-09-25,Ocasional,36-45,Online,Masculino
+C0892,Medellín,2022-07-21,Ocasional,36-45,Tienda física,Masculino
+C0893,Bogotá,2023-08-15,Frecuente,36-45,Online,Masculino
+C0894,Bogotá,2022-04-30,Frecuente,46-60,Sin preferencia,Femenino
+C0895,Bogotá,2023-09-26,Ocasional,26-35,Tienda física,Femenino
+C0896,Medellín,2023-06-21,Ocasional,18-25,Tienda física,Masculino
+C0897,Bogotá,2024-12-13,Ocasional,26-35,Sin preferencia,Masculino
+C0898,Medellín,2023-11-26,Ocasional,26-35,Tienda física,Femenino
+C0899,Bogotá,2022-11-27,Frecuente,18-25,Tienda física,Masculino
+C0900,Medellín,2023-03-27,Ocasional,18-25,Tienda física,Femenino
+C0901,Barranquilla,2023-07-14,Ocasional,26-35,Online,Masculino
+C0902,Bogotá,2023-04-02,Ocasional,26-35,Online,Femenino
+C0903,Bogotá,2024-04-10,Ocasional,26-35,Online,Masculino
+C0904,Bogotá,2024-08-08,Ocasional,46-60,Tienda física,Femenino
+C0905,Bogotá,2023-07-12,Frecuente,46-60,Online,Femenino
+C0906,Medellín,2024-10-30,Ocasional,36-45,Online,Femenino
+C0907,Bucaramanga,2023-08-18,Ocasional,26-35,Sin preferencia,Masculino
+C0908,Medellín,2023-10-12,Premium,46-60,Sin preferencia,Masculino
+C0909,Medellín,2024-07-01,Frecuente,36-45,Tienda física,Masculino
+C0910,Pereira,2023-08-25,Ocasional,60+,Tienda física,Femenino
+C0911,Bogotá,2024-05-06,Frecuente,26-35,Online,Femenino
+C0912,Medellín,2023-09-25,Frecuente,36-45,Sin preferencia,Masculino
+C0913,Pereira,2022-06-12,Ocasional,18-25,Online,Masculino
+C0914,Cali,2023-05-11,Ocasional,18-25,Online,No especificado
+C0915,Bogotá,2022-07-25,Ocasional,26-35,Tienda física,Femenino
+C0916,Cali,2023-02-19,Ocasional,26-35,Tienda física,Masculino
+C0917,Medellín,2024-04-14,Ocasional,36-45,Sin preferencia,Femenino
+C0918,Bogotá,2022-05-27,Ocasional,36-45,Sin preferencia,Femenino
+C0919,Bogotá,2023-01-16,Frecuente,26-35,Tienda física,Femenino
+C0920,Barranquilla,2024-02-08,Frecuente,36-45,Sin preferencia,Femenino
+C0921,Bogotá,2022-04-01,Frecuente,36-45,Tienda física,Femenino
+C0922,Cali,2023-06-10,Frecuente,36-45,Tienda física,Masculino
+C0923,Cali,2024-06-29,Frecuente,46-60,Sin preferencia,Masculino
+C0924,Medellín,2023-05-01,Ocasional,46-60,Online,Femenino
+C0925,Bogotá,2024-06-03,Frecuente,60+,Tienda física,Masculino
+C0926,Barranquilla,2024-11-20,Ocasional,18-25,Sin preferencia,Femenino
+C0927,Medellín,2022-10-18,Frecuente,26-35,Online,Femenino
+C0928,Barranquilla,2024-09-04,Ocasional,36-45,Sin preferencia,Femenino
+C0929,Bogotá,2024-10-06,Ocasional,26-35,Tienda física,Masculino
+C0930,Medellín,2024-01-03,Ocasional,60+,Tienda física,Femenino
+C0931,Medellín,2023-02-20,Ocasional,36-45,Tienda física,Masculino
+C0932,Bogotá,2024-02-18,Ocasional,18-25,Online,Masculino
+C0933,Bogotá,2024-11-28,Ocasional,46-60,Tienda física,Masculino
+C0934,Bogotá,2024-07-20,Ocasional,46-60,Tienda física,Femenino
+C0935,Pereira,2023-03-31,Ocasional,26-35,Online,Masculino
+C0936,Bogotá,2023-02-11,Premium,36-45,Sin preferencia,Masculino
+C0937,Bucaramanga,2023-07-31,Ocasional,26-35,Online,Femenino
+C0938,Cali,2022-11-30,Ocasional,46-60,Tienda física,No especificado
+C0939,Bogotá,2023-01-31,Frecuente,46-60,Online,No especificado
+C0940,Bogotá,2023-06-20,Frecuente,26-35,Online,Femenino
+C0941,Bogotá,2022-12-29,Frecuente,26-35,Sin preferencia,Masculino
+C0942,Bogotá,2023-01-18,Frecuente,26-35,Tienda física,Masculino
+C0943,Bogotá,2024-05-21,Frecuente,18-25,Sin preferencia,Masculino
+C0944,Bogotá,2022-11-23,Ocasional,18-25,Online,Femenino
+C0945,Pereira,2024-03-10,Frecuente,18-25,Tienda física,Femenino
+C0946,Medellín,2022-04-06,Premium,18-25,Tienda física,Femenino
+C0947,Bogotá,2024-08-29,Premium,46-60,Tienda física,Femenino
+C0948,Cali,2023-06-28,Ocasional,36-45,Tienda física,Femenino
+C0949,Bucaramanga,2024-11-17,Premium,26-35,Tienda física,Femenino
+C0950,Bogotá,2023-06-08,Ocasional,18-25,Online,Masculino
+C0951,Bogotá,2022-10-27,Ocasional,46-60,Online,Femenino
+C0952,Medellín,2023-12-12,Ocasional,26-35,Tienda física,No especificado
+C0953,Bogotá,2022-10-07,Ocasional,36-45,Tienda física,Femenino
+C0954,Medellín,2023-06-02,Frecuente,26-35,Sin preferencia,Femenino
+C0955,Bogotá,2023-09-24,Frecuente,26-35,Sin preferencia,Masculino
+C0956,Bogotá,2023-10-01,Frecuente,46-60,Tienda física,Masculino
+C0957,Bogotá,2024-04-08,Premium,36-45,Online,Masculino
+C0958,Medellín,2022-06-12,Ocasional,60+,Online,Masculino
+C0959,Medellín,2023-10-08,Ocasional,26-35,Tienda física,Masculino
+C0960,Bucaramanga,2024-07-02,Ocasional,26-35,Online,Femenino
+C0961,Bucaramanga,2024-10-17,Ocasional,26-35,Sin preferencia,Femenino
+C0962,Cali,2024-01-12,Ocasional,26-35,Sin preferencia,Femenino
+C0963,Bogotá,2023-01-16,Frecuente,26-35,Tienda física,No especificado
+C0964,Cali,2023-10-27,Frecuente,46-60,Online,Femenino
+C0965,Bogotá,2022-02-25,Frecuente,60+,Online,Femenino
+C0966,Medellín,2024-03-11,Frecuente,26-35,Sin preferencia,Masculino
+C0967,Bogotá,2024-01-13,Frecuente,46-60,Tienda física,Masculino
+C0968,Medellín,2023-12-02,Ocasional,18-25,Sin preferencia,Masculino
+C0969,Medellín,2022-06-08,Ocasional,36-45,Tienda física,Masculino
+C0970,Bogotá,2024-05-23,Frecuente,26-35,Online,Masculino
+C0971,Bogotá,2022-12-06,Frecuente,36-45,Tienda física,Femenino
+C0972,Bogotá,2022-09-23,Frecuente,36-45,Tienda física,Masculino
+C0973,Cali,2024-06-06,Ocasional,26-35,Tienda física,Femenino
+C0974,Medellín,2023-12-10,Ocasional,18-25,Online,Femenino
+C0975,Cali,2023-07-04,Frecuente,26-35,Sin preferencia,Masculino
+C0976,Bogotá,2024-09-09,Frecuente,26-35,Online,Femenino
+C0977,Medellín,2022-12-13,Frecuente,26-35,Online,Femenino
+C0978,Bogotá,2023-05-08,Ocasional,46-60,Sin preferencia,Femenino
+C0979,Cali,2023-12-27,Ocasional,36-45,Tienda física,Femenino
+C0980,Cali,2023-02-05,Ocasional,46-60,Online,Masculino
+C0981,Cali,2024-07-09,Ocasional,36-45,Online,Masculino
+C0982,Bogotá,2023-06-02,Frecuente,46-60,Tienda física,Masculino
+C0983,Bogotá,2022-09-23,Frecuente,26-35,Tienda física,Femenino
+C0984,Bogotá,2024-09-07,Frecuente,46-60,Online,Femenino
+C0985,Medellín,2024-01-14,Frecuente,26-35,Tienda física,Masculino
+C0986,Bucaramanga,2022-05-31,Ocasional,46-60,Tienda física,Femenino
+C0987,Cali,2024-05-12,Ocasional,46-60,Sin preferencia,Femenino
+C0988,Cali,2024-04-01,Frecuente,36-45,Sin preferencia,Masculino
+C0989,Bogotá,2022-06-07,Frecuente,60+,Tienda física,Femenino
+C0990,Barranquilla,2022-11-22,Ocasional,18-25,Sin preferencia,Masculino
+C0991,Bucaramanga,2024-10-25,Ocasional,46-60,Tienda física,Femenino
+C0992,Bucaramanga,2024-10-31,Frecuente,46-60,Tienda física,No especificado
+C0993,Cali,2022-03-19,Premium,26-35,Online,Masculino
+C0994,Barranquilla,2022-06-18,Frecuente,36-45,Tienda física,Femenino
+C0995,Pereira,2024-03-13,Premium,18-25,Tienda física,Masculino
+C0996,Cali,2024-07-27,Ocasional,36-45,Tienda física,Masculino
+C0997,Bogotá,2022-05-14,Ocasional,46-60,Online,Masculino
+C0998,Medellín,2024-07-23,Ocasional,26-35,Online,Femenino
+C0999,Cali,2023-05-13,Frecuente,26-35,Online,Femenino
+C1000,Bogotá,2023-08-02,Frecuente,36-45,Online,Femenino
+C1001,Pereira,2024-05-26,Ocasional,46-60,Tienda física,Masculino
+C1002,Bucaramanga,2023-07-31,Frecuente,46-60,Tienda física,Masculino
+C1003,Cali,2022-12-09,Ocasional,46-60,Online,Masculino
+C1004,Bucaramanga,2023-06-13,Frecuente,26-35,Tienda física,Masculino
+C1005,Barranquilla,2023-05-01,Ocasional,46-60,Online,Masculino
+C1006,Bogotá,2023-05-31,Frecuente,36-45,Tienda física,Masculino
+C1007,Cali,2023-02-23,Frecuente,26-35,Tienda física,Femenino
+C1008,Medellín,2024-06-18,Frecuente,46-60,Online,Femenino
+C1009,Bogotá,2024-11-27,Frecuente,26-35,Online,Masculino
+C1010,Cali,2023-12-27,Ocasional,26-35,Online,Masculino
+C1011,Bogotá,2022-03-20,Ocasional,26-35,Tienda física,Femenino
+C1012,Bogotá,2024-04-07,Ocasional,36-45,Tienda física,Masculino
+C1013,Pereira,2024-03-12,Ocasional,46-60,Sin preferencia,Masculino
+C1014,Bogotá,2023-09-30,Ocasional,18-25,Sin preferencia,Masculino
+C1015,Medellín,2024-07-26,Ocasional,36-45,Tienda física,Masculino
+C1016,Cali,2022-10-10,Frecuente,26-35,Sin preferencia,Masculino
+C1017,Bogotá,2023-03-15,Frecuente,26-35,Tienda física,Femenino
+C1018,Bogotá,2023-06-05,Ocasional,36-45,Tienda física,Masculino
+C1019,Bogotá,2022-08-20,Ocasional,46-60,Sin preferencia,Masculino
+C1020,Bogotá,2022-11-04,Ocasional,18-25,Sin preferencia,Femenino
+C1021,Pereira,2024-10-28,Ocasional,46-60,Tienda física,Masculino
+C1022,Bogotá,2024-07-12,Frecuente,36-45,Tienda física,Masculino
+C1023,Bogotá,2023-04-26,Frecuente,26-35,Sin preferencia,Masculino
+C1024,Cali,2024-09-05,Ocasional,18-25,Sin preferencia,Femenino
+C1025,Medellín,2022-07-01,Ocasional,36-45,Sin preferencia,Masculino
+C1026,Bucaramanga,2024-10-04,Ocasional,26-35,Tienda física,Masculino
+C1027,Bogotá,2024-07-20,Ocasional,46-60,Sin preferencia,Masculino
+C1028,Bogotá,2023-07-03,Premium,26-35,Tienda física,Femenino
+C1029,Bogotá,2022-12-12,Ocasional,26-35,Online,Masculino
+C1030,Cali,2022-04-05,Frecuente,18-25,Sin preferencia,Femenino
+C1031,Bogotá,2024-02-21,Frecuente,26-35,Online,Femenino
+C1032,Medellín,2023-01-27,Ocasional,18-25,Tienda física,Masculino
+C1033,Medellín,2022-10-13,Frecuente,26-35,Tienda física,Femenino
+C1034,Medellín,2024-09-06,Ocasional,36-45,Tienda física,Masculino
+C1035,Bogotá,2023-05-31,Frecuente,26-35,Tienda física,Masculino
+C1036,Pereira,2024-11-04,Premium,26-35,Online,Femenino
+C1037,Bogotá,2023-09-04,Ocasional,36-45,Sin preferencia,Femenino
+C1038,Cali,2023-02-25,Ocasional,18-25,Tienda física,No especificado
+C1039,Medellín,2024-05-01,Frecuente,60+,Sin preferencia,Masculino
+C1040,Bogotá,2023-11-27,Frecuente,46-60,Sin preferencia,Masculino
+C1041,Medellín,2023-09-11,Frecuente,18-25,Tienda física,Masculino
+C1042,Cali,2022-10-15,Frecuente,46-60,Sin preferencia,Masculino
+C1043,Cali,2023-05-30,Frecuente,18-25,Tienda física,Femenino
+C1044,Barranquilla,2022-12-26,Frecuente,60+,Sin preferencia,Masculino
+C1045,Bogotá,2022-11-03,Frecuente,46-60,Tienda física,Femenino
+C1046,Bucaramanga,2024-06-05,Ocasional,26-35,Tienda física,Femenino
+C1047,Bogotá,2023-04-20,Frecuente,46-60,Tienda física,Femenino
+C1048,Medellín,2024-10-14,Ocasional,18-25,Sin preferencia,No especificado
+C1049,Medellín,2023-02-22,Ocasional,18-25,Tienda física,Masculino
+C1050,Medellín,2022-12-15,Ocasional,46-60,Tienda física,Femenino
+C1051,Bogotá,2023-08-23,Frecuente,46-60,Sin preferencia,Masculino
+C1052,Medellín,2024-05-19,Ocasional,26-35,Tienda física,Masculino
+C1053,Medellín,2024-06-20,Ocasional,18-25,Sin preferencia,Femenino
+C1054,Bogotá,2023-05-12,Ocasional,46-60,Online,Masculino
+C1055,Bogotá,2024-03-08,Frecuente,26-35,Tienda física,Masculino
+C1056,Bogotá,2024-08-18,Ocasional,46-60,Online,Femenino
+C1057,Bogotá,2023-05-31,Ocasional,18-25,Online,Masculino
+C1058,Pereira,2022-05-08,Ocasional,18-25,Online,Masculino
+C1059,Bogotá,2024-11-09,Ocasional,46-60,Sin preferencia,Femenino
+C1060,Pereira,2024-08-14,Premium,18-25,Tienda física,Masculino
+C1061,Bogotá,2024-11-30,Ocasional,60+,Tienda física,Masculino
+C1062,Medellín,2022-10-17,Ocasional,46-60,Tienda física,Femenino
+C1063,Bogotá,2022-10-09,Ocasional,18-25,Tienda física,Femenino
+C1064,Bogotá,2022-12-04,Ocasional,18-25,Tienda física,Masculino
+C1065,Cali,2024-07-05,Ocasional,26-35,Sin preferencia,Femenino
+C1066,Bogotá,2022-12-13,Ocasional,26-35,Tienda física,Femenino
+C1067,Cali,2023-03-16,Frecuente,46-60,Tienda física,Masculino
+C1068,Cali,2022-11-10,Frecuente,46-60,Tienda física,Femenino
+C1069,Medellín,2024-09-29,Ocasional,18-25,Tienda física,Masculino
+C1070,Cali,2024-07-26,Frecuente,26-35,Online,Masculino
+C1071,Cali,2024-02-14,Ocasional,26-35,Online,No especificado
+C1072,Medellín,2023-04-09,Ocasional,26-35,Tienda física,No especificado
+C1073,Cali,2022-01-01,Ocasional,26-35,Tienda física,Masculino
+C1074,Barranquilla,2024-12-04,Frecuente,26-35,Online,Masculino
+C1075,Bogotá,2022-06-29,Frecuente,46-60,Tienda física,Femenino
+C1076,Medellín,2022-04-05,Ocasional,26-35,Sin preferencia,Femenino
+C1077,Medellín,2022-09-20,Ocasional,36-45,Online,Femenino
+C1078,Bogotá,2022-01-04,Frecuente,26-35,Tienda física,Femenino
+C1079,Barranquilla,2023-02-19,Frecuente,26-35,Online,Femenino
+C1080,Bogotá,2022-01-27,Ocasional,36-45,Tienda física,Femenino
+C1081,Medellín,2024-10-03,Frecuente,18-25,Online,Femenino
+C1082,Medellín,2023-12-04,Ocasional,26-35,Tienda física,Masculino
+C1083,Medellín,2022-11-12,Ocasional,26-35,Tienda física,Femenino
+C1084,Cali,2023-04-05,Frecuente,36-45,Online,Femenino
+C1085,Bogotá,2024-05-14,Ocasional,18-25,Sin preferencia,No especificado
+C1086,Cali,2023-06-10,Ocasional,46-60,Tienda física,Femenino
+C1087,Bogotá,2024-05-25,Premium,36-45,Tienda física,Masculino
+C1088,Bogotá,2023-12-17,Frecuente,18-25,Tienda física,Masculino
+C1089,Medellín,2024-12-23,Ocasional,46-60,Tienda física,Femenino
+C1090,Medellín,2023-05-22,Ocasional,36-45,Tienda física,Femenino
+C1091,Cali,2022-06-18,Frecuente,46-60,Tienda física,Masculino
+C1092,Bogotá,2022-08-18,Ocasional,18-25,Sin preferencia,Masculino
+C1093,Medellín,2024-05-06,Ocasional,46-60,Online,Masculino
+C1094,Bucaramanga,2023-08-05,Premium,18-25,Sin preferencia,Masculino
+C1095,Cali,2024-03-11,Premium,26-35,Online,Masculino
+C1096,Bogotá,2023-05-14,Frecuente,18-25,Online,Masculino
+C1097,Bogotá,2022-01-08,Ocasional,46-60,Sin preferencia,Femenino
+C1098,Cali,2024-06-02,Ocasional,36-45,Online,Masculino
+C1099,Cali,2023-05-03,Ocasional,46-60,Tienda física,Masculino
+C1100,Bogotá,2023-01-27,Frecuente,36-45,Tienda física,Femenino
+C1101,Medellín,2023-04-10,Ocasional,26-35,Online,Femenino
+C1102,Medellín,2022-03-02,Ocasional,18-25,Online,Masculino
+C1103,Bucaramanga,2022-08-03,Ocasional,26-35,Online,No especificado
+C1104,Cali,2024-05-26,Ocasional,36-45,Sin preferencia,Masculino
+C1105,Barranquilla,2022-07-05,Ocasional,36-45,Tienda física,No especificado
+C1106,Medellín,2023-05-12,Ocasional,26-35,Online,Masculino
+C1107,Bogotá,2022-01-10,Ocasional,26-35,Tienda física,Masculino
+C1108,Cali,2022-05-17,Frecuente,18-25,Sin preferencia,Masculino
+C1109,Bogotá,2022-06-26,Ocasional,46-60,Tienda física,Femenino
+C1110,Cali,2022-01-09,Frecuente,36-45,Online,Femenino
+C1111,Bucaramanga,2024-06-16,Ocasional,60+,Tienda física,Femenino
+C1112,Cali,2022-01-29,Ocasional,18-25,Online,Masculino
+C1113,Barranquilla,2024-11-03,Frecuente,46-60,Tienda física,Femenino
+C1114,Bogotá,2023-10-14,Ocasional,26-35,Online,No especificado
+C1115,Bogotá,2023-07-03,Ocasional,18-25,Online,Femenino
+C1116,Pereira,2023-12-14,Ocasional,18-25,Tienda física,Femenino
+C1117,Bucaramanga,2022-06-05,Ocasional,36-45,Online,Masculino
+C1118,Bogotá,2024-01-22,Ocasional,18-25,Tienda física,Femenino
+C1119,Bogotá,2024-10-06,Ocasional,18-25,Sin preferencia,Masculino
+C1120,Medellín,2024-11-19,Ocasional,26-35,Sin preferencia,Masculino
+C1121,Medellín,2024-06-09,Frecuente,46-60,Tienda física,Femenino
+C1122,Cali,2023-05-26,Ocasional,36-45,Sin preferencia,Femenino
+C1123,Bogotá,2022-11-10,Ocasional,36-45,Online,Femenino
+C1124,Cali,2022-05-29,Ocasional,36-45,Tienda física,Masculino
+C1125,Cali,2024-05-24,Frecuente,46-60,Tienda física,Masculino
+C1126,Pereira,2023-04-09,Frecuente,26-35,Online,No especificado
+C1127,Medellín,2024-05-22,Ocasional,46-60,Tienda física,Femenino
+C1128,Bogotá,2024-07-26,Frecuente,26-35,Sin preferencia,Masculino
+C1129,Pereira,2024-01-16,Ocasional,36-45,Tienda física,No especificado
+C1130,Bogotá,2024-05-26,Frecuente,46-60,Tienda física,Masculino
+C1131,Bogotá,2024-02-02,Ocasional,26-35,Online,Masculino
+C1132,Bogotá,2024-05-17,Frecuente,46-60,Sin preferencia,Femenino
+C1133,Pereira,2024-08-24,Frecuente,36-45,Sin preferencia,Femenino
+C1134,Bogotá,2024-04-06,Frecuente,18-25,Tienda física,Masculino
+C1135,Cali,2024-06-30,Ocasional,60+,Tienda física,Femenino
+C1136,Bogotá,2022-05-07,Ocasional,60+,Tienda física,Femenino
+C1137,Medellín,2024-07-09,Ocasional,60+,Online,Femenino
+C1138,Medellín,2024-07-29,Ocasional,18-25,Online,Masculino
+C1139,Cali,2022-10-20,Ocasional,60+,Online,Femenino
+C1140,Barranquilla,2022-03-03,Ocasional,36-45,Online,Femenino
+C1141,Bucaramanga,2023-07-11,Frecuente,18-25,Tienda física,Femenino
+C1142,Bucaramanga,2023-04-20,Ocasional,46-60,Tienda física,Femenino
+C1143,Bogotá,2022-06-06,Premium,26-35,Online,Masculino
+C1144,Medellín,2024-07-20,Frecuente,46-60,Online,Masculino
+C1145,Cali,2022-06-22,Ocasional,36-45,Tienda física,Masculino
+C1146,Pereira,2023-07-18,Premium,46-60,Online,Masculino
+C1147,Bogotá,2023-12-29,Ocasional,18-25,Sin preferencia,Masculino
+C1148,Medellín,2022-01-30,Ocasional,36-45,Tienda física,Masculino
+C1149,Pereira,2022-02-25,Ocasional,26-35,Tienda física,Femenino
+C1150,Bogotá,2024-11-11,Ocasional,26-35,Tienda física,Masculino
+C1151,Bogotá,2023-03-07,Ocasional,18-25,Tienda física,Masculino
+C1152,Bogotá,2023-02-26,Ocasional,18-25,Sin preferencia,Femenino
+C1153,Medellín,2023-12-01,Ocasional,26-35,Sin preferencia,Femenino
+C1154,Bogotá,2023-07-16,Ocasional,18-25,Sin preferencia,Masculino
+C1155,Medellín,2023-10-21,Frecuente,36-45,Tienda física,Masculino
+C1156,Medellín,2023-06-25,Frecuente,26-35,Tienda física,Masculino
+C1157,Barranquilla,2022-01-13,Ocasional,46-60,Tienda física,Femenino
+C1158,Cali,2024-10-07,Ocasional,18-25,Tienda física,Masculino
+C1159,Bogotá,2023-01-20,Premium,36-45,Online,Masculino
+C1160,Bogotá,2023-01-31,Frecuente,60+,Sin preferencia,Femenino
+C1161,Bogotá,2023-12-18,Ocasional,46-60,Tienda física,Masculino
+C1162,Barranquilla,2023-02-23,Ocasional,26-35,Sin preferencia,Femenino
+C1163,Bogotá,2023-09-20,Ocasional,36-45,Tienda física,Femenino
+C1164,Bucaramanga,2022-04-17,Ocasional,26-35,Online,Masculino
+C1165,Medellín,2024-01-27,Ocasional,26-35,Sin preferencia,Masculino
+C1166,Medellín,2024-03-01,Ocasional,26-35,Tienda física,Masculino
+C1167,Barranquilla,2023-06-08,Ocasional,26-35,Tienda física,Masculino
+C1168,Medellín,2024-07-21,Ocasional,36-45,Sin preferencia,Femenino
+C1169,Medellín,2022-04-26,Ocasional,36-45,Online,Femenino
+C1170,Bogotá,2022-12-25,Frecuente,26-35,Online,Masculino
+C1171,Barranquilla,2023-07-30,Frecuente,36-45,Tienda física,Femenino
+C1172,Bogotá,2023-11-24,Ocasional,18-25,Tienda física,Femenino
+C1173,Bogotá,2023-07-16,Frecuente,36-45,Sin preferencia,Masculino
+C1174,Bucaramanga,2022-04-27,Frecuente,18-25,Sin preferencia,Femenino
+C1175,Medellín,2023-12-07,Ocasional,36-45,Tienda física,Femenino
+C1176,Bogotá,2022-04-22,Ocasional,18-25,Online,Masculino
+C1177,Medellín,2023-01-19,Ocasional,26-35,Sin preferencia,Masculino
+C1178,Medellín,2024-12-25,Ocasional,46-60,Sin preferencia,Femenino
+C1179,Bogotá,2024-02-21,Frecuente,46-60,Online,Femenino
+C1180,Cali,2022-02-12,Frecuente,26-35,Sin preferencia,Femenino
+C1181,Bogotá,2022-10-01,Ocasional,60+,Online,Femenino
+C1182,Medellín,2023-05-08,Ocasional,26-35,Online,Femenino
+C1183,Medellín,2023-03-04,Ocasional,36-45,Online,Femenino
+C1184,Cali,2022-08-15,Frecuente,46-60,Tienda física,Femenino
+C1185,Cali,2022-08-31,Frecuente,36-45,Sin preferencia,Femenino
+C1186,Medellín,2023-07-12,Ocasional,26-35,Online,Masculino
+C1187,Bogotá,2022-10-31,Frecuente,36-45,Sin preferencia,Femenino
+C1188,Barranquilla,2023-06-20,Ocasional,26-35,Tienda física,Femenino
+C1189,Medellín,2023-02-04,Frecuente,26-35,Tienda física,No especificado
+C1190,Cali,2024-03-27,Premium,36-45,Tienda física,Masculino
+C1191,Medellín,2022-03-22,Frecuente,36-45,Online,Masculino
+C1192,Cali,2024-03-24,Ocasional,60+,Tienda física,Femenino
+C1193,Bogotá,2023-01-21,Premium,46-60,Online,No especificado
+C1194,Cali,2023-02-18,Ocasional,36-45,Tienda física,Femenino
+C1195,Medellín,2024-11-30,Premium,60+,Tienda física,Masculino
+C1196,Medellín,2024-08-22,Ocasional,26-35,Tienda física,Femenino
+C1197,Bogotá,2024-07-13,Ocasional,46-60,Tienda física,Femenino
+C1198,Medellín,2022-10-12,Ocasional,36-45,Tienda física,Masculino
+C1199,Medellín,2022-02-20,Frecuente,26-35,Tienda física,Femenino
+C1200,Medellín,2022-07-21,Ocasional,26-35,Online,Femenino

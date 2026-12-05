@@ -1,0 +1,81 @@
+﻿id_producto,nombre_producto,categoria,marca,proveedor,costo_unitario_cop,precio_lista_cop,rotacion_esperada,activo
+P001,Cafetera 1,Pequeños electrodomésticos,NovaHome,Proveedor A,77000,122000,Baja,True
+P002,Licuadora 1,Pequeños electrodomésticos,UrbanLife,Proveedor B,177000,252000,Baja,True
+P003,Freidora de aire 1,Pequeños electrodomésticos,TecnoPlus,Proveedor C,169000,243000,Media,True
+P004,Sanduchera 1,Pequeños electrodomésticos,CasaViva,Proveedor D,178000,333000,Media,True
+P005,Ventilador 1,Pequeños electrodomésticos,MoveWell,Proveedor E,144000,213000,Media,True
+P006,Cafetera 2,Pequeños electrodomésticos,NovaHome,Proveedor F,129000,233000,Media,True
+P007,Licuadora 2,Pequeños electrodomésticos,UrbanLife,Proveedor G,166000,316000,Baja,True
+P008,Freidora de aire 2,Pequeños electrodomésticos,TecnoPlus,Proveedor H,116000,170000,Media,True
+P009,Sanduchera 2,Pequeños electrodomésticos,CasaViva,Proveedor A,144000,247000,Media,False
+P010,Ventilador 2,Pequeños electrodomésticos,MoveWell,Proveedor B,87000,133000,Media,True
+P011,Cafetera 3,Pequeños electrodomésticos,NovaHome,Proveedor C,180000,259000,Media,True
+P012,Licuadora 3,Pequeños electrodomésticos,UrbanLife,Proveedor D,92000,157000,Media,True
+P013,Freidora de aire 3,Pequeños electrodomésticos,TecnoPlus,Proveedor E,156000,237000,Baja,True
+P014,Sanduchera 3,Pequeños electrodomésticos,CasaViva,Proveedor F,166000,258000,Alta,True
+P015,Ventilador 3,Pequeños electrodomésticos,MoveWell,Proveedor G,157000,231000,Alta,True
+P016,Cafetera 4,Pequeños electrodomésticos,NovaHome,Proveedor H,85000,145000,Media,True
+P017,Audífonos 1,Tecnología cotidiana,UrbanLife,Proveedor A,77000,127000,Alta,True
+P018,Parlante Bluetooth 1,Tecnología cotidiana,TecnoPlus,Proveedor B,67000,114000,Media,True
+P019,Cargador 1,Tecnología cotidiana,CasaViva,Proveedor C,26000,44000,Media,True
+P020,Teclado 1,Tecnología cotidiana,MoveWell,Proveedor D,99000,150000,Alta,True
+P021,Mouse 1,Tecnología cotidiana,NovaHome,Proveedor E,123000,193000,Baja,True
+P022,Power bank 1,Tecnología cotidiana,UrbanLife,Proveedor F,40000,56000,Alta,True
+P023,Audífonos 2,Tecnología cotidiana,TecnoPlus,Proveedor G,64000,105000,Media,True
+P024,Parlante Bluetooth 2,Tecnología cotidiana,CasaViva,Proveedor H,88000,138000,Baja,True
+P025,Cargador 2,Tecnología cotidiana,MoveWell,Proveedor A,53000,75000,Media,True
+P026,Teclado 2,Tecnología cotidiana,NovaHome,Proveedor B,20000,29000,Media,True
+P027,Mouse 2,Tecnología cotidiana,UrbanLife,Proveedor C,71000,113000,Media,True
+P028,Power bank 2,Tecnología cotidiana,TecnoPlus,Proveedor D,92000,155000,Media,True
+P029,Audífonos 3,Tecnología cotidiana,CasaViva,Proveedor E,54000,102000,Baja,True
+P030,Parlante Bluetooth 3,Tecnología cotidiana,MoveWell,Proveedor F,30000,45000,Baja,True
+P031,Cargador 3,Tecnología cotidiana,NovaHome,Proveedor G,45000,71000,Alta,True
+P032,Teclado 3,Tecnología cotidiana,UrbanLife,Proveedor H,94000,174000,Media,True
+P033,Organizador 1,Organización,TecnoPlus,Proveedor A,50000,83000,Alta,True
+P034,Caja multiuso 1,Organización,CasaViva,Proveedor B,28000,49000,Media,True
+P035,Estante 1,Organización,MoveWell,Proveedor C,28000,46000,Media,True
+P036,Perchero 1,Organización,NovaHome,Proveedor D,45000,71000,Alta,True
+P037,Canasta 1,Organización,UrbanLife,Proveedor E,21000,30000,Alta,True
+P038,Organizador 2,Organización,TecnoPlus,Proveedor F,29000,42000,Baja,True
+P039,Caja multiuso 2,Organización,CasaViva,Proveedor G,35000,58000,Alta,False
+P040,Estante 2,Organización,MoveWell,Proveedor H,30000,48000,Media,True
+P041,Perchero 2,Organización,NovaHome,Proveedor A,26000,42000,Baja,True
+P042,Canasta 2,Organización,UrbanLife,Proveedor B,37000,59000,Alta,True
+P043,Organizador 3,Organización,TecnoPlus,Proveedor C,40000,63000,Alta,True
+P044,Caja multiuso 3,Organización,CasaViva,Proveedor D,39000,72000,Alta,True
+P045,Estante 3,Organización,MoveWell,Proveedor E,28000,48000,Alta,True
+P046,Perchero 3,Organización,NovaHome,Proveedor F,17000,30000,Media,True
+P047,Canasta 3,Organización,UrbanLife,Proveedor G,44000,65000,Alta,True
+P048,Organizador 4,Organización,TecnoPlus,Proveedor H,60000,93000,Baja,True
+P049,Lámpara 1,Decoración,CasaViva,Proveedor A,87000,164000,Alta,True
+P050,Cojín 1,Decoración,MoveWell,Proveedor B,38000,57000,Baja,True
+P051,Reloj 1,Decoración,NovaHome,Proveedor C,54000,85000,Baja,True
+P052,Espejo 1,Decoración,UrbanLife,Proveedor D,18000,32000,Baja,True
+P053,Florero 1,Decoración,TecnoPlus,Proveedor E,23000,35000,Media,True
+P054,Lámpara 2,Decoración,CasaViva,Proveedor F,53000,82000,Alta,True
+P055,Cojín 2,Decoración,MoveWell,Proveedor G,43000,81000,Alta,True
+P056,Reloj 2,Decoración,NovaHome,Proveedor H,34000,61000,Alta,True
+P057,Espejo 2,Decoración,UrbanLife,Proveedor A,42000,77000,Alta,True
+P058,Florero 2,Decoración,TecnoPlus,Proveedor B,59000,105000,Baja,True
+P059,Lámpara 3,Decoración,CasaViva,Proveedor C,47000,66000,Alta,True
+P060,Cojín 3,Decoración,MoveWell,Proveedor D,25000,43000,Alta,True
+P061,Reloj 3,Decoración,NovaHome,Proveedor E,84000,139000,Alta,True
+P062,Espejo 3,Decoración,UrbanLife,Proveedor F,67000,116000,Media,True
+P063,Florero 3,Decoración,TecnoPlus,Proveedor G,47000,88000,Media,True
+P064,Lámpara 4,Decoración,CasaViva,Proveedor H,24000,39000,Media,False
+P065,Masajeador 1,Bienestar,MoveWell,Proveedor A,66000,123000,Alta,True
+P066,Botella térmica 1,Bienestar,NovaHome,Proveedor B,45000,76000,Alta,True
+P067,Báscula 1,Bienestar,UrbanLife,Proveedor C,87000,165000,Media,False
+P068,Humidificador 1,Bienestar,TecnoPlus,Proveedor D,57000,102000,Media,True
+P069,Yoga mat 1,Bienestar,CasaViva,Proveedor E,96000,138000,Baja,True
+P070,Masajeador 2,Bienestar,MoveWell,Proveedor F,21000,31000,Media,True
+P071,Botella térmica 2,Bienestar,NovaHome,Proveedor G,103000,172000,Media,True
+P072,Báscula 2,Bienestar,UrbanLife,Proveedor H,98000,154000,Media,True
+P073,Humidificador 2,Bienestar,TecnoPlus,Proveedor A,44000,66000,Alta,True
+P074,Yoga mat 2,Bienestar,CasaViva,Proveedor B,60000,108000,Alta,True
+P075,Masajeador 3,Bienestar,MoveWell,Proveedor C,62000,90000,Baja,True
+P076,Botella térmica 3,Bienestar,NovaHome,Proveedor D,73000,106000,Baja,True
+P077,Báscula 3,Bienestar,UrbanLife,Proveedor E,34000,49000,Alta,True
+P078,Humidificador 3,Bienestar,TecnoPlus,Proveedor F,45000,63000,Alta,True
+P079,Yoga mat 3,Bienestar,CasaViva,Proveedor G,58000,99000,Media,True
+P080,Masajeador 4,Bienestar,MoveWell,Proveedor H,73000,118000,Baja,True

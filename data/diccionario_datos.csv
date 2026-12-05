@@ -1,0 +1,58 @@
+﻿tabla,campo,descripcion,tipo_dato,notas_relaciones
+ventas,id_linea_venta,Identificador único de cada línea de venta,Texto,Clave primaria
+ventas,id_transaccion,Identificador de la transacción; agrupa varias líneas de una misma compra,Texto,Se relaciona con pedidos_online.id_pedido para ventas online
+ventas,fecha_venta,Fecha y hora de la venta,Fecha-hora,Permite análisis temporal
+ventas,id_producto,Producto vendido,Texto,FK productos.id_producto
+ventas,id_cliente,Cliente asociado a la compra,Texto,FK clientes.id_cliente
+ventas,id_sede,Sede que registra o despacha la venta,Texto,FK tiendas.id_sede; CD01 corresponde a pedidos online
+ventas,canal_venta,Canal de la venta: Tienda física u Online,Categoría,
+ventas,unidades,Cantidad de unidades vendidas,Entero,
+ventas,precio_unitario_cop,Precio de lista por unidad en COP,Moneda COP,
+ventas,descuento_pct,Porcentaje de descuento aplicado (0 a 0.20),Decimal,
+ventas,venta_bruta_cop,Unidades × precio unitario,Moneda COP,
+ventas,valor_descuento_cop,Valor monetario del descuento,Moneda COP,
+ventas,venta_neta_cop,Venta bruta menos descuento,Moneda COP,No equivale a utilidad
+productos,id_producto,Identificador único del producto,Texto,Clave primaria
+productos,nombre_producto,Nombre comercial del producto,Texto,
+productos,categoria,Categoría comercial,Categoría,
+productos,marca,Marca del producto,Categoría,
+productos,proveedor,Proveedor asignado,Categoría,
+productos,costo_unitario_cop,Costo unitario de adquisición,Moneda COP,Usar para estimar margen bruto
+productos,precio_lista_cop,Precio de lista vigente para el ejercicio,Moneda COP,
+productos,rotacion_esperada,Clasificación cualitativa de rotación,Categoría,
+productos,activo,Indica si el producto está activo en el catálogo,Booleano,
+tiendas,id_sede,Identificador de sede,Texto,Clave primaria; incluye CD01
+tiendas,ciudad,Ciudad de la sede,Categoría,
+tiendas,departamento,Departamento de la sede,Categoría,
+tiendas,zona,Zona o sector de referencia,Categoría,
+tiendas,tipo_sede,Tienda física o centro de distribución,Categoría,
+tiendas,indice_demanda,Factor sintético de demanda relativa,Decimal,Variable de contexto simulada
+tiendas,area_m2,Área comercial en metros cuadrados,Decimal,No aplica al centro de distribución
+tiendas,fecha_apertura,Fecha de apertura,Fecha,
+tiendas,meta_ventas_mensual_cop,Meta mensual de ventas en COP,Moneda COP,No aplica al centro de distribución
+clientes,id_cliente,Identificador anónimo del cliente,Texto,Clave primaria; no contiene datos personales
+clientes,ciudad_residencia,Ciudad de residencia,Categoría,
+clientes,fecha_registro,Fecha de registro del cliente,Fecha,
+clientes,segmento_cliente,Segmento asignado para el ejercicio,Categoría,"Ocasional, Frecuente o Premium"
+clientes,rango_edad,Rango de edad declarado,Categoría,
+clientes,canal_preferido,Preferencia de canal declarada,Categoría,
+clientes,genero_declarado,Dato demográfico sintético,Categoría,
+inventarios,mes,Mes del corte de inventario (YYYY-MM),Texto/mes,
+inventarios,id_sede,Sede o centro de distribución,Texto,FK tiendas.id_sede
+inventarios,id_producto,Producto,Texto,FK productos.id_producto
+inventarios,unidades_iniciales,Unidades al inicio del mes,Entero,
+inventarios,unidades_vendidas_mes,Unidades vendidas durante el mes,Entero,"Consistente con ventas por mes, sede y producto"
+inventarios,unidades_finales,Unidades al cierre del mes,Entero,Balance coherente: iniciales + reabastecidas - vendidas = finales
+inventarios,dias_sin_stock_estimados,Estimación de días sin disponibilidad,Entero,Variable simulada para análisis
+inventarios,unidades_reabastecidas,Unidades recibidas durante el mes,Entero,Variable simulada
+pedidos_online,id_pedido,Identificador único del pedido online,Texto,Clave primaria; coincide con ventas.id_transaccion
+pedidos_online,fecha_pedido,Fecha y hora de creación del pedido,Fecha-hora,
+pedidos_online,id_cliente,Cliente que realizó el pedido,Texto,FK clientes.id_cliente
+pedidos_online,ciudad_entrega,Ciudad de destino,Categoría,
+pedidos_online,canal,Canal de origen; siempre Online,Categoría,
+pedidos_online,estado_pedido,Estado final del pedido,Categoría,"Entregado, Cancelado o Devuelto"
+pedidos_online,fecha_entrega,Fecha de entrega; vacía si fue cancelado,Fecha,
+pedidos_online,dias_entrega,Días transcurridos hasta entrega,Entero,No aplica a pedidos cancelados
+pedidos_online,fue_devuelto,Indica si el pedido fue devuelto,Booleano,
+pedidos_online,motivo_devolucion,Motivo registrado cuando hubo devolución,Categoría,
+pedidos_online,valor_pedido_cop,Valor total de las líneas del pedido después de descuentos,Moneda COP,"Valor solicitado; para ventas realizadas, revisar estado_pedido"

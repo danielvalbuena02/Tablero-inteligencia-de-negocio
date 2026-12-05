@@ -1,0 +1,14 @@
+﻿id_sede,ciudad,departamento,zona,tipo_sede,indice_demanda,area_m2,fecha_apertura,meta_ventas_mensual_cop
+T01,Bogotá,Cundinamarca,Norte,Tienda física,1.0,420.0,2021-03-15,185000000.0
+T02,Bogotá,Cundinamarca,Centro,Tienda física,0.95,380.0,2021-08-01,165000000.0
+T03,Bogotá,Cundinamarca,Sur,Tienda física,0.82,310.0,2022-02-10,125000000.0
+T04,Bogotá,Cundinamarca,Occidente,Tienda física,0.9,350.0,2022-09-05,145000000.0
+T05,Medellín,Antioquia,Centro,Tienda física,0.96,390.0,2021-05-20,170000000.0
+T06,Medellín,Antioquia,Sur,Tienda física,0.88,330.0,2022-06-12,138000000.0
+T07,Cali,Valle del Cauca,Norte,Tienda física,0.91,360.0,2021-11-01,150000000.0
+T08,Cali,Valle del Cauca,Sur,Tienda física,0.84,300.0,2023-01-15,120000000.0
+T09,Barranquilla,Atlántico,Norte,Tienda física,0.86,320.0,2022-04-18,128000000.0
+T10,Bucaramanga,Santander,Centro,Tienda física,0.83,290.0,2023-03-01,112000000.0
+T11,Pereira,Risaralda,Centro,Tienda física,0.8,280.0,2022-10-10,105000000.0
+T12,Pereira,Risaralda,Sur,Tienda física,0.78,270.0,2023-06-05,98000000.0
+CD01,Bogotá,Cundinamarca,Centro,Centro de distribución,1.0,,2021-01-01,

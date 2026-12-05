@@ -106,6 +106,43 @@ st.markdown(
     .sig-a {font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--lima); font-weight: 600;}
     .sig-d {font-size: .86rem; color: #dfe4e7; line-height: 1.35;}
     .chip {display: inline-block; background: #1d2226; border: 1px solid #2f363c; color: #dfe4e7; border-radius: 999px; padding: .2rem .65rem; font-size: .76rem; margin: 0 .35rem .5rem 0;}
+    .kpi.sm {min-height: 108px; padding: 13px 14px;}
+    .kpi.sm .kpi-v {font-size: 1.45rem;}
+    .kpi-m {margin-top: .45rem; font-size: .72rem; color: var(--suave); line-height: 1.3;}
+    .kpi-m b {color: #dfe4e7; font-weight: 600;}
+    .ok {color: var(--lima); font-weight: 600;} .ko {color: #ff7a7a; font-weight: 600;}
+    .frentes {display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin: .2rem 0 1rem;}
+    .frente {border-radius: 16px; padding: 12px 14px; background: linear-gradient(160deg, #18321a, #0f1d0e); border: 1px solid rgba(197,245,66,.22);}
+    .frente-t {font-weight: 700; color: #fff; font-size: .92rem;}
+    .frente-v {font-size: 1.35rem; font-weight: 700; color: var(--lima); margin: .15rem 0;}
+    .frente-d {font-size: .76rem; color: #b9c7b4; line-height: 1.3;}
+    .pregunta {font-size: .95rem; color: #dfe4e7; margin: -.3rem 0 .8rem;}
+    .pregunta b {color: var(--lima);}
+    .lb-row {display: grid; grid-template-columns: 34px 1.6fr 2.2fr .8fr 1fr .8fr .8fr .8fr; align-items: center; gap: .6rem;
+             padding: .55rem .4rem; border-top: 1px solid var(--borde); font-size: .84rem; color: #dfe4e7;}
+    .lb-row.head {border-top: none; color: var(--suave); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em;}
+    .lb-rank {width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;
+              background: #23282c; color: #dfe4e7;}
+    .lb-rank.r1 {background: linear-gradient(135deg, #e9ff8f, #a8e83a); color: #0b0c0d; box-shadow: 0 0 14px rgba(197,245,66,.5);}
+    .lb-rank.r2 {background: linear-gradient(135deg, #e6ecef, #9aa6ad); color: #0b0c0d;}
+    .lb-rank.r3 {background: linear-gradient(135deg, #f3c99b, #b07a45); color: #0b0c0d;}
+    .bar {height: 10px; border-radius: 999px; background: #23282c; position: relative; overflow: visible;}
+    .bar > i {display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #3d7a1c, #c5f542);}
+    .bar > i.lejos {background: linear-gradient(90deg, #6b3a1c, #ff8a3d);}
+    .bar > u {position: absolute; top: -4px; width: 2px; height: 18px; background: #fff; opacity: .8;}
+    .badge {display: inline-block; border-radius: 999px; padding: .1rem .5rem; font-size: .7rem; font-weight: 700;}
+    .badge.si {background: var(--lima); color: #0b0c0d;} .badge.no {background: #2a2e32; color: #aeb6bc;}
+    .mv-up {color: var(--lima);} .mv-dn {color: #ff7a7a;} .mv-eq {color: var(--suave);}
+    .podio {display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin-bottom: 1rem;}
+    .pod {border-radius: 20px; padding: 16px; text-align: left; position: relative; overflow: hidden;
+          background: linear-gradient(160deg, #1b1f22, #121514) padding-box, linear-gradient(140deg, rgba(197,245,66,.5), rgba(40,45,50,.3)) border-box; border: 1px solid transparent;}
+    .pod.p1 {background: radial-gradient(120% 90% at 85% 0%, rgba(197,245,66,.5), transparent 55%), linear-gradient(165deg, #1e3a12, #0c140b) padding-box,
+             linear-gradient(140deg, rgba(220,255,120,.9), rgba(90,170,50,.3)) border-box;}
+    .pod-n {font-size: .78rem; color: var(--suave);} .pod-t {font-size: 1.1rem; font-weight: 700; color: #fff; margin: .2rem 0;}
+    .pod-v {font-size: 2rem; font-weight: 800; color: var(--lima); letter-spacing: -.02em;}
+    .pod-d {font-size: .78rem; color: #c9d6bf;}
+    .mini-lb {font-size: .82rem;} .mini-lb .r {display: grid; grid-template-columns: 22px 1fr 54px; gap: .5rem; align-items: center; padding: .35rem 0; border-top: 1px solid var(--borde);}
+    .mini-lb .r span.k {color: var(--suave); font-weight: 700;}
     </style>""",
     unsafe_allow_html=True,
 )
@@ -139,8 +176,8 @@ def estilo(fig, alto=360, titulo=None, leyenda_abajo=False):
     fig.update_layout(
         template="plotly_dark", height=alto, colorway=SECUENCIA, separators=",.",
         paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", font=dict(size=12, color="#b7bfc5"),
-        margin=dict(l=14, r=14, t=70 if titulo else 28, b=12),
-        title=dict(text=titulo, x=0.02, xanchor="left", y=0.97, yanchor="top", font=dict(size=15, color=TXT)) if titulo else None,
+        margin=dict(l=10, r=10, t=(48 if alto < 300 else 70) if titulo else 24, b=8),
+        title=dict(text=titulo, x=0.02, xanchor="left", y=0.97, yanchor="top", font=dict(size=13 if alto < 300 else 15, color=TXT)) if titulo else None,
         bargap=0.28,
         hoverlabel=dict(bgcolor="#2a2e32", bordercolor="#3a3f44", font=dict(color="#ffffff", size=12)),
         legend=dict(orientation="h", yanchor="top", y=-0.12, x=0, title=None, font=dict(color="#b7bfc5")) if leyenda_abajo
@@ -193,10 +230,21 @@ def kpi(col, titulo, valor, ayuda=None, delta=None, unidad="%", inverso=False, i
     if delta is not None and not pd.isna(delta):
         sube = delta >= 0
         cls = "up" if (sube != inverso) else "down"
-        pill = f'<div class="kpi-d {cls}"><b>{"↗" if sube else "↘"} {n(abs(delta), 1)}{unidad}</b> <span>vs mes anterior</span></div>'
+        pill = '<div class="kpi-d %s"><b>%s %s%s</b> <span>vs mes anterior</span></div>' % (cls, "↗" if sube else "↘", n(abs(delta), 1), unidad)
+    ic = '<span class="kpi-ic">%s</span>' % icono if icono else ""
     with col:
-        st.markdown(f'<div class="kpi" title="{html.escape(ayuda or "")}"><div class="kpi-t">{f'<span class="kpi-ic">{icono}</span>' if icono else ""}{html.escape(titulo)}</div>'
-                    f'<div class="kpi-v">{html.escape(str(valor))}</div>{pill}</div>', unsafe_allow_html=True)
+        st.markdown('<div class="kpi" title="%s"><div class="kpi-t">%s%s</div><div class="kpi-v">%s</div>%s</div>'
+                    % (html.escape(ayuda or ""), ic, html.escape(titulo), html.escape(str(valor)), pill), unsafe_allow_html=True)
+
+
+def kpi_meta(col, titulo, valor, objetivo, cumple, ayuda="", icono=None):
+    """Tarjeta KPI compacta contra la meta propuesta del plan (diapositiva 6)."""
+    estado = '<span class="ok">✓ en meta</span>' if cumple else '<span class="ko">✕ fuera de meta</span>'
+    ic = '<span class="kpi-ic">%s</span>' % icono if icono else ""
+    with col:
+        st.markdown('<div class="kpi sm" title="%s"><div class="kpi-t">%s%s</div><div class="kpi-v">%s</div>'
+                    '<div class="kpi-m">Meta: <b>%s</b> · %s</div></div>'
+                    % (html.escape(ayuda), ic, html.escape(titulo), html.escape(str(valor)), html.escape(objetivo), estado), unsafe_allow_html=True)
 
 
 def var_mensual(serie):
@@ -226,16 +274,24 @@ def cargar(nombre):
     return pd.read_parquet(DATA_DIR / f"{nombre}.parquet")
 
 
-fv = cargar("fact_ventas")
+dim_producto = cargar("dim_producto")
+fv = cargar("fact_ventas").merge(dim_producto[["id_producto", "activo"]], on="id_producto", how="left")
 fi = cargar("fact_inventario")
 fp = cargar("fact_pedidos")
 dim_sede = cargar("dim_sede")
+dim_cliente = cargar("dim_cliente")
 
 MESES_ALL = sorted(fv["mes"].unique())
 MULTI_ANIO = len({m[:4] for m in MESES_ALL}) > 1
 CIUDADES = sorted(fv["ciudad_analisis"].dropna().unique())
 CATEGORIAS = sorted(fv["categoria"].unique())
 CANALES = ["Tienda física", "Online"]
+TIENDAS = dim_sede.loc[dim_sede["es_tienda_fisica"]].set_index("id_sede")
+NOMBRE_TIENDA = (TIENDAS.index + " · " + TIENDAS["ciudad_sede"] + " " + TIENDAS["zona"]).to_dict()
+MESES_PICO = [m for m in MESES_ALL if m[5:7] in ("11", "12")]
+
+# Metas del plan (diapositiva 6)
+OBJ = dict(margen=(38.5, 39.0), descuento=1.5, dias_reg=0.01, quiebre=0.5, inv_venta=50.0, cumpl=(90.0, 110.0), entrega_pico=3.8, cancel_dev=3.5)
 
 # ───────────────────────────── Filtros globales ─────────────────────────────
 st.sidebar.markdown('<div class="side-label">FILTROS</div>', unsafe_allow_html=True)
@@ -246,6 +302,11 @@ canales = st.sidebar.multiselect("Canal", CANALES, default=CANALES)
 cats = st.sidebar.multiselect("Categoría", CATEGORIAS, default=CATEGORIAS)
 solo_ef = st.sidebar.toggle("Solo ventas efectivas", value=True,
                             help="Tiendas siempre cuentan. En online solo cuentan pedidos *Entregados* (se excluyen Cancelados y Devueltos).")
+st.sidebar.markdown('<div class="side-label">META DE VENTAS</div>', unsafe_allow_html=True)
+tipo_meta = st.sidebar.radio("Meta para medir cumplimiento", ["Recalibrada", "Original"], horizontal=True,
+                             help="Recalibrada (propuesta del plan): venta real 2025 ÷ 12 × factor × índice estacional del mes. Original: la meta mensual fija de tiendas.csv.")
+factor_meta = st.sidebar.number_input("Crecimiento sobre 2025", min_value=1.00, max_value=1.30, value=1.08, step=0.01, format="%.2f",
+                                      disabled=tipo_meta == "Original", help="El plan propone × 1,08.")
 st.sidebar.caption("Fuente: NOVA RETAIL · datos ficticios 2025 · valores en COP")
 
 if not (ciudades and canales and cats):
@@ -263,6 +324,7 @@ P = fp[fp["id_pedido"].isin(ids_online)]                                   # ped
 I = fi[fi["mes"].between(m0, m1) & fi["categoria"].isin(cats)]
 I = I[((I["id_sede"] != "CD01") & I["ciudad_sede"].isin(ciudades) & ("Tienda física" in canales)) |
       ((I["id_sede"] == "CD01") & ("Online" in canales))]                    # CD01 atiende todo el país: solo depende del canal
+TIENDAS_SEL = [t for t in TIENDAS.index if TIENDAS.loc[t, "ciudad_sede"] in ciudades]
 
 
 def descripcion_filtros():
@@ -270,489 +332,623 @@ def descripcion_filtros():
               "todas las ciudades" if len(ciudades) == len(CIUDADES) else f"{len(ciudades)} de {len(CIUDADES)} ciudades",
               " + ".join(canales),
               "todas las categorías" if len(cats) == len(CATEGORIAS) else f"{len(cats)} de {len(CATEGORIAS)} categorías",
-              "solo ventas efectivas" if solo_ef else "todas las ventas registradas"]
+              "solo ventas efectivas" if solo_ef else "todas las ventas registradas",
+              f"meta {tipo_meta.lower()}"]
     return " · ".join(partes)
 
 
-def cumplimiento_tiendas():
-    """Venta neta física promedio mensual ÷ meta mensual, por tienda. No usa filtros de canal ni categoría."""
-    t = fv[fv["mes"].between(m0, m1) & ~fv["es_online"] & fv["ciudad_analisis"].isin(ciudades)]
-    g = t.groupby("id_sede")["venta_neta_cop"].sum().div(len(MESES_SEL)).rename("venta_prom_mensual_cop")
-    d = dim_sede[dim_sede["es_tienda_fisica"]].set_index("id_sede")[["ciudad_sede", "zona", "meta_ventas_mensual_cop"]].join(g, how="inner")
-    d["cumplimiento"] = d["venta_prom_mensual_cop"] / d["meta_ventas_mensual_cop"]
-    d["tienda"] = d.index + " · " + d["ciudad_sede"] + " " + d["zona"]
-    return d.sort_values("cumplimiento")
+# ───────────────────────────── Metas y cumplimiento ─────────────────────────────
+@st.cache_data
+def venta_tienda_mes():
+    t = fv[~fv["es_online"]]
+    return t.groupby(["id_sede", "mes"])["venta_neta_cop"].sum().unstack().reindex(index=TIENDAS.index, columns=MESES_ALL).fillna(0)
 
 
-# ───────────────────────────── Páginas ─────────────────────────────
-def pagina_resumen():
-    st.title("Resumen ejecutivo")
+@st.cache_data
+def meta_tienda_mes(tipo, factor):
+    """Meta mensual por tienda. Recalibrada = venta 2025 ÷ 12 × factor × índice estacional (venta del mes ÷ promedio mensual)."""
+    vs = venta_tienda_mes()
+    if tipo == "Original":
+        base = TIENDAS["meta_ventas_mensual_cop"].reindex(vs.index).values[:, None]
+        return pd.DataFrame(np.repeat(base, len(MESES_ALL), axis=1), index=vs.index, columns=MESES_ALL)
+    idx = vs.sum() / vs.sum().mean()
+    return pd.DataFrame(vs.sum(axis=1).values[:, None] / len(MESES_ALL) * factor * idx.values[None, :], index=vs.index, columns=MESES_ALL)
+
+
+VTM = venta_tienda_mes()
+MTM = meta_tienda_mes(tipo_meta, factor_meta)
+
+
+def cumplimiento(meses, tiendas=None, metas=None):
+    tiendas = tiendas if tiendas is not None else TIENDAS_SEL
+    metas = metas if metas is not None else MTM
+    d = pd.DataFrame({"venta": VTM.loc[tiendas, meses].sum(axis=1), "meta": metas.loc[tiendas, meses].sum(axis=1)})
+    d["cumpl"] = d["venta"] / d["meta"] * 100
+    d["tienda"] = [NOMBRE_TIENDA[t] for t in d.index]
+    return d
+
+
+def metricas_tienda(meses, tiendas=None):
+    """Cumplimiento + margen %, descuento % y disponibilidad por tienda (sin filtros de canal/categoría)."""
+    tiendas = tiendas if tiendas is not None else TIENDAS_SEL
+    d = cumplimiento(meses, tiendas)
+    t = fv[fv["mes"].isin(meses) & fv["id_sede"].isin(tiendas)]
+    g = t.groupby("id_sede").agg(neta=("venta_neta_cop", "sum"), mb=("margen_bruto_cop", "sum"), desc=("valor_descuento_cop", "sum"),
+                                 bruta=("venta_bruta_cop", "sum"), tx=("id_transaccion", "nunique"))
+    d = d.join(g)
+    d["margen"] = d["mb"] / d["neta"] * 100
+    d["descuento"] = d["desc"] / d["bruta"] * 100
+    d["ticket"] = d["neta"] / d["tx"]
+    inv = fi[fi["mes"].isin(meses) & fi["id_sede"].isin(tiendas)].groupby("id_sede")["dias_sin_stock_estimados"].agg(["sum", "mean"])
+    d["dias_sin_stock"] = inv["sum"]
+    d["dias_reg"] = inv["mean"]
+    return d
+
+
+def puntaje(d, pesos):
+    """Índice 0–100 anclado a las metas del plan, no al promedio entre tiendas."""
+    p = pd.DataFrame(index=d.index)
+    p["Cumplimiento"] = (d["cumpl"].clip(upper=110) / 110 * 100)
+    p["Margen"] = ((d["margen"] - 30) / (OBJ["margen"][1] - 30)).clip(0, 1) * 100
+    p["Descuento"] = ((5.0 - d["descuento"]) / (5.0 - OBJ["descuento"])).clip(0, 1) * 100
+    p["Disponibilidad"] = (1 - (d["dias_reg"] - OBJ["dias_reg"]).clip(lower=0) / 0.05).clip(0, 1) * 100
+    w = pd.Series(pesos)
+    return (p[w.index] * w).sum(axis=1) / w.sum(), p
+
+
+# ───────────────────────────── Componentes ─────────────────────────────
+def frente(titulo, valor, detalle):
+    return f'<div class="frente"><div class="frente-t">{titulo}</div><div class="frente-v">{valor}</div><div class="frente-d">{detalle}</div></div>'
+
+
+def fig_barras_h(df, x, y, titulo, alto=270, color=LIMA, texto=None, linea=None, linea_txt=None):
+    fig = px.bar(df, y=y, x=x, orientation="h", text=texto)
+    fig.update_traces(marker_color=color, textposition="outside", cliponaxis=False, textfont=dict(size=10))
+    if linea is not None:
+        fig.add_vline(x=linea, line_dash="dot", line_color="#ffffff", opacity=.7,
+                      annotation_text=linea_txt, annotation_position="top", annotation_font=dict(size=10, color=TXT_SUAVE))
+    fig.update_yaxes(tickfont=dict(size=10))
+    return estilo(fig, alto, titulo)
+
+
+def mes_lbls(meses):
+    return [mes_corto(m) for m in meses]
+
+
+# ───────────────────────────── 1 · Tablero principal ─────────────────────────────
+def pagina_principal():
+    st.title("¿Por qué NOVA RETAIL no es más rentable?")
+    st.markdown('<div class="pregunta">Crecer con rentabilidad y usar mejor el capital. Las tiendas <b>no cumplen sus metas</b> y se pierde valor en cuatro frentes.</div>',
+                unsafe_allow_html=True)
     st.caption(descripcion_filtros())
     if V.empty:
         return vacio()
 
-    ventas_n, margen = V["venta_neta_cop"].sum(), V["margen_bruto_cop"].sum()
-    part = V.loc[V["es_online"], "venta_neta_cop"].sum() / ventas_n * 100
-    ticket = ventas_n / V["id_transaccion"].nunique()
-    ent, dev = (P["estado_pedido"] == "Entregado").sum(), (P["estado_pedido"] == "Devuelto").sum()
-    tasa_dev = dev / ent * 100 if ent else np.nan
-    dias = P["dias_entrega"].mean() if len(P) else np.nan
+    # ── cifras base ──
+    neta, mb, bruta, desc = V["venta_neta_cop"].sum(), V["margen_bruto_cop"].sum(), V["venta_bruta_cop"].sum(), V["valor_descuento_cop"].sum()
+    margen_pct, desc_pct = mb / neta * 100, desc / bruta * 100
+    d20 = V[V["descuento_pct"] >= 0.2]
+    m20 = d20["margen_bruto_cop"].sum() / d20["venta_neta_cop"].sum() * 100 if len(d20) else np.nan
+    ult = I["mes"].max() if len(I) else None
+    inv_ult = I.loc[I["mes"] == ult, "valor_inventario_final_cop"].sum() if ult else np.nan
+    inv_cd = I.loc[(I["mes"] == ult) & (I["id_sede"] == "CD01"), "valor_inventario_final_cop"].sum() if ult else 0
+    inv_venta = inv_ult / (neta / len(MESES_SEL) * 12) * 100                    # inventario ÷ venta anualizada
+    quiebre = I["hubo_quiebre"].mean() * 100 if len(I) else np.nan
+    pico = P[P["mes"].isin(MESES_PICO)]
+    ent_pico = pico["dias_entrega"].mean() if len(pico) else np.nan
+    ent_resto = P.loc[~P["mes"].isin(MESES_PICO), "dias_entrega"].mean() if len(P) else np.nan
+    canc_dev = (P["estado_pedido"] != "Entregado").mean() * 100 if len(P) else np.nan
+    M_ORIG, M_REC = meta_tienda_mes("Original", 1.0), meta_tienda_mes("Recalibrada", factor_meta)
+    cu = cumplimiento(MESES_SEL, metas=M_ORIG)                       # diagnóstico: la meta vigente
+    cu_rec = cumplimiento(MESES_SEL, metas=M_REC)
+    cu_mes = (VTM.loc[TIENDAS_SEL, MESES_SEL] / M_ORIG.loc[TIENDAS_SEL, MESES_SEL] * 100)
+    meses_ok = int((cu_mes >= 100).sum().sum())
 
-    # variación del último mes del periodo vs. el anterior
-    mv = V.groupby("mes")["venta_neta_cop"].sum()
-    mm = V.groupby("mes")["margen_bruto_cop"].sum()
-    mtx = V.groupby("mes")["id_transaccion"].nunique()
-    mo = V[V["es_online"]].groupby("mes")["venta_neta_cop"].sum().reindex(mv.index).fillna(0)
-    d_dias = var_mensual(P.groupby("mes")["dias_entrega"].mean()) if len(P) else None
-    ayuda_d = " Variación: último mes del periodo vs. el mes anterior."
+    # ── 4 frentes (diapositiva 1) ──
+    st.markdown('<div class="frentes">'
+                + frente("Metas que no guían", f"{meses_ok} de {cu_mes.size}", f"meses-tienda con la meta vigente cumplida · las tiendas llegan al {pct(cu['cumpl'].min(), 0)}–{pct(cu['cumpl'].max(), 0)}")
+                + frente("Descuentos sin retorno", f"{pct(margen_pct)} → {pct(m20)}", "margen bruto sin descuento vs. con 20 %; las unidades por línea no cambian")
+                + frente("Inventario inflado", pct(inv_venta, 0), f"del valor de la venta anual · {pct(inv_cd / inv_ult * 100 if inv_ult else np.nan, 0)} está en CD01")
+                + frente("Online frágil", f"{n(ent_pico, 1)} días", f"de entrega en nov–dic vs. {n(ent_resto, 1)} el resto del año")
+                + '</div>', unsafe_allow_html=True)
 
-    c = st.columns(6, gap="small")
-    kpi(c[0], "Ventas netas", millones(ventas_n), "Ingresos después de descuentos (COP millones)." + ayuda_d, var_mensual(mv), icono="$")
-    kpi(c[1], "Margen bruto", millones(margen), "Ventas netas − unidades × costo unitario." + ayuda_d, var_mensual(mm), icono="◆")
-    kpi(c[2], "Margen %", pct(margen / ventas_n * 100), "Margen bruto ÷ ventas netas. Variación en puntos porcentuales.", pp_mensual(mm / mv * 100), "pp", icono="%")
-    kpi(c[3], "Part. online", pct(part), "Ventas netas online ÷ ventas netas totales. Variación en puntos porcentuales.", pp_mensual(mo / mv * 100), "pp", icono="◎")
-    kpi(c[4], "Ticket prom.", f"${n(ticket)}", "Ventas netas ÷ número de transacciones." + ayuda_d, var_mensual(mv / mtx), icono="▣")
-    kpi(c[5], "Entrega (días)", n(dias, 1) if not np.isnan(dias) else "—",
-        f"Promedio de días hasta la entrega (pedidos no cancelados). Tasa de devolución: {pct(tasa_dev)} (devueltos ÷ entregados)." + ayuda_d, d_dias, inverso=True, icono="➜")
+    # ── KPIs contra la meta del plan (diapositiva 6) ──
+    c = st.columns(7, gap="small")
+    kpi_meta(c[0], "Cumplimiento (meta vigente)", f"{pct(cu['cumpl'].min(), 0)}–{pct(cu['cumpl'].max(), 0)}", "90 %–110 %",
+             cu["cumpl"].min() >= OBJ["cumpl"][0] and cu["cumpl"].max() <= OBJ["cumpl"][1], "Rango entre tiendas: venta física ÷ meta vigente (original) del periodo.", "◎")
+    kpi_meta(c[1], "Margen bruto", pct(margen_pct), "38,5 %–39 %", margen_pct >= OBJ["margen"][0], "Ventas netas − costo de lo vendido, sobre ventas netas.", "%")
+    kpi_meta(c[2], "Descuento / venta bruta", pct(desc_pct, 2), "≤ 1,5 %", desc_pct <= OBJ["descuento"], "Valor de descuentos ÷ venta bruta.", "↓")
+    kpi_meta(c[3], "Inventario / venta anual", pct(inv_venta, 0), "≤ 50 %", inv_venta <= OBJ["inv_venta"], "Valor del inventario al cierre del periodo (a costo) ÷ venta neta anualizada.", "▤")
+    kpi_meta(c[4], "Registros con quiebre", pct(quiebre, 2), "≤ 0,5 %", quiebre <= OBJ["quiebre"], "% de registros producto-sede-mes con días sin stock.", "!")
+    kpi_meta(c[5], "Entrega online en pico", f"{n(ent_pico, 1)} días", "≤ 3,8 días", ent_pico <= OBJ["entrega_pico"], "Promedio de días de entrega en noviembre y diciembre.", "➜")
+    kpi_meta(c[6], "Cancelación + devolución", pct(canc_dev), "3,5 %", canc_dev <= OBJ["cancel_dev"], "% de pedidos online cancelados o devueltos.", "↺")
 
-    # señales para explorar (panel lateral)
-    señales = []
-    cu = cumplimiento_tiendas()
-    if len(cu):
-        peor, mejor = cu.iloc[0], cu.iloc[-1]
-        señales.append(("$", "Comercial", f"Cumplimiento de meta entre <b>{pct(peor.cumplimiento * 100, 0)}</b> ({peor.tienda}) y <b>{pct(mejor.cumplimiento * 100, 0)}</b> ({mejor.tienda})."))
-    cm = V.groupby("categoria").agg(v=("venta_neta_cop", "sum"), m=("margen_bruto_cop", "sum"))
-    if len(cm):
-        cm["p"] = cm.m / cm.v * 100
-        señales.append(("%", "Comercial", f"Margen bruto por categoría entre <b>{pct(cm.p.min())}</b> ({cm.p.idxmin()}) y <b>{pct(cm.p.max())}</b> ({cm.p.idxmax()})."))
-    if len(P) and P["dias_entrega"].notna().any():
-        ec = P.groupby("ciudad_entrega")["dias_entrega"].mean()
-        señales.append(("↗", "Experiencia online", f"Entrega más lenta en <b>{ec.idxmax()}</b> ({n(ec.max(), 1)} días) y más rápida en <b>{ec.idxmin()}</b> ({n(ec.min(), 1)} días)."))
-    if len(I):
-        ds = I.groupby("id_sede")["dias_sin_stock_estimados"].sum()
-        if ds.max() > 0:
-            señales.append(("▤", "Inventarios", f"Mayor número de días sin stock en <b>{ds.idxmax()}</b> ({n(ds.max())} días en el periodo)."))
-
-    izq, der = st.columns([3.1, 1.05], gap="medium")
-    with izq:
-        a, b = st.columns([1.5, 1], gap="medium")
-        with a:
-            g = V.groupby(["mes", "canal_venta"], as_index=False)["venta_neta_cop"].sum()
-            g["mes_lbl"] = g["mes"].map(mes_corto); g["M"] = g["venta_neta_cop"] / 1e6
-            fig = px.bar(g, x="mes_lbl", y="M", color="canal_venta", color_discrete_map=COLOR_CANAL, category_orders={"mes_lbl": [mes_corto(m) for m in MESES_SEL]})
-            fig.update_traces(marker_line_color=CARD, marker_line_width=1.5, hovertemplate="%{x}<br>%{fullData.name}: $%{y:,.0f} M<extra></extra>")
-            mostrar(estilo(fig, 400, "Ventas netas por mes y canal (COP millones)"))
-        with b:
-            cat = V.groupby("categoria")["venta_neta_cop"].sum().sort_values(ascending=False)
-            etq = [f"{k} · {v / cat.sum() * 100:.0f}%" for k, v in cat.items()]
-            fig = go.Figure(go.Pie(labels=etq, values=cat.values / 1e6, hole=0.66, sort=False, direction="clockwise", textinfo="none",
-                                   marker=dict(colors=VERDES[: len(cat)], line=dict(color=CARD, width=3)),
-                                   hovertemplate="%{label}<br>$%{value:,.0f} M<extra></extra>"))
-            fig.add_annotation(text=f"<b>{millones(cat.sum())}</b><br><span style='font-size:11px;color:{TXT_SUAVE}'>ventas netas</span>",
-                               showarrow=False, font=dict(size=19, color="#ffffff"))
-            estilo(fig, 400, "Ventas por categoría")
-            fig.update_layout(legend=dict(orientation="h", yanchor="top", y=-0.02, x=0.0, font=dict(size=11, color="#b7bfc5")), margin=dict(l=14, r=14, t=70, b=60))
-            mostrar(fig)
-
-        a, b = st.columns([1.5, 1], gap="medium")
-        with a:
-            x = [mes_corto(m) for m in mm.index]
-            y = mm.values / 1e6
-            kw = dict(x=x, y=y, mode="lines+markers", line=dict(color=LIMA, width=3, shape="spline"),
-                      marker=dict(size=8, color=LIMA, line=dict(color=CARD, width=2)), fill="tozeroy",
-                      hovertemplate="%{x}<br>Margen bruto: $%{y:,.0f} M<extra></extra>")
-            try:
-                trace = go.Scatter(**kw, fillgradient=dict(type="vertical", colorscale=[[0, "rgba(40,120,30,0.0)"], [0.6, "rgba(120,210,50,0.25)"], [1, "rgba(197,245,66,0.55)"]]))
-            except (ValueError, TypeError):                  # plotly antiguo sin degradado
-                trace = go.Scatter(**kw, fillcolor="rgba(197,245,66,0.14)")
-            fig = go.Figure(trace)
-            fig.update_yaxes(range=[0, y.max() * 1.18])
-            mostrar(estilo(fig, 340, "Margen bruto estimado por mes (COP millones)"))
-        with b:
-            g = V.groupby(["ciudad_analisis", "canal_venta"], as_index=False)["venta_neta_cop"].sum()
-            g["M"] = g["venta_neta_cop"] / 1e6
-            orden = g.groupby("ciudad_analisis")["M"].sum().sort_values().index.tolist()
-            fig = px.bar(g, y="ciudad_analisis", x="M", color="canal_venta", orientation="h", color_discrete_map=COLOR_CANAL, category_orders={"ciudad_analisis": orden})
-            fig.update_traces(marker_line_color=CARD, marker_line_width=1.5, hovertemplate="%{y}<br>%{fullData.name}: $%{x:,.0f} M<extra></extra>")
-            mostrar(estilo(fig, 340, "Ventas netas por ciudad (COP M)"))
-
-    with der:
-        cu_ = cumplimiento_tiendas()
-        if len(cu_):
-            meta_tot = (cu_["meta_ventas_mensual_cop"]).sum()
-            real_tot = cu_["venta_prom_mensual_cop"].sum()
-            val = real_tot / meta_tot * 100
-            fig = go.Figure(go.Indicator(
-                mode="gauge+number", value=val, number=dict(suffix="%", font=dict(size=34, color="#ffffff")),
-                gauge=dict(shape="angular", axis=dict(range=[0, 100], visible=False), bar=dict(color=LIMA, thickness=0.32),
-                           bgcolor="#23282c", borderwidth=0, steps=[dict(range=[0, 100], color="#1b1f22")],
-                           threshold=dict(line=dict(color="#ffffff", width=2), thickness=0.4, value=100))))
-            estilo(fig, 230, "Meta de ventas de tiendas")
-            fig.update_layout(margin=dict(l=24, r=24, t=64, b=8))
-            fig.add_annotation(text=f"${n(real_tot / 1e6)} M de ${n(meta_tot / 1e6)} M al mes", x=0.5, y=-0.02, showarrow=False,
-                               font=dict(size=11, color=TXT_SUAVE), xref="paper", yref="paper")
-            mostrar(fig)
-        items = "".join(f'<div class="sig"><div class="sig-i">{ic}</div><div><div class="sig-a">{ar}</div><div class="sig-d">{tx}</div></div></div>' for ic, ar, tx in señales)
-        st.markdown(f'<div class="panel hero"><div class="hero-badge">⚡ Insights</div><div class="panel-t">Señales para explorar</div>'
-                    f'<div class="panel-s">Puntos de partida con los filtros actuales, no conclusiones.</div>{items}</div>', unsafe_allow_html=True)
-        chips = [mes_corto(m0) + " – " + mes_corto(m1)] + ([] if len(ciudades) == len(CIUDADES) else ciudades) + canales + \
-                ([] if len(cats) == len(CATEGORIAS) else cats) + (["Solo efectivas"] if solo_ef else ["Todas las ventas"])
-        st.markdown('<div class="panel"><div class="panel-t">Filtros activos</div><div class="panel-s">Cámbialos en la barra lateral.</div>' +
-                    "".join(f'<span class="chip">{html.escape(c_)}</span>' for c_ in chips) + "</div>", unsafe_allow_html=True)
-
-
-def pagina_comercial():
-    st.title("Desempeño comercial")
-    st.caption(descripcion_filtros())
-    if V.empty:
-        return vacio()
-
-    a, b = st.columns(2)
+    # ── Fila 1: metas ──
+    a, b, c3 = st.columns([1.15, 1.25, 1], gap="small")
     with a:
-        g = V.groupby("ciudad_analisis", as_index=False)["venta_neta_cop"].sum().sort_values("venta_neta_cop")
-        g["M"] = g["venta_neta_cop"] / 1e6
-        fig = px.bar(g, y="ciudad_analisis", x="M", orientation="h", text=g["M"].map(lambda v: n(v)))
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 340, "Ventas netas por ciudad (COP millones)"))
+        d = cu[["tienda", "cumpl"]].rename(columns={"cumpl": "Meta vigente"}).join(cu_rec[["cumpl"]].rename(columns={"cumpl": "Meta recalibrada"}))
+        d = d.sort_values("Meta vigente")
+        fig = go.Figure()
+        fig.add_bar(y=d["tienda"], x=d["Meta vigente"], orientation="h", name="Meta vigente", marker_color=NARANJA,
+                    text=d["Meta vigente"].map(lambda v: f"{v:.0f}%"), textposition="outside", cliponaxis=False, textfont=dict(size=9))
+        fig.add_bar(y=d["tienda"], x=d["Meta recalibrada"], orientation="h", name="Meta recalibrada", marker_color=LIMA,
+                    text=d["Meta recalibrada"].map(lambda v: f"{v:.0f}%"), textposition="outside", cliponaxis=False, textfont=dict(size=9))
+        fig.update_layout(barmode="group", bargap=.25, bargroupgap=.05)
+        fig.add_vline(x=100, line_dash="dot", line_color="#fff", opacity=.7)
+        fig.update_xaxes(range=[0, 125], ticksuffix="%")
+        fig.update_yaxes(tickfont=dict(size=9))
+        mostrar(estilo(fig, 330, "Cumplimiento por tienda: meta vigente vs. recalibrada"))
     with b:
-        g = V.groupby("id_sede", as_index=False)["venta_neta_cop"].sum().merge(dim_sede[["id_sede", "ciudad_sede", "zona"]], on="id_sede")
-        g["tienda"] = np.where(g["id_sede"] == "CD01", "CD01 · Online", g["id_sede"] + " · " + g["ciudad_sede"] + " " + g["zona"])
-        g = g.sort_values("venta_neta_cop"); g["M"] = g["venta_neta_cop"] / 1e6
-        fig = px.bar(g, y="tienda", x="M", orientation="h", text=g["M"].map(lambda v: n(v)))
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 340, "Ventas netas por sede (COP millones)"))
+        vm = VTM.loc[TIENDAS_SEL, MESES_SEL].sum() / 1e6
+        mo = meta_tienda_mes("Original", 1.0).loc[TIENDAS_SEL, MESES_SEL].sum() / 1e6
+        mr = meta_tienda_mes("Recalibrada", factor_meta).loc[TIENDAS_SEL, MESES_SEL].sum() / 1e6
+        x = mes_lbls(MESES_SEL)
+        fig = go.Figure()
+        fig.add_bar(x=x, y=vm.values, name="Venta real", marker_color=LIMA, hovertemplate="%{x}: $%{y:,.0f} M<extra>Venta</extra>")
+        fig.add_scatter(x=x, y=mo.values, name="Meta original", mode="lines", line=dict(color=NARANJA, width=2, dash="dash"), hovertemplate="%{x}: $%{y:,.0f} M<extra>Meta original</extra>")
+        fig.add_scatter(x=x, y=mr.values, name="Meta recalibrada", mode="lines+markers", line=dict(color=CELESTE, width=2), marker=dict(size=5), hovertemplate="%{x}: $%{y:,.0f} M<extra>Meta recalibrada</extra>")
+        mostrar(estilo(fig, 330, "Venta física vs. meta por mes (COP M)"))
+    with c3:
+        dm = metricas_tienda([MESES_SEL[-1]])
+        sc, _ = puntaje(dm, {"Cumplimiento": 50, "Margen": 25, "Descuento": 15, "Disponibilidad": 10})
+        dm["indice"] = sc
+        top = dm.sort_values("indice", ascending=False).head(6)
+        filas = "".join(f'<div class="r"><span class="k">{i}</span><div>{html.escape(r.tienda)}<div class="bar" style="margin-top:4px"><i style="width:{min(r.cumpl, 110) / 1.1:.0f}%"></i></div></div>'
+                        f'<b style="text-align:right">{r.indice:.0f}</b></div>' for i, r in enumerate(top.itertuples(), 1))
+        st.markdown(f'<div class="panel hero" style="min-height:330px"><div class="hero-badge">🏆 Carrera por el bono</div><div class="panel-t">Top 6 de {mes_corto(MESES_SEL[-1])}</div>'
+                    f'<div class="panel-s">Índice 0–100: cumplimiento, margen, descuento y disponibilidad. Barra = cumplimiento con meta {tipo_meta.lower()}. Detalle en «Carrera por el bono».</div><div class="mini-lb">{filas}</div></div>',
+                    unsafe_allow_html=True)
 
-    st.subheader("Cumplimiento de meta por tienda")
-    st.caption("Venta neta física promedio mensual ÷ meta mensual. Usa periodo y ciudad; no aplica los filtros de canal ni categoría.")
-    cu = cumplimiento_tiendas()
-    if cu.empty:
-        vacio()
+    # ── Fila 2: rentabilidad ──
+    a, b, c3 = st.columns(3, gap="small")
+    with a:
+        g = V.groupby("mes").agg(mb=("margen_bruto_cop", "sum"), v=("venta_neta_cop", "sum"))
+        y = (g["mb"] / g["v"] * 100).values
+        fig = go.Figure()
+        fig.add_hrect(y0=OBJ["margen"][0], y1=OBJ["margen"][1], fillcolor=LIMA, opacity=.12, line_width=0,
+                      annotation_text="meta 38,5–39 %", annotation_position="top left", annotation_font=dict(size=10, color=TXT_SUAVE))
+        fig.add_scatter(x=mes_lbls(g.index), y=y, mode="lines+markers", line=dict(color=LIMA, width=3), marker=dict(size=6), hovertemplate="%{x}: %{y:.2f}%<extra></extra>")
+        fig.update_yaxes(range=[min(y.min(), 36) - .5, 39.6], ticksuffix="%")
+        mostrar(estilo(fig, 260, "Margen bruto % por mes"))
+    with b:
+        d = V.groupby("descuento_pct").agg(mb=("margen_bruto_cop", "sum"), v=("venta_neta_cop", "sum"), u=("unidades", "mean")).reset_index()
+        d["m"] = d["mb"] / d["v"] * 100
+        d["t"] = (d["descuento_pct"] * 100).round().astype(int).astype(str) + "%"
+        fig = px.bar(d, x="t", y="m", text=[f"{m:.0f}% · {u:.1f} u" for m, u in zip(d["m"], d["u"])])
+        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False, textfont=dict(size=10))
+        fig.update_yaxes(range=[0, d["m"].max() * 1.25], ticksuffix="%")
+        mostrar(estilo(fig, 260, "Margen % y unidades por línea según descuento"))
+    with c3:
+        g = V.groupby("proveedor").agg(mb=("margen_bruto_cop", "sum"), v=("venta_neta_cop", "sum"))
+        g["m"] = g["mb"] / g["v"] * 100
+        g = g.sort_values("m").reset_index()
+        g["prov"] = g["proveedor"].str.replace("Proveedor ", "Prov. ")
+        fig = fig_barras_h(g, "m", "prov", "Margen % por proveedor", 260, texto=g["m"].map(lambda v: f"{v:.1f}%"), linea=margen_pct, linea_txt="promedio")
+        fig.update_xaxes(range=[30, g["m"].max() + 2.5], ticksuffix="%")
+        mostrar(fig)
+
+    # ── Fila 3: capital y operación ──
+    a, b, c3 = st.columns(3, gap="small")
+    with a:
+        g = I.assign(sede=np.where(I["id_sede"] == "CD01", "CD01 (online)", "Tiendas")).groupby(["mes", "sede"])["valor_inventario_final_cop"].sum().reset_index()
+        g["M"] = g["valor_inventario_final_cop"] / 1e6
+        g["lbl"] = g["mes"].map(mes_corto)
+        fig = px.bar(g, x="lbl", y="M", color="sede", color_discrete_map={"CD01 (online)": NARANJA, "Tiendas": LIMA},
+                     category_orders={"lbl": mes_lbls(MESES_SEL), "sede": ["Tiendas", "CD01 (online)"]})
+        fig.update_traces(marker_line_color=CARD, marker_line_width=1, hovertemplate="%{x} · %{fullData.name}: $%{y:,.0f} M<extra></extra>")
+        mostrar(estilo(fig, 260, "Valor del inventario al cierre (COP M, a costo)"))
+    with b:
+        g = P[P["dias_entrega"].notna()].groupby("mes")["dias_entrega"].mean()
+        fig = go.Figure()
+        for mp in [m for m in MESES_PICO if m in g.index]:
+            fig.add_vrect(x0=mes_corto(mp), x1=mes_corto(mp), line_width=14, line_color="rgba(255,138,61,.15)")
+        fig.add_hline(y=OBJ["entrega_pico"], line_dash="dot", line_color="#fff", opacity=.6, annotation_text="meta pico 3,8",
+                      annotation_font=dict(size=10, color=TXT_SUAVE), annotation_position="top left")
+        fig.add_scatter(x=mes_lbls(g.index), y=g.values, mode="lines+markers", line=dict(color=CELESTE, width=3), marker=dict(size=6),
+                        hovertemplate="%{x}: %{y:.1f} días<extra></extra>")
+        fig.update_yaxes(range=[0, max(g.max() * 1.2, 4.5)] if len(g) else None)
+        mostrar(estilo(fig, 260, "Días de entrega online por mes"))
+    with c3:
+        extra_desc = (V.loc[V["descuento_pct"] > 0.10, "venta_bruta_cop"] * (V.loc[V["descuento_pct"] > 0.10, "descuento_pct"] - 0.10)).sum()
+        caja = 0.15 * inv_ult if not np.isnan(inv_ult) else np.nan
+        inact = V.loc[V["activo"] == False, "venta_neta_cop"].sum() / neta * 100
+        st.markdown('<div class="panel" style="min-height:260px"><div class="panel-t">Resultado esperado del plan</div>'
+                    '<div class="panel-s">Escenarios con volumen constante; validar con finanzas.</div>'
+                    f'<div class="sig"><div class="sig-i">$</div><div><div class="sig-a">Tope de descuento al 10 %</div><div class="sig-d">≈ <b>{millones(extra_desc)}</b> más de margen</div></div></div>'
+                    f'<div class="sig"><div class="sig-i">▤</div><div><div class="sig-a">Inventario −15 %</div><div class="sig-d">≈ <b>{millones(caja)}</b> de caja liberada</div></div></div>'
+                    f'<div class="sig"><div class="sig-i">✕</div><div><div class="sig-a">Catálogo</div><div class="sig-d"><b>{pct(inact)}</b> de la venta es de productos inactivos</div></div></div>'
+                    '</div>', unsafe_allow_html=True)
+
+
+# ───────────────────────────── 2 · Carrera por el bono ─────────────────────────────
+def pagina_bono():
+    st.title("Carrera por el bono")
+    st.markdown('<div class="pregunta">¿Quién va ganando, quién se lleva el bono y <b>cuánto le falta</b> a cada tienda?</div>', unsafe_allow_html=True)
+
+    a, b, c3 = st.columns([1.2, 1.4, 1.2])
+    with a:
+        modo = st.radio("Periodo de la carrera", ["Mes", "Trimestre", "Periodo del filtro"], horizontal=True)
+    if modo == "Mes":
+        opciones = [[m] for m in MESES_SEL]
+        nombres = [mes_corto(m) for m in MESES_SEL]
+    elif modo == "Trimestre":
+        tri = {}
+        for m in MESES_SEL:
+            tri.setdefault(f"T{(int(m[5:7]) - 1) // 3 + 1} {m[:4]}", []).append(m)
+        nombres, opciones = list(tri.keys()), list(tri.values())
     else:
-        if cu["cumplimiento"].max() < 1:
-            st.warning(f"Ninguna tienda alcanza su meta: el mejor cumplimiento es {pct(cu['cumplimiento'].max() * 100, 0)}. "
-                       "Antes de concluir que el desempeño es bajo conviene validar cómo se definió la meta.")
-        c1, c2 = st.columns([2, 3])
-        with c1:
-            fig = px.bar(cu, y="tienda", x=cu["cumplimiento"] * 100, orientation="h", text=(cu["cumplimiento"] * 100).map(lambda v: f"{v:.0f}%"))
-            fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-            fig.add_vline(x=100, line_dash="dash", line_color=GRIS, annotation_text="meta", annotation_position="top")
-            fig.update_xaxes(range=[0, max(115, cu["cumplimiento"].max() * 100 * 1.15)])
-            mostrar(estilo(fig, 400, "Cumplimiento promedio (%)"))
-        with c2:
-            t = fv[fv["mes"].between(m0, m1) & ~fv["es_online"] & fv["id_sede"].isin(cu.index)]
-            hm = t.pivot_table(index="id_sede", columns="mes", values="venta_neta_cop", aggfunc="sum").reindex(cu.index)
-            hm = hm.div(cu["meta_ventas_mensual_cop"], axis=0)
-            hm.index = cu["tienda"]; hm.columns = [mes_corto(m) for m in hm.columns]
-            fig = px.imshow(hm, aspect="auto", text_auto=".0%", color_continuous_scale=ESCALA_CALOR, zmin=0)
-            fig.update_coloraxes(showscale=False)
-            mostrar(estilo(fig, 400, "Cumplimiento por tienda y mes"))
-
-    st.subheader("Categorías y productos")
-    a, b = st.columns(2)
-    with a:
-        g = V.groupby("categoria").agg(venta=("venta_neta_cop", "sum"), margen=("margen_bruto_cop", "sum")).reset_index()
-        g["margen_pct"] = g["margen"] / g["venta"] * 100
-        g = g.sort_values("margen")
-        fig = px.bar(g, y="categoria", x=g["margen"] / 1e6, orientation="h", text=g["margen_pct"].map(lambda v: f"{v:.0f}% margen"))
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 340, "Margen bruto estimado por categoría (COP millones)"))
+        nombres, opciones = [f"{mes_corto(m0)} – {mes_corto(m1)}"], [MESES_SEL]
     with b:
-        g = V.groupby(["nombre_producto", "categoria"], as_index=False)["margen_bruto_cop"].sum().nlargest(10, "margen_bruto_cop").sort_values("margen_bruto_cop")
-        fig = px.bar(g, y="nombre_producto", x=g["margen_bruto_cop"] / 1e6, orientation="h", color="categoria")
-        fig.update_traces(hovertemplate="%{y}<br>$%{x:,.1f} M<extra></extra>")
-        mostrar(estilo(fig, 340, "Top 10 productos por margen bruto (COP millones)"))
+        i_sel = st.selectbox("Cuál", range(len(nombres)), index=len(nombres) - 1, format_func=lambda i: nombres[i])
+    with c3:
+        umbral = st.slider("Umbral del bono (% de cumplimiento)", 80, 110, 100, 1)
+    meses = opciones[i_sel]
+    previo = opciones[i_sel - 1] if i_sel > 0 else None
 
-    st.subheader("Descuentos")
-    d = V.groupby("descuento_pct").agg(lineas=("id_linea_venta", "count"), unidades_prom=("unidades", "mean"),
-                                       margen=("margen_bruto_cop", "sum"), venta=("venta_neta_cop", "sum")).reset_index()
-    d["margen_pct"] = d["margen"] / d["venta"] * 100
-    d["tramo"] = (d["descuento_pct"] * 100).round().astype(int).astype(str) + "%"
-    a, b = st.columns(2)
-    with a:
-        fig = px.bar(d, x="tramo", y="unidades_prom", text=d["unidades_prom"].map(lambda v: n(v, 1)))
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 320, "Unidades promedio por línea según descuento"))
-    with b:
-        fig = px.bar(d, x="tramo", y="margen_pct", text=d["margen_pct"].map(lambda v: f"{v:.0f}%"))
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 320, "Margen bruto % según descuento"))
-
-
-def pagina_omnicanal():
-    st.title("Omnicanalidad")
-    st.caption(descripcion_filtros())
-    if len(canales) < 2:
-        return vacio("Selecciona ambos canales (Tienda física y Online) para comparar y ver cómo se complementan.")
-    if V.empty:
+    with st.expander("Pesos del índice competitivo"):
+        k = st.columns(4)
+        pesos = {"Cumplimiento": k[0].slider("Cumplimiento", 0, 100, 50, 5), "Margen": k[1].slider("Margen %", 0, 100, 25, 5),
+                 "Descuento": k[2].slider("Disciplina en descuento", 0, 100, 15, 5), "Disponibilidad": k[3].slider("Disponibilidad", 0, 100, 10, 5)}
+        st.caption("Cada componente va de 0 a 100 contra las metas del plan: cumplimiento hasta 110 %, margen hasta 39 %, "
+                   "descuento de 5 % (0 pts) a ≤ 1,5 % (100 pts) de la venta bruta, días sin stock ≤ 0,01 por registro.")
+    if sum(pesos.values()) == 0:
+        return vacio("Asigna peso a al menos un componente.")
+    if not TIENDAS_SEL:
         return vacio()
 
-    a, b = st.columns(2)
-    with a:
-        g = V.pivot_table(index="mes", columns="es_online", values="venta_neta_cop", aggfunc="sum").fillna(0)
-        g.columns = ["tienda" if not c else "online" for c in g.columns]
-        g["part"] = g.get("online", 0) / g.sum(axis=1) * 100
-        g["lbl"] = [mes_corto(m) for m in g.index]
-        fig = px.line(g, x="lbl", y="part", markers=True)
-        fig.update_traces(line_color=CELESTE, line_width=3, marker=dict(size=8, line=dict(color=CARD, width=2)), hovertemplate="%{x}: %{y:.1f}%<extra></extra>")
-        fig.update_yaxes(range=[0, max(g["part"].max() * 1.3, 1)], ticksuffix="%")
-        mostrar(estilo(fig, 340, "Participación online en las ventas netas (%)"))
-    with b:
-        g = V.groupby(["categoria", "es_online"])["venta_neta_cop"].sum().unstack(fill_value=0)
-        g["part"] = g.get(True, 0) / g.sum(axis=1) * 100
-        g = g.sort_values("part").reset_index()
-        fig = px.bar(g, y="categoria", x="part", orientation="h", text=g["part"].map(lambda v: f"{v:.1f}%"))
-        fig.update_traces(marker_color=CELESTE, textposition="outside", cliponaxis=False)
-        fig.update_xaxes(ticksuffix="%", range=[0, g["part"].max() * 1.25])
-        mostrar(estilo(fig, 340, "Participación online por categoría (%)"))
+    d = metricas_tienda(meses)
+    d["indice"], comp = puntaje(d, pesos)
+    d["meta_bono"] = d["meta"] * umbral / 100
+    d["falta"] = (d["meta_bono"] - d["venta"]).clip(lower=0)
+    d["gana"] = d["cumpl"] >= umbral
+    d = d.sort_values("indice", ascending=False)
+    d["pos"] = range(1, len(d) + 1)
+    if previo:
+        dp = metricas_tienda(previo)
+        dp["indice"], _ = puntaje(dp, pesos)
+        d["mov"] = dp["indice"].rank(ascending=False, method="first").reindex(d.index) - d["pos"]
+    else:
+        d["mov"] = np.nan
+    lider = d.iloc[0]
+    st.caption(f"{nombres[i_sel]} · meta {tipo_meta.lower()} · umbral del bono {umbral} % · "
+               f"{int(d['gana'].sum())} de {len(d)} tiendas lo alcanzan")
 
-    st.subheader("Cómo compran los clientes entre canales")
-    tx = V.drop_duplicates("id_transaccion")
-    por_cli = pd.DataFrame({
-        "tx_tienda": tx[~tx["es_online"]].groupby("id_cliente").size(),
-        "tx_online": tx[tx["es_online"]].groupby("id_cliente").size(),
-        "venta": V.groupby("id_cliente")["venta_neta_cop"].sum(),
-    }).fillna(0)
-    por_cli["tipo"] = np.select([(por_cli.tx_tienda > 0) & (por_cli.tx_online > 0), por_cli.tx_online > 0], ["Omnicanal", "Solo online"], "Solo tienda")
-    tp = por_cli.groupby("tipo").agg(clientes=("venta", "size"), venta_total=("venta", "sum"), venta_por_cliente=("venta", "mean"),
-                                    transacciones=("tx_tienda", "sum"), tx_online=("tx_online", "sum"))
-    tp["transacciones"] = tp["transacciones"] + tp["tx_online"]
-    tp["tx_por_cliente"] = tp["transacciones"] / tp["clientes"]
-    tp = tp.reindex([t for t in ["Solo tienda", "Solo online", "Omnicanal"] if t in tp.index])
-    a, b, c = st.columns(3)
-    for col, campo, ttl, fmt in [(a, "clientes", "Clientes", lambda v: n(v)), (b, "venta_por_cliente", "Venta neta por cliente (COP M)", lambda v: n(v / 1e6, 1)),
-                                 (c, "tx_por_cliente", "Transacciones por cliente", lambda v: n(v, 1))]:
-        with col:
-            fig = px.bar(tp.reset_index(), x="tipo", y=campo, text=tp[campo].map(fmt).values)
-            fig.update_traces(marker_color=[{"Solo tienda": LIMA, "Solo online": CELESTE, "Omnicanal": VIOLETA}[t] for t in tp.index], textposition="outside", cliponaxis=False)
-            fig.update_yaxes(range=[0, tp[campo].max() * 1.18])
-            mostrar(estilo(fig, 300, ttl))
+    # ── podio ──
+    pods = ""
+    for i, r in enumerate(d.head(3).itertuples(), 1):
+        estado = "🏆 Gana el bono" if r.gana else f"Le faltan {millones(r.falta)} para el bono"
+        pods += (f'<div class="pod p{i}"><div class="pod-n">#{i} en el índice</div><div class="pod-t">{html.escape(r.tienda)}</div>'
+                 f'<div class="pod-v">{r.indice:.0f}<span style="font-size:1rem;color:#c9d6bf"> pts</span></div>'
+                 f'<div class="pod-d">Cumplimiento {pct(r.cumpl)} · {estado}</div></div>')
+    st.markdown(f'<div class="podio">{pods}</div>', unsafe_allow_html=True)
 
-    st.subheader("Canal preferido declarado vs. canal real")
-    t = V.assign(online=V["venta_neta_cop"].where(V["es_online"], 0)).groupby("canal_preferido")[["online", "venta_neta_cop"]].sum()
-    g = t["online"] / t["venta_neta_cop"] * 100
-    g = g.rename("share").reset_index().sort_values("share")
-    fig = px.bar(g, y="canal_preferido", x="share", orientation="h", text=g["share"].map(lambda v: f"{v:.1f}%"))
-    fig.update_traces(marker_color=CELESTE, textposition="outside", cliponaxis=False)
-    fig.update_xaxes(range=[0, max(g["share"].max() * 1.3, 1)], ticksuffix="%")
-    mostrar(estilo(fig, 260, "% de las ventas netas que se hace online, según la preferencia declarada del cliente"))
-
-    a, b = st.columns(2)
-    for col, canal in ((a, "Tienda física"), (b, "Online")):
-        d = V[V["canal_venta"] == canal]
-        with col:
-            st.markdown(
-                f'<div class="panel"><div class="panel-t">{canal}</div><div class="panel-s">Resumen del canal con los filtros actuales</div>'
-                f'<div class="sig"><div><div class="sig-a">Ticket promedio</div><div class="sig-d"><b>${n(d["venta_neta_cop"].sum() / d["id_transaccion"].nunique())}</b></div></div></div>'
-                f'<div class="sig"><div><div class="sig-a">Margen bruto</div><div class="sig-d"><b>{pct(d["margen_bruto_cop"].sum() / d["venta_neta_cop"].sum() * 100)}</b></div></div></div>'
-                f'<div class="sig"><div><div class="sig-a">Descuento promedio</div><div class="sig-d"><b>{pct(d["descuento_pct"].mean() * 100)}</b></div></div></div></div>',
+    # ── tabla de posiciones ──
+    filas = ('<div class="lb-row head"><span>#</span><span>Tienda</span><span>Avance hacia el bono</span><span>Cumpl.</span>'
+             '<span>Falta (COP)</span><span>Margen</span><span>Desc.</span><span>Índice</span></div>')
+    for r in d.itertuples():
+        ancho = min(r.cumpl, 115) / 115 * 100
+        marca = umbral / 115 * 100
+        clase = "" if r.cumpl >= umbral * 0.95 else "lejos"
+        if pd.isna(r.mov) or r.mov == 0:
+            mv = '<span class="mv-eq">＝</span>'
+        elif r.mov > 0:
+            mv = f'<span class="mv-up">▲{int(r.mov)}</span>'
+        else:
+            mv = f'<span class="mv-dn">▼{int(-r.mov)}</span>'
+        rk = f"r{r.pos}" if r.pos <= 3 else ""
+        falta = '<span class="badge si">BONO</span>' if r.gana else millones(r.falta, 1)
+        filas += (f'<div class="lb-row"><span class="lb-rank {rk}">{r.pos}</span><span>{html.escape(r.tienda)} {mv}</span>'
+                  f'<span class="bar"><i class="{clase}" style="width:{ancho:.0f}%"></i><u style="left:{marca:.0f}%"></u></span>'
+                  f'<span><b>{pct(r.cumpl)}</b></span><span>{falta}</span><span>{pct(r.margen)}</span><span>{pct(r.descuento, 2)}</span>'
+                  f'<span><b style="color:#c5f542">{r.indice:.0f}</b></span></div>')
+    st.markdown(f'<div class="panel"><div class="panel-t">Tabla de posiciones</div>'
+                f'<div class="panel-s">Ordenada por índice. La línea blanca marca el umbral del bono; ▲▼ = puestos ganados o perdidos vs. el periodo anterior.</div>{filas}</div>',
                 unsafe_allow_html=True)
 
-
-def pagina_inventarios():
-    st.title("Inventarios y disponibilidad")
-    st.caption(descripcion_filtros() + " · CD01 (centro de distribución) se incluye cuando el canal Online está seleccionado.")
-    if I.empty:
-        return vacio()
-
-    ultimo = I["mes"].max()
-    snap = I[I["mes"] == ultimo]
-    c = st.columns(4)
-    kpi(c[0], "Días sin stock (suma)", n(I["dias_sin_stock_estimados"].sum()), "Suma de días sin disponibilidad estimados en todos los registros producto-sede-mes.", icono="▤")
-    kpi(c[1], "Registros con quiebre", pct(I["hubo_quiebre"].mean() * 100, 2), "% de registros producto-sede-mes con al menos un día sin stock.", icono="!")
-    kpi(c[2], f"Valor inventario ({mes_corto(ultimo)})", millones(snap["valor_inventario_final_cop"].sum()), "Unidades finales × costo unitario al cierre del último mes del periodo.", icono="$")
-    kpi(c[3], "Cobertura mediana (meses)", n(I["cobertura_meses"].median(), 1), "Unidades finales ÷ unidades vendidas del mes (mediana).", icono="◷")
-
-    a, b = st.columns(2)
+    a, b = st.columns(2, gap="small")
     with a:
-        g = I.groupby("id_sede", as_index=False)["dias_sin_stock_estimados"].sum().sort_values("dias_sin_stock_estimados")
-        fig = px.bar(g, y="id_sede", x="dias_sin_stock_estimados", orientation="h", text="dias_sin_stock_estimados")
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 380, "Días sin stock por sede"))
+        g = d.sort_values("falta")
+        g = g[~g["gana"]]
+        if g.empty:
+            st.success("Todas las tiendas alcanzan el umbral del bono en este periodo.")
+        else:
+            fig = fig_barras_h(g.sort_values("falta", ascending=False), g.sort_values("falta", ascending=False)["falta"] / 1e6, "tienda",
+                               "Cuánto le falta a cada tienda para el bono (COP M)", 330, color=NARANJA,
+                               texto=(g.sort_values("falta", ascending=False)["falta"] / 1e6).map(lambda v: n(v, 1)))
+            mostrar(fig)
     with b:
-        g = I.groupby("mes", as_index=False)["dias_sin_stock_estimados"].sum()
-        g["lbl"] = g["mes"].map(mes_corto)
-        fig = px.bar(g, x="lbl", y="dias_sin_stock_estimados", category_orders={"lbl": [mes_corto(m) for m in MESES_SEL]})
-        fig.update_traces(marker_color=NARANJA)
-        mostrar(estilo(fig, 380, "Días sin stock por mes"))
+        cm = comp.loc[d.index].copy()
+        cm.index = d["tienda"]
+        fig = px.imshow(cm.iloc[::-1], aspect="auto", text_auto=".0f", color_continuous_scale=ESCALA_CALOR, zmin=0, zmax=100)
+        fig.update_coloraxes(showscale=False)
+        fig.update_xaxes(side="top")
+        mostrar(estilo(fig, 330, "Puntos por componente (0–100)"))
 
-    st.subheader("Disponibilidad y ventas")
-    prod_q = I.groupby(["id_producto", "nombre_producto", "categoria", "rotacion_esperada"], as_index=False).agg(
-        dias_sin_stock=("dias_sin_stock_estimados", "sum"), unidades_vendidas=("unidades_vendidas_mes", "sum"))
-    a, b = st.columns([3, 2])
-    with a:
-        fig = px.scatter(prod_q, x="dias_sin_stock", y="unidades_vendidas", color="rotacion_esperada", hover_name="nombre_producto",
-                         color_discrete_map=COLOR_ROT, category_orders={"rotacion_esperada": ["Alta", "Media", "Baja"]})
-        fig.update_traces(marker=dict(size=9, line=dict(color=CARD, width=1.2)))
-        fig.update_xaxes(title="Días sin stock en el periodo"); fig.update_yaxes(title="Unidades vendidas")
-        mostrar(estilo(fig, 400, "Un punto por producto: días sin stock vs. unidades vendidas", leyenda_abajo=True))
-    with b:
-        r = I.groupby("rotacion_esperada").agg(reg=("hubo_quiebre", "size"), q=("hubo_quiebre", "sum"), dias=("dias_sin_stock_estimados", "sum")).reindex(["Alta", "Media", "Baja"]).dropna()
-        r["pct"] = r["q"] / r["reg"] * 100
-        fig = px.bar(r.reset_index(), x="rotacion_esperada", y="pct", color="rotacion_esperada", color_discrete_map=COLOR_ROT, text=r["pct"].map(lambda v: f"{v:.2f}%").values)
-        fig.update_traces(textposition="outside", cliponaxis=False)
-        fig.update_layout(showlegend=False)
-        fig.update_yaxes(range=[0, max(r["pct"].max() * 1.3, 0.1)], ticksuffix="%")
-        mostrar(estilo(fig, 400, "Registros con quiebre según rotación esperada"))
-        if len(prod_q) > 2 and prod_q["dias_sin_stock"].std() > 0:
-            st.caption(f"Correlación días sin stock ↔ unidades vendidas (por producto): {n(prod_q['dias_sin_stock'].corr(prod_q['unidades_vendidas']), 2)}")
-
-    st.subheader("Señales de baja rotación o exceso de inventario")
-    st.caption("Cobertura = stock promedio mensual ÷ unidades vendidas por mes. Una cobertura alta indica más meses de venta inmovilizados en inventario.")
-    mp = I.groupby(["mes", "id_producto", "nombre_producto", "categoria", "rotacion_esperada", "costo_unitario_cop"], as_index=False).agg(
-        stock=("unidades_finales", "sum"), vend=("unidades_vendidas_mes", "sum"))
-    pr = mp.groupby(["id_producto", "nombre_producto", "categoria", "rotacion_esperada", "costo_unitario_cop"], as_index=False).agg(
-        stock_prom=("stock", "mean"), vend_mes=("vend", "mean"))
-    pr = pr[pr["vend_mes"] > 0].copy()
-    pr["cobertura_meses"] = pr["stock_prom"] / pr["vend_mes"]
-    pr["valor_stock_prom_cop"] = pr["stock_prom"] * pr["costo_unitario_cop"]
-    top = pr.nlargest(15, "cobertura_meses").sort_values("cobertura_meses")
-    a, b = st.columns(2)
-    with a:
-        fig = px.bar(top, y="nombre_producto", x="cobertura_meses", orientation="h", color="rotacion_esperada",
-                     color_discrete_map=COLOR_ROT)
-        fig.update_traces(hovertemplate="%{y}<br>%{x:.1f} meses<extra></extra>")
-        mostrar(estilo(fig, 460, "15 productos con mayor cobertura (meses)"))
-    with b:
-        t = top.sort_values("cobertura_meses", ascending=False)[["nombre_producto", "rotacion_esperada", "cobertura_meses", "stock_prom", "valor_stock_prom_cop"]].copy()
-        t["valor_stock_prom_cop"] = t["valor_stock_prom_cop"] / 1e6
-        t = t.rename(columns={"nombre_producto": "Producto", "rotacion_esperada": "Rotación", "cobertura_meses": "Cobertura (meses)",
-                              "stock_prom": "Stock prom. (und)", "valor_stock_prom_cop": "Valor stock (COP M)"})
-        tabla(t.round(1), height=460)
+    hm = (VTM.loc[TIENDAS_SEL, MESES_SEL] / MTM.loc[TIENDAS_SEL, MESES_SEL] * 100)
+    hm = hm.loc[d.index]
+    hm.index = d["tienda"]
+    hm.columns = mes_lbls(MESES_SEL)
+    fig = px.imshow(hm, aspect="auto", text_auto=".0f", color_continuous_scale=ESCALA_CALOR, zmin=min(60, hm.min().min()), zmax=max(105, hm.max().max()))
+    fig.update_coloraxes(showscale=False)
+    mostrar(estilo(fig, 360, f"Cumplimiento mensual de cada tienda (%) · meta {tipo_meta.lower()}"))
+    if tipo_meta == "Recalibrada" and modo == "Periodo del filtro" and len(MESES_SEL) == len(MESES_ALL):
+        st.info("Con la meta recalibrada sobre la misma venta de 2025, en el año completo todas las tiendas quedan iguales "
+                f"({pct(100 / factor_meta)}). La carrera se diferencia por mes o trimestre; en 2026 se mediría contra venta nueva.")
 
 
-def pagina_clientes():
-    st.title("Clientes")
+# ───────────────────────────── 3 · Rentabilidad ─────────────────────────────
+def pagina_rentabilidad():
+    st.title("Rentabilidad y descuentos")
+    st.markdown('<div class="pregunta">¿Dónde se pierde margen? Descuentos que <b>no suben las unidades</b>, proveedores más caros y productos inactivos.</div>',
+                unsafe_allow_html=True)
     st.caption(descripcion_filtros())
     if V.empty:
         return vacio()
+    neta, mb = V["venta_neta_cop"].sum(), V["margen_bruto_cop"].sum()
+    desc_pct = V["valor_descuento_cop"].sum() / V["venta_bruta_cop"].sum() * 100
 
-    cli = V.groupby("id_cliente").agg(venta=("venta_neta_cop", "sum"), tx=("id_transaccion", "nunique"),
-                                      segmento=("segmento_cliente", "first"), edad=("rango_edad", "first"), ciudad=("ciudad_residencia", "first"))
-    omni = V.drop_duplicates("id_transaccion").groupby("id_cliente")["es_online"].agg(["min", "max"])
-    pct_omni = ((omni["min"] == False) & (omni["max"] == True)).mean() * 100          # compran en ambos canales
-    c = st.columns(4)
-    kpi(c[0], "Clientes con compras", n(len(cli)), icono="●")
-    kpi(c[1], "Venta neta por cliente", millones(cli["venta"].mean(), 1), icono="$")
-    kpi(c[2], "Transacciones por cliente", n(cli["tx"].mean(), 1), icono="⇄")
-    kpi(c[3], "Clientes omnicanal", pct(pct_omni, 0), "Compraron en tienda física y online dentro de los filtros.", icono="◎")
+    tope = st.slider("Simular tope de descuento", 0, 20, 10, 5, format="%d %%",
+                     help="Las líneas con descuento mayor se recalculan al tope, con las mismas unidades (escenario del plan).") / 100
+    exc = V[V["descuento_pct"] > tope]
+    extra = (exc["venta_bruta_cop"] * (exc["descuento_pct"] - tope)).sum()
+    c = st.columns(5, gap="small")
+    kpi_meta(c[0], "Margen bruto", pct(mb / neta * 100), "38,5 %–39 %", mb / neta * 100 >= 38.5, icono="%")
+    kpi_meta(c[1], "Descuento / venta bruta", pct(desc_pct, 2), "≤ 1,5 %", desc_pct <= 1.5, icono="↓")
+    kpi(c[2], "Margen recuperable con el tope", millones(extra), "Escenario con volumen constante.", icono="$")
+    kpi(c[3], "Margen % con el tope", pct((mb + extra) / (neta + extra) * 100), icono="◎")
+    kpi(c[4], "Venta de productos inactivos", pct(V.loc[V["activo"] == False, "venta_neta_cop"].sum() / neta * 100), icono="✕")
 
-    SEG = ["Premium", "Frecuente", "Ocasional"]
-    seg = cli.groupby("segmento").agg(clientes=("venta", "size"), venta=("venta", "sum"), vpc=("venta", "mean"), tx=("tx", "mean")).reindex(SEG).dropna()
-    a, b, c3 = st.columns(3)
+    a, b, c3 = st.columns(3, gap="small")
     with a:
-        fig = px.bar(seg.reset_index(), x="segmento", y="clientes", text="clientes")
+        d = V.groupby("descuento_pct").agg(mb=("margen_bruto_cop", "sum"), v=("venta_neta_cop", "sum"), u=("unidades", "mean"), l=("id_linea_venta", "count")).reset_index()
+        d["m"] = d["mb"] / d["v"] * 100
+        d["t"] = (d["descuento_pct"] * 100).round().astype(int).astype(str) + "%"
+        fig = px.bar(d, x="t", y="m", text=d["m"].map(lambda v: f"{v:.0f}%"))
         fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 320, "Clientes por segmento"))
+        fig.update_yaxes(range=[0, d["m"].max() * 1.25], ticksuffix="%")
+        mostrar(estilo(fig, 280, "Margen % según descuento"))
     with b:
-        fig = px.bar(seg.reset_index(), x="segmento", y=seg["venta"] / 1e6, text=(seg["venta"] / 1e6).map(lambda v: n(v)).values)
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 320, "Ventas netas por segmento (COP M)"))
+        fig = px.bar(d, x="t", y="u", text=d["u"].map(lambda v: n(v, 2)))
+        fig.update_traces(marker_color=CELESTE, textposition="outside", cliponaxis=False)
+        fig.update_yaxes(range=[0, d["u"].max() * 1.25])
+        mostrar(estilo(fig, 280, "Unidades por línea según descuento (no suben)"))
     with c3:
-        fig = px.bar(seg.reset_index(), x="segmento", y=seg["vpc"] / 1e6, text=(seg["vpc"] / 1e6).map(lambda v: n(v, 1)).values)
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 320, "Venta neta por cliente (COP M)"))
+        t = V[~V["es_online"]].groupby("id_sede").agg(d_=("valor_descuento_cop", "sum"), b_=("venta_bruta_cop", "sum"))
+        t["p"] = t["d_"] / t["b_"] * 100
+        t = t.sort_values("p").reset_index()
+        t["tienda"] = t["id_sede"].map(NOMBRE_TIENDA)
+        fig = fig_barras_h(t, "p", "tienda", "Descuento / venta bruta por tienda (%)", 280, color=NARANJA, texto=t["p"].map(lambda v: f"{v:.2f}%"),
+                           linea=OBJ["descuento"], linea_txt="meta ≤1,5")
+        mostrar(fig)
 
-    a, b = st.columns(2)
+    a, b, c3 = st.columns(3, gap="small")
     with a:
-        g = V.groupby(["rango_edad", "canal_venta"])["venta_neta_cop"].sum().reset_index()
-        g["share"] = g["venta_neta_cop"] / g.groupby("rango_edad")["venta_neta_cop"].transform("sum") * 100
-        fig = px.bar(g, x="rango_edad", y="share", color="canal_venta", color_discrete_map=COLOR_CANAL, category_orders={"rango_edad": sorted(g["rango_edad"].unique())})
-        fig.update_traces(marker_line_color=CARD, marker_line_width=1.5, hovertemplate="%{x}: %{y:.1f}%<extra></extra>")
-        fig.update_yaxes(ticksuffix="%")
-        mostrar(estilo(fig, 340, "Mezcla de canal por rango de edad (% de ventas netas)"))
+        g = V.groupby("proveedor").agg(mb=("margen_bruto_cop", "sum"), v=("venta_neta_cop", "sum"))
+        g["m"] = g["mb"] / g["v"] * 100
+        g = g.sort_values("m").reset_index()
+        fig = fig_barras_h(g, "m", "proveedor", "Margen % por proveedor", 290, texto=g["m"].map(lambda v: f"{v:.1f}%"), linea=mb / neta * 100, linea_txt="promedio")
+        fig.update_xaxes(range=[30, g["m"].max() + 2.5], ticksuffix="%")
+        mostrar(fig)
     with b:
-        g = cli.groupby("ciudad").agg(clientes=("venta", "size"), vpc=("venta", "mean")).sort_values("clientes").reset_index()
-        fig = px.bar(g, y="ciudad", x="clientes", orientation="h", text="clientes")
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False)
-        mostrar(estilo(fig, 340, "Clientes con compras por ciudad de residencia"))
+        g = V.groupby("categoria").agg(mb=("margen_bruto_cop", "sum"), v=("venta_neta_cop", "sum"))
+        g["m"] = g["mb"] / g["v"] * 100
+        g = g.sort_values("mb").reset_index()
+        fig = fig_barras_h(g, g["mb"] / 1e6, "categoria", "Margen bruto por categoría (COP M)", 290,
+                           texto=[f"{n(x / 1e6)} · {m:.1f}%" for x, m in zip(g["mb"], g["m"])])
+        mostrar(fig)
+    with c3:
+        g = V.groupby("mes").agg(d_=("valor_descuento_cop", "sum"), b_=("venta_bruta_cop", "sum"), mb=("margen_bruto_cop", "sum"), v=("venta_neta_cop", "sum"))
+        fig = go.Figure()
+        fig.add_bar(x=mes_lbls(g.index), y=g["d_"] / g["b_"] * 100, name="Descuento %", marker_color=NARANJA)
+        fig.add_hline(y=OBJ["descuento"], line_dash="dot", line_color="#fff", opacity=.6, annotation_text="meta ≤1,5 %", annotation_font=dict(size=10, color=TXT_SUAVE))
+        fig.update_yaxes(ticksuffix="%")
+        mostrar(estilo(fig, 290, "Descuento / venta bruta por mes"))
 
-    f = cli["tx"].clip(upper=15).value_counts().sort_index().reset_index()
-    f.columns = ["tx", "clientes"]
-    f["lbl"] = f["tx"].astype(int).astype(str).where(f["tx"] < 15, "15+")
-    fig = px.bar(f, x="lbl", y="clientes", category_orders={"lbl": f["lbl"].tolist()})
-    fig.update_traces(marker_color=LIMA)
-    mostrar(estilo(fig, 300, "Distribución de clientes según número de transacciones en el periodo"))
+    st.subheader("Productos inactivos que se siguen vendiendo")
+    g = V[V["activo"] == False].groupby(["nombre_producto", "categoria", "proveedor"]).agg(
+        venta=("venta_neta_cop", "sum"), margen=("margen_bruto_cop", "sum"), unidades=("unidades", "sum")).reset_index().sort_values("venta", ascending=False)
+    g["margen %"] = g["margen"] / g["venta"] * 100
+    g["venta"] = g["venta"] / 1e6
+    g["margen"] = g["margen"] / 1e6
+    tabla(g.rename(columns={"nombre_producto": "Producto", "categoria": "Categoría", "proveedor": "Proveedor", "venta": "Venta (COP M)",
+                            "margen": "Margen (COP M)", "unidades": "Unidades"}).round(1))
 
 
-def pagina_experiencia():
-    st.title("Experiencia online")
-    st.caption(descripcion_filtros() + " · usa periodo, ciudad y categoría.")
+# ───────────────────────────── 4 · Inventario y capital ─────────────────────────────
+def pagina_inventario():
+    st.title("Inventario y capital")
+    st.markdown('<div class="pregunta">El inventario casi se duplicó en el año y <b>la mayor parte está en CD01</b>. ¿Cuánto capital se puede liberar sin perder venta?</div>',
+                unsafe_allow_html=True)
+    st.caption(descripcion_filtros() + " · CD01 se incluye cuando el canal Online está seleccionado.")
+    if I.empty:
+        return vacio()
+    ult, pri = I["mes"].max(), I["mes"].min()
+    inv_u = I.loc[I["mes"] == ult, "valor_inventario_final_cop"].sum()
+    inv_p = I.loc[I["mes"] == pri, "valor_inventario_final_cop"].sum()
+    cd = I.loc[(I["mes"] == ult) & (I["id_sede"] == "CD01"), "valor_inventario_final_cop"].sum()
+    venta_anual = V["venta_neta_cop"].sum() / len(MESES_SEL) * 12
+    red = st.slider("Simular reducción del inventario", 0, 40, 15, 5, format="%d %%")
+    c = st.columns(5, gap="small")
+    kpi(c[0], f"Inventario a costo ({mes_corto(ult)})", millones(inv_u), icono="▤")
+    kpi(c[1], f"Variación vs. {mes_corto(pri)}", pct((inv_u / inv_p - 1) * 100 if inv_p else np.nan, 0), icono="↗")
+    kpi_meta(c[2], "Inventario / venta anual", pct(inv_u / venta_anual * 100, 0), "≤ 50 %", inv_u / venta_anual * 100 <= 50, icono="%")
+    kpi(c[3], "Participación de CD01", pct(cd / inv_u * 100 if inv_u else np.nan, 0), icono="⌂")
+    kpi(c[4], f"Caja liberada con −{red} %", millones(inv_u * red / 100), icono="$")
+
+    a, b, c3 = st.columns(3, gap="small")
+    with a:
+        g = I.assign(sede=np.where(I["id_sede"] == "CD01", "CD01 (online)", "Tiendas")).groupby(["mes", "sede"])["valor_inventario_final_cop"].sum().reset_index()
+        g["M"] = g["valor_inventario_final_cop"] / 1e6
+        g["lbl"] = g["mes"].map(mes_corto)
+        fig = px.bar(g, x="lbl", y="M", color="sede", color_discrete_map={"CD01 (online)": NARANJA, "Tiendas": LIMA},
+                     category_orders={"lbl": mes_lbls(MESES_SEL), "sede": ["Tiendas", "CD01 (online)"]})
+        fig.update_traces(marker_line_color=CARD, marker_line_width=1)
+        mostrar(estilo(fig, 290, "Valor del inventario al cierre (COP M)"))
+    with b:
+        mp = I.groupby(["id_sede", "mes"]).agg(s=("unidades_finales", "sum"), v=("unidades_vendidas_mes", "sum")).reset_index()
+        cob = mp.groupby("id_sede").agg(s=("s", "mean"), v=("v", "mean"))
+        cob["cob"] = cob["s"] / cob["v"]
+        tiendas_cob = cob.drop("CD01", errors="ignore").sort_values("cob").reset_index()
+        tiendas_cob["tienda"] = tiendas_cob["id_sede"].map(NOMBRE_TIENDA)
+        fig = fig_barras_h(tiendas_cob, "cob", "tienda", "Cobertura por tienda (meses)", 290, texto=tiendas_cob["cob"].map(lambda v: n(v, 1)))
+        fig.add_vrect(x0=1.5, x1=4, fillcolor=LIMA, opacity=.08, line_width=0, annotation_text="rango sano 1,5–4", annotation_position="top left",
+                      annotation_font=dict(size=10, color=TXT_SUAVE))
+        mostrar(fig)
+        if "CD01" in cob.index:
+            st.caption(f"CD01: **{n(cob.loc['CD01', 'cob'], 0)} meses** de cobertura (stock promedio ÷ unidades despachadas por mes).")
+    with c3:
+        g = I.groupby("mes")["dias_sin_stock_estimados"].sum()
+        fig = px.bar(x=mes_lbls(g.index), y=g.values)
+        fig.update_traces(marker_color=NARANJA)
+        mostrar(estilo(fig, 290, "Días sin stock por mes (se concentran en el pico)"))
+
+    st.subheader("Productos con exceso de cobertura")
+    umbral = st.slider("Cobertura mínima para listar (meses)", 2, 12, 6)
+    mp = I.groupby(["id_sede", "id_producto", "nombre_producto", "categoria", "proveedor", "costo_unitario_cop"]).agg(
+        stock=("unidades_finales", "mean"), vend=("unidades_vendidas_mes", "mean")).reset_index()
+    mp = mp[mp["vend"] > 0]
+    mp["cob"] = mp["stock"] / mp["vend"]
+    mp["valor"] = mp["stock"] * mp["costo_unitario_cop"] / 1e6
+    ex = mp[mp["cob"] >= umbral].sort_values("valor", ascending=False)
+    st.caption(f"{len(ex)} combinaciones sede-producto con ≥ {umbral} meses de cobertura, que inmovilizan {millones(ex['valor'].sum() * 1e6)} en promedio.")
+    tabla(ex[["id_sede", "nombre_producto", "categoria", "proveedor", "stock", "vend", "cob", "valor"]].rename(columns={
+        "id_sede": "Sede", "nombre_producto": "Producto", "categoria": "Categoría", "proveedor": "Proveedor", "stock": "Stock prom.",
+        "vend": "Ventas/mes", "cob": "Cobertura (meses)", "valor": "Valor (COP M)"}).round(1).head(200), height=360)
+
+
+# ───────────────────────────── 5 · Online en el pico ─────────────────────────────
+def pagina_online():
+    st.title("Online en el pico")
+    st.markdown('<div class="pregunta">La entrega se alarga justo en <b>noviembre y diciembre</b>, cuando más se vende. ¿Dónde reforzar la logística?</div>',
+                unsafe_allow_html=True)
+    st.caption(descripcion_filtros())
     if "Online" not in canales:
-        return vacio("Selecciona el canal Online para ver entregas, cancelaciones y devoluciones.")
+        return vacio("Selecciona el canal Online.")
     if P.empty:
         return vacio()
+    pico, resto = P[P["mes"].isin(MESES_PICO)], P[~P["mes"].isin(MESES_PICO)]
+    cd = (P["estado_pedido"] != "Entregado").mean() * 100
+    part = V.loc[V["es_online"], "venta_neta_cop"].sum() / V["venta_neta_cop"].sum() * 100 if len(V) else np.nan
+    c = st.columns(5, gap="small")
+    kpi_meta(c[0], "Entrega en el pico", f"{n(pico['dias_entrega'].mean(), 1)} días", "≤ 3,8 días", pico["dias_entrega"].mean() <= 3.8, icono="➜")
+    kpi(c[1], "Entrega resto del año", f"{n(resto['dias_entrega'].mean(), 1)} días", icono="◷")
+    kpi_meta(c[2], "Cancelación + devolución", pct(cd), "3,5 %", cd <= 3.5, icono="↺")
+    kpi(c[3], "Participación online", pct(part), icono="◎")
+    kpi(c[4], "Pedidos", n(len(P)), icono="▣")
 
-    tot = len(P)
-    est = P["estado_pedido"].value_counts()
-    ent_ok = P[P["dias_entrega"].notna()]
-    c = st.columns(5)
-    kpi(c[0], "Pedidos", n(tot), icono="▣")
-    kpi(c[1], "Cancelados", pct(est.get("Cancelado", 0) / tot * 100), icono="✕")
-    kpi(c[2], "Devueltos", pct(est.get("Devuelto", 0) / tot * 100), "% sobre el total de pedidos.", icono="↺")
-    kpi(c[3], "Días de entrega", n(ent_ok["dias_entrega"].mean(), 1) if len(ent_ok) else "—", icono="➜")
-    kpi(c[4], "Entregas > 5 días", pct((ent_ok["dias_entrega"] > 5).mean() * 100) if len(ent_ok) else "—", "Umbral de 5 días solo como referencia de lectura.", icono="⏱")
-
-    a, b = st.columns(2)
+    a, b, c3 = st.columns(3, gap="small")
     with a:
-        g = ent_ok.groupby("ciudad_entrega").agg(dias=("dias_entrega", "mean"), pedidos=("id_pedido", "count")).sort_values("dias").reset_index()
-        fig = px.bar(g, y="ciudad_entrega", x="dias", orientation="h", text=g["dias"].map(lambda v: n(v, 1)))
-        fig.update_traces(marker_color=LIMA, textposition="outside", cliponaxis=False,
-                          hovertemplate="%{y}: %{x:.2f} días<extra></extra>")
-        mostrar(estilo(fig, 340, "Días promedio de entrega por ciudad"))
+        g = P[P["dias_entrega"].notna()].groupby("mes")["dias_entrega"].mean()
+        fig = go.Figure(go.Scatter(x=mes_lbls(g.index), y=g.values, mode="lines+markers", line=dict(color=CELESTE, width=3)))
+        fig.add_hline(y=3.8, line_dash="dot", line_color="#fff", opacity=.6, annotation_text="meta pico", annotation_font=dict(size=10, color=TXT_SUAVE))
+        fig.update_yaxes(range=[0, max(g.max() * 1.2, 4.5)])
+        mostrar(estilo(fig, 280, "Días de entrega por mes"))
     with b:
-        h = ent_ok["dias_entrega"].astype(int).value_counts().sort_index().reset_index()
-        h.columns = ["dias", "pedidos"]
-        fig = px.bar(h, x="dias", y="pedidos")
-        fig.update_traces(marker_color=LIMA)
-        fig.update_xaxes(dtick=1)
-        mostrar(estilo(fig, 340, "Distribución de días de entrega (nº de pedidos)"))
+        e = pd.DataFrame({"Pico (nov–dic)": pico.groupby("ciudad_entrega")["dias_entrega"].mean(),
+                          "Resto del año": resto.groupby("ciudad_entrega")["dias_entrega"].mean()}).sort_values("Pico (nov–dic)")
+        fig = go.Figure()
+        fig.add_bar(y=e.index, x=e["Resto del año"], orientation="h", name="Resto del año", marker_color="#3a4148")
+        fig.add_bar(y=e.index, x=e["Pico (nov–dic)"], orientation="h", name="Pico (nov–dic)", marker_color=NARANJA,
+                    text=e["Pico (nov–dic)"].map(lambda v: n(v, 1)), textposition="outside", cliponaxis=False)
+        fig.update_layout(barmode="group")
+        mostrar(estilo(fig, 280, "Días de entrega por ciudad: pico vs. resto"))
+    with c3:
+        g = P.groupby(["mes", "estado_pedido"]).size().unstack(fill_value=0)
+        tasa = (g.drop(columns="Entregado", errors="ignore").sum(axis=1) / g.sum(axis=1) * 100)
+        fig = px.bar(x=mes_lbls(tasa.index), y=tasa.values, text=[f"{v:.1f}%" for v in tasa.values])
+        fig.update_traces(marker_color=NARANJA, textposition="outside", cliponaxis=False, textfont=dict(size=10))
+        fig.add_hline(y=3.5, line_dash="dot", line_color="#fff", opacity=.6, annotation_text="meta 3,5 %", annotation_font=dict(size=10, color=TXT_SUAVE))
+        fig.update_yaxes(ticksuffix="%", range=[0, max(tasa.max() * 1.3, 4)])
+        mostrar(estilo(fig, 280, "Cancelación + devolución por mes"))
 
-    a, b = st.columns(2)
+    a, b = st.columns([1.4, 1], gap="small")
     with a:
-        hm = ent_ok.pivot_table(index="ciudad_entrega", columns="mes", values="dias_entrega", aggfunc="mean")
-        hm.columns = [mes_corto(m) for m in hm.columns]
-        fig = px.imshow(hm, aspect="auto", text_auto=".1f", color_continuous_scale=ESCALA_CALOR)
+        hm = P[P["dias_entrega"].notna()].pivot_table(index="ciudad_entrega", columns="mes", values="dias_entrega", aggfunc="mean")
+        hm.columns = mes_lbls(hm.columns)
+        fig = px.imshow(hm, aspect="auto", text_auto=".1f", color_continuous_scale=[[0, "#13202b"], [1, NARANJA]])
         fig.update_coloraxes(showscale=False)
-        mostrar(estilo(fig, 340, "Días promedio de entrega por ciudad y mes"))
+        mostrar(estilo(fig, 280, "Días de entrega por ciudad y mes"))
     with b:
-        g = P.groupby(["mes", "estado_pedido"]).size().reset_index(name="pedidos")
-        g["lbl"] = g["mes"].map(mes_corto)
-        fig = px.bar(g, x="lbl", y="pedidos", color="estado_pedido", color_discrete_map=COLOR_ESTADO, category_orders={"lbl": [mes_corto(m) for m in MESES_SEL]})
-        fig.update_traces(marker_line_color=CARD, marker_line_width=1.5)
-        mostrar(estilo(fig, 340, "Pedidos por estado y mes"))
-
-    st.subheader("Devoluciones")
-    a, b = st.columns(2)
-    with a:
         mot = P["motivo_devolucion"].value_counts().sort_values().reset_index()
         mot.columns = ["motivo", "pedidos"]
         if mot.empty:
             vacio("Sin devoluciones con los filtros actuales.")
         else:
-            fig = px.bar(mot, y="motivo", x="pedidos", orientation="h", text="pedidos")
-            fig.update_traces(marker_color=NARANJA, textposition="outside", cliponaxis=False)
-            mostrar(estilo(fig, 320, "Motivos de devolución (nº de pedidos)"))
+            mostrar(fig_barras_h(mot, "pedidos", "motivo", "Motivos de devolución", 280, color=NARANJA, texto=mot["pedidos"]))
+
+
+# ───────────────────────────── 6 · Clientes (RFM) ─────────────────────────────
+def pagina_clientes():
+    st.title("Clientes por comportamiento")
+    st.markdown('<div class="pregunta">El segmento actual no distingue a quién cuidar. La segmentación por <b>recencia, frecuencia y valor (margen)</b> sí.</div>',
+                unsafe_allow_html=True)
+    st.caption(descripcion_filtros())
+    if V.empty:
+        return vacio()
+    fin = pd.Timestamp(m1 + "-01") + pd.offsets.MonthEnd(0)
+    c_ = V.groupby("id_cliente").agg(ult=("fecha_venta", "max"), pri=("fecha_venta", "min"), F=("id_transaccion", "nunique"), M=("margen_bruto_cop", "sum"),
+                                     venta=("venta_neta_cop", "sum"), desc=("valor_descuento_cop", "sum"), bruta=("venta_bruta_cop", "sum"))
+    c_["R"] = (fin - c_["ult"]).dt.days
+    q = lambda s, asc=True: pd.qcut(s.rank(method="first", ascending=asc), 5, labels=[1, 2, 3, 4, 5]).astype(int)
+    if len(c_) < 5:
+        return vacio("Muy pocos clientes para segmentar.")
+    c_["r"], c_["f"], c_["m"] = q(c_["R"], asc=False), q(c_["F"]), q(c_["M"])
+    c_["ciclo"] = ((c_["ult"] - c_["pri"]).dt.days / (c_["F"] - 1).replace(0, np.nan)).fillna(60)
+    c_["riesgo"] = c_["R"] > 2 * c_["ciclo"]                       # lleva más del doble de su ciclo habitual sin comprar
+    c_["seg"] = np.select(
+        [(c_.m >= 3) & c_.riesgo, (c_.r >= 4) & (c_.f >= 4) & (c_.m >= 4), (c_.f >= 3) & (c_.m >= 3) & (c_.r >= 3), (c_.r >= 4) & (c_.f <= 2), (c_.r <= 2) & (c_.m <= 2)],
+        ["En riesgo (valiosos)", "Campeones", "Leales", "Recientes", "Hibernando"], "Potenciales")
+    c_ = c_.join(dim_cliente.set_index("id_cliente")[["segmento_cliente", "ciudad_residencia"]])
+    ORD = ["Campeones", "Leales", "Potenciales", "Recientes", "En riesgo (valiosos)", "Hibernando"]
+    COL = {"Campeones": LIMA, "Leales": "#8bd13b", "Potenciales": CELESTE, "Recientes": VIOLETA, "En riesgo (valiosos)": NARANJA, "Hibernando": GRIS}
+
+    g = c_.groupby("seg").agg(clientes=("F", "size"), margen=("M", "sum"), mpc=("M", "mean"), F=("F", "mean"), R=("R", "mean")).reindex(ORD).dropna()
+    c = st.columns(4, gap="small")
+    top = g.loc[["Campeones", "Leales"]].sum() if {"Campeones", "Leales"} <= set(g.index) else None
+    kpi(c[0], "Clientes activos", n(len(c_)), icono="●")
+    kpi(c[1], "Margen de Campeones + Leales", pct(top["margen"] / c_["M"].sum() * 100, 0) if top is not None else "—",
+        f"Con el {pct(top['clientes'] / len(c_) * 100, 0) if top is not None else '—'} de los clientes", icono="★")
+    kpi(c[2], "Clientes en riesgo (valiosos)", n(g.loc["En riesgo (valiosos)", "clientes"]) if "En riesgo (valiosos)" in g.index else "0", icono="!")
+    kpi(c[3], "Margen por cliente", millones(c_["M"].mean(), 1), icono="$")
+
+    a, b, c3 = st.columns(3, gap="small")
+    with a:
+        fig = px.bar(g.reset_index(), x="seg", y="clientes", color="seg", color_discrete_map=COL, text="clientes")
+        fig.update_traces(textposition="outside", cliponaxis=False)
+        fig.update_layout(showlegend=False)
+        mostrar(estilo(fig, 290, "Clientes por segmento RFM"))
     with b:
-        lin = V_all[V_all["es_online"] & V_all["estado_pedido"].isin(["Entregado", "Devuelto"])]
-        g = lin.groupby("categoria").agg(lineas=("id_linea_venta", "count"), dev=("fue_devuelto", "sum")).reset_index()
-        g["tasa"] = g["dev"] / g["lineas"] * 100
-        g = g.sort_values("tasa")
-        if g.empty:
-            vacio()
-        else:
-            fig = px.bar(g, y="categoria", x="tasa", orientation="h", text=g["tasa"].map(lambda v: f"{v:.1f}%"))
-            fig.update_traces(marker_color=NARANJA, textposition="outside", cliponaxis=False)
-            fig.update_xaxes(ticksuffix="%", range=[0, g["tasa"].max() * 1.25])
-            mostrar(estilo(fig, 320, "Líneas devueltas por categoría (% de líneas entregadas o devueltas)"))
+        fig = px.bar(g.reset_index(), x="seg", y=g["mpc"].values / 1e6, color="seg", color_discrete_map=COL, text=(g["mpc"] / 1e6).map(lambda v: n(v, 2)).values)
+        fig.update_traces(textposition="outside", cliponaxis=False)
+        fig.update_layout(showlegend=False)
+        mostrar(estilo(fig, 290, "Margen bruto por cliente (COP M)"))
+    with c3:
+        ct = pd.crosstab(c_["segmento_cliente"], c_["seg"], normalize="index").reindex(columns=[o for o in ORD if o in c_["seg"].unique()]) * 100
+        ct = ct.reindex(["Premium", "Frecuente", "Ocasional"])
+        fig = px.imshow(ct, aspect="auto", text_auto=".0f", color_continuous_scale=ESCALA_CALOR)
+        fig.update_coloraxes(showscale=False)
+        fig.update_xaxes(tickangle=-25, tickfont=dict(size=9))
+        mostrar(estilo(fig, 290, "Segmento actual vs. RFM (% de cada fila)"))
+
+    st.subheader("Clientes valiosos en riesgo")
+    st.caption("Clientes con margen alto que llevan más del doble de su ciclo habitual de compra sin volver: prioridad para contactar.")
+    r = c_[c_["seg"] == "En riesgo (valiosos)"].sort_values("M", ascending=False)
+    tienda_pr = V[~V["es_online"]].groupby("id_cliente")["id_sede"].agg(lambda s: s.value_counts().index[0])
+    r = r.join(tienda_pr.rename("tienda_principal"))
+    r["ciclo"] = r["ciclo"].round(0)
+    r = r.reset_index()[["id_cliente", "segmento_cliente", "ciudad_residencia", "tienda_principal", "R", "ciclo", "F", "M"]]
+    r["M"] = r["M"] / 1e6
+    tabla(r.rename(columns={"id_cliente": "Cliente", "segmento_cliente": "Segmento actual", "ciudad_residencia": "Ciudad", "tienda_principal": "Tienda principal",
+                            "R": "Días sin comprar", "ciclo": "Ciclo habitual (días)", "F": "Compras", "M": "Margen (COP M)"}).round(2).head(100), height=320)
 
 
 # ───────────────────────────── Navegación ─────────────────────────────
 pg = st.navigation([
-    st.Page(pagina_resumen, title="Resumen ejecutivo", icon=":material/dashboard:", default=True),
-    st.Page(pagina_comercial, title="Desempeño comercial", icon=":material/storefront:", url_path="comercial"),
-    st.Page(pagina_omnicanal, title="Omnicanalidad", icon=":material/hub:", url_path="omnicanalidad"),
-    st.Page(pagina_inventarios, title="Inventarios", icon=":material/inventory_2:", url_path="inventarios"),
-    st.Page(pagina_clientes, title="Clientes", icon=":material/groups:", url_path="clientes"),
-    st.Page(pagina_experiencia, title="Experiencia online", icon=":material/local_shipping:", url_path="experiencia"),
+    st.Page(pagina_principal, title="Tablero principal", icon=":material/dashboard:", default=True),
+    st.Page(pagina_bono, title="Carrera por el bono", icon=":material/emoji_events:", url_path="bono"),
+    st.Page(pagina_rentabilidad, title="Rentabilidad y descuentos", icon=":material/percent:", url_path="rentabilidad"),
+    st.Page(pagina_inventario, title="Inventario y capital", icon=":material/inventory_2:", url_path="inventario"),
+    st.Page(pagina_online, title="Online en el pico", icon=":material/local_shipping:", url_path="online"),
+    st.Page(pagina_clientes, title="Clientes (RFM)", icon=":material/groups:", url_path="clientes"),
 ])
 pg.run()

@@ -1,0 +1,43 @@
+{
+  "ventas_total": {
+    "orden": "SARIMA(1, 1, 1)x(0, 1, 1, 7) sobre log(venta diaria) + variable de temporada nov–dic",
+    "mape_jul_sep": 1.5530689098241846,
+    "mape_oct_dic_sin_variable_pico": 13.547281309737476,
+    "efecto_pico_pct": 18.149951502672536,
+    "aic": -249.71376316559304
+  },
+  "tiendas": {
+    "mape_tiendas_jul_sep": 13.562640092567268
+  },
+  "quiebres": {
+    "auc_oct_dic": 0.9448835478934734,
+    "pr_auc_oct_dic": 0.17776124187563822,
+    "quiebres_oct_dic": 23,
+    "detectados_en_top100": 14,
+    "registros_oct_dic": 3120,
+    "coeficientes": {
+      "unidades_iniciales": -24.86,
+      "demanda_reciente": -0.91,
+      "cobertura_inicial": -10.91,
+      "pico": 0.0,
+      "es_cd": -0.02,
+      "rotacion": 0.33,
+      "quiebre_mes_anterior": 0.11
+    }
+  },
+  "descuento": {
+    "coef_unidades_por_punto": 0.04910526016749937,
+    "ic95": [
+      -0.6421121006815433,
+      0.7403226210165421
+    ],
+    "p_valor": 0.8892611456147484,
+    "efecto_10pp_pct": 0.13548786853640366,
+    "efecto_10pp_ic95_pct": [
+      -1.7716717025023598,
+      2.042647439575167
+    ],
+    "unidades_promedio": 3.624328930549638
+  },
+  "factor_meta": 1.08
+}

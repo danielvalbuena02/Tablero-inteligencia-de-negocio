@@ -460,8 +460,8 @@ def mes_lbls(meses):
 
 # ───────────────────────────── 1 · Tablero principal ─────────────────────────────
 def pagina_principal():
-    st.title("¿Por qué NOVA RETAIL no es más rentable?")
-    st.markdown('<div class="pregunta">Crecer con rentabilidad y usar mejor el capital. Las tiendas <b>no cumplen sus metas</b> y se pierde valor en cuatro frentes.</div>',
+    st.title("Rentabilidad y cumplimiento de metas")
+    st.markdown('<div class="pregunta">Resumen de 2025: ninguna tienda <b>cumple su meta</b> y el margen se afecta por descuentos, inventario y entregas online.</div>',
                 unsafe_allow_html=True)
     st.caption(descripcion_filtros())
     if V.empty:
@@ -489,10 +489,10 @@ def pagina_principal():
 
     # ── 4 frentes (diapositiva 1) ──
     st.markdown('<div class="frentes">'
-                + frente("Metas que no guían", f"{meses_ok} de {cu_mes.size}", f"meses-tienda con la meta vigente cumplida · las tiendas llegan al {pct(cu['cumpl'].min(), 0)}–{pct(cu['cumpl'].max(), 0)}")
-                + frente("Descuentos sin retorno", f"{pct(margen_pct)} → {pct(m20)}", "margen bruto sin descuento vs. con 20 %; las unidades por línea no cambian")
-                + frente("Inventario inflado", pct(inv_venta, 0), f"del valor de la venta anual · {pct(inv_cd / inv_ult * 100 if inv_ult else np.nan, 0)} está en CD01")
-                + frente("Online frágil", f"{n(ent_pico, 1)} días", f"de entrega en nov–dic vs. {n(ent_resto, 1)} el resto del año")
+                + frente("Metas incumplidas", f"{meses_ok} de {cu_mes.size}", f"meses-tienda con la meta vigente cumplida · las tiendas llegan al {pct(cu['cumpl'].min(), 0)}–{pct(cu['cumpl'].max(), 0)}")
+                + frente("Descuentos que reducen el margen", f"{pct(margen_pct)} → {pct(m20)}", "margen bruto sin descuento vs. con 20 %; las unidades por línea no cambian")
+                + frente("Exceso de inventario", pct(inv_venta, 0), f"del valor de la venta anual · {pct(inv_cd / inv_ult * 100 if inv_ult else np.nan, 0)} está en CD01")
+                + frente("Demoras en entregas online", f"{n(ent_pico, 1)} días", f"de entrega en nov–dic vs. {n(ent_resto, 1)} el resto del año")
                 + '</div>', unsafe_allow_html=True)
 
     # ── KPIs contra la meta del plan (diapositiva 6) ──
@@ -538,7 +538,7 @@ def pagina_principal():
         top = dm.sort_values("indice", ascending=False).head(5)
         filas = "".join(f'<div class="r"><span class="k">{i}</span><div style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{html.escape(r.tienda)}<div class="bar" style="margin-top:4px"><i style="width:{min(r.cumpl, 110) / 1.1:.0f}%"></i></div></div>'
                         f'<b style="text-align:right">{r.indice:.0f}</b></div>' for i, r in enumerate(top.itertuples(), 1))
-        st.markdown(f'<div class="panel hero" style="height:340px"><div class="hero-badge">🏆 Carrera por el bono · Top 5 de {mes_corto(MESES_SEL[-1])}</div>'
+        st.markdown(f'<div class="panel hero" style="height:340px"><div class="hero-badge">🏆 Ranking de tiendas · Top 5 de {mes_corto(MESES_SEL[-1])}</div>'
                     f'<div class="panel-s">Índice 0–100 · barra = cumplimiento de meta</div><div class="mini-lb">{filas}</div></div>',
                     unsafe_allow_html=True)
 
@@ -595,7 +595,7 @@ def pagina_principal():
         extra_desc = (V.loc[V["descuento_pct"] > 0.10, "venta_bruta_cop"] * (V.loc[V["descuento_pct"] > 0.10, "descuento_pct"] - 0.10)).sum()
         caja = 0.15 * inv_ult if not np.isnan(inv_ult) else np.nan
         inact = V.loc[V["activo"] == False, "venta_neta_cop"].sum() / neta * 100
-        st.markdown('<div class="panel" style="height:270px"><div class="panel-t">Resultado esperado del plan</div>'
+        st.markdown('<div class="panel" style="height:270px"><div class="panel-t">Impacto estimado del plan</div>'
                     '<div class="panel-s">Volumen constante · validar con finanzas</div>'
                     f'<div class="sig"><div class="sig-i">$</div><div><div class="sig-a">Tope de descuento al 10 %</div><div class="sig-d">≈ <b>{millones(extra_desc)}</b> más de margen</div></div></div>'
                     f'<div class="sig"><div class="sig-i">▤</div><div><div class="sig-a">Inventario −15 %</div><div class="sig-d">≈ <b>{millones(caja)}</b> de caja liberada</div></div></div>'
@@ -605,8 +605,8 @@ def pagina_principal():
 
 # ───────────────────────────── 2 · Carrera por el bono ─────────────────────────────
 def pagina_bono():
-    st.title("Carrera por el bono")
-    st.markdown('<div class="pregunta">¿Quién va ganando, quién se lleva el bono y <b>cuánto le falta</b> a cada tienda?</div>', unsafe_allow_html=True)
+    st.title("Ranking de tiendas y bono")
+    st.markdown('<div class="pregunta">Posición de cada tienda, quién gana el bono y <b>cuánto le falta</b> a cada una.</div>', unsafe_allow_html=True)
 
     a, b, c3 = st.columns([1.2, 1.4, 1.2])
     with a:
@@ -684,7 +684,7 @@ def pagina_bono():
                   f'<span class="bar"><i class="{clase}" style="width:{ancho:.0f}%"></i><u style="left:{marca:.0f}%"></u></span>'
                   f'<span><b>{pct(r.cumpl)}</b></span><span>{falta}</span><span>{pct(r.margen)}</span><span>{pct(r.descuento, 2)}</span>'
                   f'<span><b style="color:#c5f542">{r.indice:.0f}</b></span></div>')
-    st.markdown(f'<div class="panel"><div class="panel-t">Tabla de posiciones</div>'
+    st.markdown(f'<div class="panel"><div class="panel-t">Ranking de tiendas</div>'
                 f'<div class="panel-s">Ordenada por índice. La línea blanca marca el umbral del bono; ▲▼ = puestos ganados o perdidos vs. el periodo anterior.</div>{filas}</div>',
                 unsafe_allow_html=True)
 
@@ -722,7 +722,7 @@ def pagina_bono():
 # ───────────────────────────── 3 · Rentabilidad ─────────────────────────────
 def pagina_rentabilidad():
     st.title("Rentabilidad y descuentos")
-    st.markdown('<div class="pregunta">¿Dónde se pierde margen? Descuentos que <b>no suben las unidades</b>, proveedores más caros y productos inactivos.</div>',
+    st.markdown('<div class="pregunta">Margen bruto por descuento, proveedor y categoría. Los descuentos <b>no aumentan las unidades vendidas</b>.</div>',
                 unsafe_allow_html=True)
     st.caption(descripcion_filtros())
     if V.empty:
@@ -798,7 +798,7 @@ def pagina_rentabilidad():
         fig.update_yaxes(ticksuffix="%")
         mostrar(estilo(fig, 290, "Descuento / venta bruta por mes"))
 
-    st.subheader("Productos inactivos que se siguen vendiendo")
+    st.subheader("Venta de productos inactivos")
     g = V[V["activo"] == False].groupby(["nombre_producto", "categoria", "proveedor"]).agg(
         venta=("venta_neta_cop", "sum"), margen=("margen_bruto_cop", "sum"), unidades=("unidades", "sum")).reset_index().sort_values("venta", ascending=False)
     g["margen %"] = g["margen"] / g["venta"] * 100
@@ -810,8 +810,8 @@ def pagina_rentabilidad():
 
 # ───────────────────────────── 4 · Inventario y capital ─────────────────────────────
 def pagina_inventario():
-    st.title("Inventario y capital")
-    st.markdown('<div class="pregunta">El inventario casi se duplicó en el año y <b>la mayor parte está en CD01</b>. ¿Cuánto capital se puede liberar sin perder venta?</div>',
+    st.title("Inventario")
+    st.markdown('<div class="pregunta">El valor del inventario casi se duplicó en 2025 y <b>la mayor parte está en CD01</b>.</div>',
                 unsafe_allow_html=True)
     st.caption(descripcion_filtros() + " · CD01 se incluye cuando el canal Online está seleccionado.")
     if I.empty:
@@ -856,7 +856,7 @@ def pagina_inventario():
         fig.update_traces(marker_color=NARANJA)
         mostrar(estilo(fig, 290, "Días sin stock por mes (se concentran en el pico)"))
 
-    st.subheader("Productos con exceso de cobertura")
+    st.subheader("Productos con más inventario del necesario")
     umbral = st.slider("Cobertura mínima para listar (meses)", 2, 12, 6)
     mp = I.groupby(["id_sede", "id_producto", "nombre_producto", "categoria", "proveedor", "costo_unitario_cop"]).agg(
         stock=("unidades_finales", "mean"), vend=("unidades_vendidas_mes", "mean")).reset_index()
@@ -872,8 +872,8 @@ def pagina_inventario():
 
 # ───────────────────────────── 5 · Online en el pico ─────────────────────────────
 def pagina_online():
-    st.title("Online en el pico")
-    st.markdown('<div class="pregunta">La entrega se alarga justo en <b>noviembre y diciembre</b>, cuando más se vende. ¿Dónde reforzar la logística?</div>',
+    st.title("Entregas online")
+    st.markdown('<div class="pregunta">Tiempos de entrega, cancelaciones y devoluciones. La entrega es más lenta en <b>noviembre y diciembre</b>.</div>',
                 unsafe_allow_html=True)
     st.caption(descripcion_filtros())
     if "Online" not in canales:
@@ -933,8 +933,8 @@ def pagina_online():
 
 # ───────────────────────────── 6 · Clientes (RFM) ─────────────────────────────
 def pagina_clientes():
-    st.title("Clientes por comportamiento")
-    st.markdown('<div class="pregunta">El segmento actual no distingue a quién cuidar. La segmentación por <b>recencia, frecuencia y valor (margen)</b> sí.</div>',
+    st.title("Segmentación de clientes")
+    st.markdown('<div class="pregunta">Clientes agrupados por <b>última compra, frecuencia y margen</b> (RFM), comparados con el segmento actual.</div>',
                 unsafe_allow_html=True)
     st.caption(descripcion_filtros())
     if V.empty:
@@ -999,8 +999,8 @@ def pagina_clientes():
 
 # ───────────────────────────── 7 · Predicciones ─────────────────────────────
 def pagina_predicciones():
-    st.title("Predicciones para el próximo trimestre")
-    st.markdown('<div class="pregunta">¿Cuánto venderemos, <b>qué tiendas cumplirán su meta</b> y dónde nos quedaremos sin stock?</div>', unsafe_allow_html=True)
+    st.title("Pronósticos ene–mar 2026")
+    st.markdown('<div class="pregunta">Ventas esperadas, <b>probabilidad de cumplir la meta</b> por tienda y riesgo de quedarse sin stock.</div>', unsafe_allow_html=True)
     if MOD is None:
         return vacio("No encuentro los resultados de los modelos. Ejecuta la sección 9 del notebook para generarlos en `modelo_nova/`.")
     mt, pv, pt, bt, rq = MOD["meta"], MOD["ventas"], MOD["tiendas"], MOD["backtest"], MOD["quiebres"]
@@ -1023,7 +1023,7 @@ def pagina_predicciones():
         "Quiebres reales de oct–dic que estaban entre los 100 registros de mayor riesgo (de 3.120).", icono="▤")
 
     # ── 1. ventas totales ──
-    st.subheader("Ventas totales")
+    st.subheader("Pronóstico de ventas totales")
     a, b = st.columns([2.2, 1], gap="small")
     with a:
         fig = go.Figure()
@@ -1044,7 +1044,7 @@ def pagina_predicciones():
         mostrar(estilo(fig, 330, "Venta neta mensual: real, backtest y pronóstico (COP M)", leyenda_abajo=True))
     with b:
         v = mt["ventas_total"]
-        st.markdown('<div class="panel" style="height:340px"><div class="panel-t">Cómo se calcula</div>'
+        st.markdown('<div class="panel" style="height:340px"><div class="panel-t">Método y precisión</div>'
                     '<div class="panel-s">SARIMA(1,1,1)(0,1,1)₇ sobre la venta diaria</div>'
                     f'<div class="sig"><div class="sig-i">✓</div><div><div class="sig-a">Fuera del pico</div><div class="sig-d">Error de <b>{n(v["mape_jul_sep"], 1)} %</b> al pronosticar jul–sep</div></div></div>'
                     f'<div class="sig"><div class="sig-i">!</div><div><div class="sig-a">Pico de fin de año</div><div class="sig-d">Sin la variable de temporada fallaba <b>{n(v["mape_oct_dic_sin_variable_pico"], 0)} %</b>; nov–dic venden <b>+{n(v["efecto_pico_pct"], 0)} %</b></div></div></div>'
@@ -1100,12 +1100,12 @@ def pagina_predicciones():
 
 # ───────────────────────────── Navegación ─────────────────────────────
 pg = st.navigation([
-    st.Page(pagina_principal, title="Tablero principal", icon=":material/dashboard:", default=True),
-    st.Page(pagina_bono, title="Carrera por el bono", icon=":material/emoji_events:", url_path="bono"),
+    st.Page(pagina_principal, title="Resumen", icon=":material/dashboard:", default=True),
+    st.Page(pagina_bono, title="Ranking de tiendas", icon=":material/emoji_events:", url_path="bono"),
     st.Page(pagina_rentabilidad, title="Rentabilidad y descuentos", icon=":material/percent:", url_path="rentabilidad"),
-    st.Page(pagina_inventario, title="Inventario y capital", icon=":material/inventory_2:", url_path="inventario"),
-    st.Page(pagina_online, title="Online en el pico", icon=":material/local_shipping:", url_path="online"),
-    st.Page(pagina_clientes, title="Clientes (RFM)", icon=":material/groups:", url_path="clientes"),
-    st.Page(pagina_predicciones, title="Predicciones", icon=":material/insights:", url_path="predicciones"),
+    st.Page(pagina_inventario, title="Inventario", icon=":material/inventory_2:", url_path="inventario"),
+    st.Page(pagina_online, title="Entregas online", icon=":material/local_shipping:", url_path="online"),
+    st.Page(pagina_clientes, title="Clientes", icon=":material/groups:", url_path="clientes"),
+    st.Page(pagina_predicciones, title="Pronósticos", icon=":material/insights:", url_path="predicciones"),
 ])
 pg.run()
